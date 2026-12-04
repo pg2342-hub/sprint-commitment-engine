@@ -1,0 +1,3035 @@
+{
+"ai-gateway#192": {
+"found": false
+},
+"ai-gateway#204": {
+"found": false
+},
+"ai-gateway#217": {
+"found": false
+},
+"ai-gateway#228": {
+"found": false
+},
+"ai-gateway#232": {
+"found": false
+},
+"ai-gateway#284": {
+"found": false
+},
+"ai-gateway#287": {
+"found": false
+},
+"ai-gateway#292": {
+"found": false
+},
+"ai-gateway#320": {
+"found": false
+},
+"ai-gateway#340": {
+"found": false
+},
+"ai-gateway#347": {
+"found": false
+},
+"ai-gateway#350": {
+"found": false
+},
+"ai-gateway#355": {
+"found": false
+},
+"ai-gateway#357": {
+"found": false
+},
+"ai-gateway#358": {
+"found": false
+},
+"ai-gateway#365": {
+"found": false
+},
+"ai-gateway#366": {
+"found": false
+},
+"ai-gateway#371": {
+"found": false
+},
+"ai-gateway#374": {
+"found": false
+},
+"ai-gateway#376": {
+"found": false
+},
+"ai-gateway#378": {
+"found": false
+},
+"ai-gateway#379": {
+"found": false
+},
+"ai-gateway#380": {
+"found": false
+},
+"ai-gateway#382": {
+"found": false
+},
+"ai-gateway#385": {
+"found": false
+},
+"ai-gateway#387": {
+"found": false
+},
+"ai-gateway#399": {
+"found": false
+},
+"ai-gateway#414": {
+"found": false
+},
+"ai-gateway#415": {
+"found": false
+},
+"ai-gateway#435": {
+"found": false
+},
+"ai-gateway#439": {
+"found": false
+},
+"ai-gateway#443": {
+"found": false
+},
+"ai-gateway#445": {
+"found": false
+},
+"ai-gateway#448": {
+"found": false
+},
+"ai-gateway#454": {
+"found": false
+},
+"ai-gateway#471": {
+"found": false
+},
+"ai-gateway#550": {
+"found": false
+},
+"ai-gateway#571": {
+"found": false
+},
+"ai-gateway#572": {
+"found": false
+},
+"ai-gateway#583": {
+"found": false
+},
+"ai-plugin#246": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-10-03T06:11:37Z",
+"closed_at": "2026-11-19T10:09:50Z",
+"merged_at": null,
+"title": "Write gate prompts for approval even in Claude Code bypassPermissions mode"
+},
+"ai-plugin#317": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-18T15:46:07Z",
+"closed_at": "2026-11-18T18:12:45Z",
+"merged_at": "2026-11-18T18:12:44Z",
+"title": "chore: add RELEASING.md"
+},
+"charts#12445": {
+"found": false
+},
+"charts#13361": {
+"found": false
+},
+"charts#14082": {
+"found": false
+},
+"charts#14567": {
+"found": false
+},
+"charts#14660": {
+"found": false
+},
+"charts#14717": {
+"found": false
+},
+"charts#14843": {
+"found": false
+},
+"charts#15080": {
+"found": false
+},
+"charts#15088": {
+"found": false
+},
+"charts#15162": {
+"found": false
+},
+"charts#15198": {
+"found": false
+},
+"charts#16764": {
+"found": false
+},
+"charts#16825": {
+"found": false
+},
+"posthog#100246": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-14T13:46:11Z",
+"closed_at": "2026-10-13T08:04:39Z",
+"merged_at": null,
+"title": "feat(signals): add per-scout custom network domain allowlists"
+},
+"posthog#102032": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-17T00:34:16Z",
+"closed_at": "2026-09-21T21:13:11Z",
+"merged_at": "2026-09-21T21:13:11Z",
+"title": "fix(desktop): correct mobile report task launches"
+},
+"posthog#102290": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-17T13:41:25Z",
+"closed_at": "2026-10-05T08:12:54Z",
+"merged_at": null,
+"title": "feat(tasks): accept per-run allowed_domains on a task run"
+},
+"posthog#102367": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-17T15:03:20Z",
+"closed_at": "2026-09-30T01:05:04Z",
+"merged_at": "2026-09-30T01:05:03Z",
+"title": "feat(mobile): native PostHog app for tasks"
+},
+"posthog#102653": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-17T22:18:16Z",
+"closed_at": "2026-09-22T17:21:05Z",
+"merged_at": "2026-09-22T17:21:05Z",
+"title": "feat(mcp-store): restrict slack dev connections to selected projects"
+},
+"posthog#103054": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-18T15:09:17Z",
+"closed_at": "2026-10-26T08:05:24Z",
+"merged_at": null,
+"title": "fix(property-filters): stop offering semver operators on text properties"
+},
+"posthog#103087": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-18T16:18:27Z",
+"closed_at": "2026-09-24T13:56:06Z",
+"merged_at": "2026-09-24T13:56:06Z",
+"title": "feat(tasks): schedule one-off runs through API and MCP"
+},
+"posthog#103141": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-18T18:08:26Z",
+"closed_at": "2026-09-25T18:09:32Z",
+"merged_at": "2026-09-25T18:09:32Z",
+"title": "feat(signals): add a teammate decision rollout modes"
+},
+"posthog#103245": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-18T22:02:42Z",
+"closed_at": "2026-10-09T14:49:04Z",
+"merged_at": "2026-10-09T14:49:04Z",
+"title": "fix(flags): stop a failed load from reading as \"feature flag not found\""
+},
+"posthog#103260": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-18T23:30:29Z",
+"closed_at": "2026-09-21T17:27:26Z",
+"merged_at": "2026-09-21T17:27:26Z",
+"title": "fix(desktop): show manual update results when notifications are off"
+},
+"posthog#103271": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-19T00:47:35Z",
+"closed_at": "2026-09-21T19:53:51Z",
+"merged_at": "2026-09-21T19:53:51Z",
+"title": "fix(desktop): clarify cloud github setup actions"
+},
+"posthog#103499": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T00:52:23Z",
+"closed_at": "2026-09-21T10:15:54Z",
+"merged_at": "2026-09-21T10:15:54Z",
+"title": "fix(signals): keep report checks pending until the report resolves"
+},
+"posthog#103555": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T08:33:40Z",
+"closed_at": "2026-10-09T07:59:43Z",
+"merged_at": null,
+"title": "feat(signals): verify fixes after merged pull requests"
+},
+"posthog#103853": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T15:24:44Z",
+"closed_at": "2026-09-21T21:13:46Z",
+"merged_at": "2026-09-21T21:13:45Z",
+"title": "fix(desktop): retain refreshed gravatars and hide avatar fallback"
+},
+"posthog#103900": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T16:47:52Z",
+"closed_at": "2026-09-21T17:27:49Z",
+"merged_at": "2026-09-21T17:27:49Z",
+"title": "fix(desktop): capture inbox feedback notes"
+},
+"posthog#103911": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T17:06:35Z",
+"closed_at": "2026-09-21T21:13:29Z",
+"merged_at": "2026-09-21T21:13:29Z",
+"title": "feat(surveys): store desktop feedback type"
+},
+"posthog#103912": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T17:07:07Z",
+"closed_at": "2026-09-21T22:10:48Z",
+"merged_at": "2026-09-21T22:10:48Z",
+"title": "feat(desktop): add feedback type dropdown"
+},
+"posthog#104035": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T19:58:19Z",
+"closed_at": "2026-10-21T22:18:16Z",
+"merged_at": "2026-10-21T22:18:16Z",
+"title": "fix(cohorts): show what blocks a cohort delete before confirming"
+},
+"posthog#104072": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T21:11:45Z",
+"closed_at": "2026-10-14T22:01:26Z",
+"merged_at": null,
+"title": "feat(desktop): route feedback to support tickets"
+},
+"posthog#104073": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-21T21:12:56Z",
+"closed_at": "2026-09-23T17:06:34Z",
+"merged_at": "2026-09-23T17:06:34Z",
+"title": "feat(desktop): paste images into feedback"
+},
+"posthog#104293": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-22T10:12:41Z",
+"closed_at": "2026-10-09T07:58:48Z",
+"merged_at": null,
+"title": "feat(signals): use signal embedding for lookup"
+},
+"posthog#104379": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-22T12:22:58Z",
+"closed_at": "2026-10-30T07:37:39Z",
+"merged_at": null,
+"title": "feat(signals): add agentic pipeline evals"
+},
+"posthog#104389": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-22T12:27:39Z",
+"closed_at": "2026-09-23T10:33:24Z",
+"merged_at": null,
+"title": "Signals scouts: a deprecation lifecycle for canonical scouts"
+},
+"posthog#104500": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-22T14:06:16Z",
+"closed_at": "2026-11-29T15:28:57Z",
+"merged_at": null,
+"title": "feat(signals): show the task summary as a tooltip on inbox report run rows"
+},
+"posthog#104517": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-22T14:26:02Z",
+"closed_at": "2026-09-23T13:37:15Z",
+"merged_at": null,
+"title": "feat(signals): skip scout suggestion scans for projects with too little recent activity"
+},
+"posthog#104559": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-22T15:38:24Z",
+"closed_at": "2026-11-20T09:41:49Z",
+"merged_at": null,
+"title": "(mcp): always-allow reads and prompt on writes over a single connection"
+},
+"posthog#104618": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-22T17:04:59Z",
+"closed_at": "2026-09-23T00:54:59Z",
+"merged_at": "2026-09-23T00:54:59Z",
+"title": "fix(desktop): allow model changes in completed report chats"
+},
+"posthog#104639": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-22T17:37:39Z",
+"closed_at": "2026-09-25T14:31:47Z",
+"merged_at": "2026-09-25T14:31:47Z",
+"title": "fix(signals): keep merged pull request diffs available"
+},
+"posthog#105078": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-23T11:06:37Z",
+"closed_at": "2026-10-04T15:45:22Z",
+"merged_at": "2026-10-04T15:45:22Z",
+"title": "feat(signals): add isolated live scout trials"
+},
+"posthog#105105": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-23T11:45:56Z",
+"closed_at": "2026-09-24T12:11:05Z",
+"merged_at": "2026-09-24T12:11:05Z",
+"title": "feat(workflows): add a send message action for support tickets"
+},
+"posthog#105268": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-23T15:29:03Z",
+"closed_at": "2026-09-23T20:26:42Z",
+"merged_at": "2026-09-23T20:26:42Z",
+"title": "feat(signals): suggest code owners for inbox reports"
+},
+"posthog#105296": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-23T15:57:58Z",
+"closed_at": "2026-09-29T18:30:23Z",
+"merged_at": null,
+"title": "feat(signals): make inbox ownership corrections persistent"
+},
+"posthog#105297": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-23T16:00:09Z",
+"closed_at": "2026-09-29T18:30:21Z",
+"merged_at": null,
+"title": "feat(desktop): make inbox ownership corrections persistent"
+},
+"posthog#105367": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-23T17:44:12Z",
+"closed_at": "2026-11-07T21:22:32Z",
+"merged_at": null,
+"title": "fix(alerts): tighten ai detector unavailable message, metric and queue routing"
+},
+"posthog#106928": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-25T17:07:13Z",
+"closed_at": "2026-10-14T21:28:13Z",
+"merged_at": "2026-10-14T21:28:13Z",
+"title": "fix(flags): add reload all to usage tab charts"
+},
+"posthog#107506": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-28T05:47:20Z",
+"closed_at": "2026-10-12T08:13:27Z",
+"merged_at": null,
+"title": "fix(flags): stop reporting duplicate flag key saves as exceptions"
+},
+"posthog#107596": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-28T10:54:42Z",
+"closed_at": "2026-10-08T16:08:19Z",
+"merged_at": "2026-10-08T16:08:19Z",
+"title": "fix(flags): name the variant the matcher actually serves"
+},
+"posthog#108001": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-28T20:25:11Z",
+"closed_at": "2026-10-20T14:51:24Z",
+"merged_at": null,
+"title": "Deploy realtime behavioral cohorts to prod-eu"
+},
+"posthog#108485": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-29T16:06:28Z",
+"closed_at": "2026-10-08T13:25:32Z",
+"merged_at": "2026-10-08T13:25:32Z",
+"title": "feat(flags): gate the stale flag health check on a per-team flag"
+},
+"posthog#108499": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-29T16:20:00Z",
+"closed_at": "2026-10-26T10:16:48Z",
+"merged_at": null,
+"title": "feat(flags): expose flag state columns on system.feature_flags"
+},
+"posthog#108530": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-29T16:52:15Z",
+"closed_at": "2026-10-10T12:09:02Z",
+"merged_at": "2026-10-10T12:09:02Z",
+"title": "feat(signals): persist per-scout mcp tool grants"
+},
+"posthog#109066": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-30T11:35:19Z",
+"closed_at": "2026-10-15T16:37:03Z",
+"merged_at": "2026-10-15T16:37:03Z",
+"title": "feat(feature-flags): warn about a taken flag key while typing"
+},
+"posthog#109335": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-30T17:09:10Z",
+"closed_at": "2026-10-30T07:37:30Z",
+"merged_at": null,
+"title": "chore(cohorts): remove the old-pipeline oracle from compare_cohort_membership"
+},
+"posthog#109373": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-30T17:54:51Z",
+"closed_at": "2026-10-26T15:27:13Z",
+"merged_at": "2026-10-26T15:27:13Z",
+"title": "perf(cohorts): scope the realtime cohort catalog load to the team allowlist"
+},
+"posthog#109507": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-30T21:14:01Z",
+"closed_at": "2026-11-16T12:41:21Z",
+"merged_at": null,
+"title": "feat(cohorts): alias hogql cohort_membership to cohort_people"
+},
+"posthog#109761": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-01T08:53:55Z",
+"closed_at": "2026-10-26T10:16:50Z",
+"merged_at": null,
+"title": "chore(flags): point the audit skill at the stale flag filter"
+},
+"posthog#109949": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-01T12:32:59Z",
+"closed_at": "2026-10-19T14:40:03Z",
+"merged_at": "2026-10-19T14:40:03Z",
+"title": "feat(ai): add prompt context selection for web and slack"
+},
+"posthog#110079": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-01T14:53:28Z",
+"closed_at": "2026-10-01T18:12:48Z",
+"merged_at": "2026-10-01T18:12:48Z",
+"title": "feat(autoresearch): run score now in the background inference workflow"
+},
+"posthog#110125": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-01T15:35:35Z",
+"closed_at": "2026-10-04T15:53:27Z",
+"merged_at": "2026-10-04T15:53:27Z",
+"title": "feat(autoresearch): score populations above the row cap on a rolling basis"
+},
+"posthog#110438": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-10-02T00:44:37Z",
+"closed_at": "2026-11-13T16:58:29Z",
+"merged_at": null,
+"title": "Make Inbox assignment trustworthy and maximally relevant through a user feedback loop"
+},
+"posthog#110439": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-02T00:44:39Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Reduce first-run Self-driving report overload"
+},
+"posthog#110440": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-10-02T00:44:41Z",
+"closed_at": "2026-10-16T15:07:53Z",
+"merged_at": null,
+"title": "Run and evaluate the default scout creation experiment"
+},
+"posthog#110724": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-02T12:20:21Z",
+"closed_at": "2026-10-26T21:35:03Z",
+"merged_at": "2026-10-26T21:35:03Z",
+"title": "fix(cohorts): return actionable errors when adding persons to a static cohort"
+},
+"posthog#111767": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-05T10:00:09Z",
+"closed_at": "2026-10-29T11:11:51Z",
+"merged_at": "2026-10-29T11:11:51Z",
+"title": "feat(flags): make the live flag the only gate on the stale flag check"
+},
+"posthog#112313": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-06T05:43:04Z",
+"closed_at": "2026-11-05T07:36:30Z",
+"merged_at": null,
+"title": "perf(cohorts): index trailing backfill chunks by run and claimable_after"
+},
+"posthog#113502": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-07T16:45:11Z",
+"closed_at": "2026-10-20T20:34:37Z",
+"merged_at": "2026-10-20T20:34:37Z",
+"title": "fix(flags): cap the persons db deadline at the request timeout"
+},
+"posthog#113518": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-07T17:17:08Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Move feature-flags hash key override reads and writes to the personhog RPCs"
+},
+"posthog#113564": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-07T18:46:05Z",
+"closed_at": "2026-11-16T07:47:53Z",
+"merged_at": null,
+"title": "refactor(flags): read hash key overrides through personhog"
+},
+"posthog#113568": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-07T18:59:40Z",
+"closed_at": "2026-10-30T07:36:59Z",
+"merged_at": null,
+"title": "refactor(flags): write hash key overrides through personhog upsert"
+},
+"posthog#113606": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-07T20:34:02Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Feature flag rollback suggestions"
+},
+"posthog#113615": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-07T20:44:46Z",
+"closed_at": "2026-10-20T14:12:25Z",
+"merged_at": null,
+"title": "feat(signals): add datadog errors, alerts, apm and logs as inbox signal sources"
+},
+"posthog#114193": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-08T21:56:10Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Run the realtime cohort processor as multiple pods"
+},
+"posthog#114983": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-10T22:20:54Z",
+"closed_at": "2026-11-11T07:35:42Z",
+"merged_at": null,
+"title": "fix(aio): render openai responses custom tool calls in traces"
+},
+"posthog#115933": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-13T08:04:13Z",
+"closed_at": "2026-10-13T09:38:43Z",
+"merged_at": "2026-10-13T09:38:43Z",
+"title": "feat(signals): ship a default pre-check for the session replay scout"
+},
+"posthog#115934": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-13T08:04:22Z",
+"closed_at": "2026-10-13T09:39:58Z",
+"merged_at": "2026-10-13T09:39:58Z",
+"title": "feat(signals): ship a default pre-check for the error tracking scout"
+},
+"posthog#115935": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-13T08:05:18Z",
+"closed_at": "2026-10-13T09:40:07Z",
+"merged_at": "2026-10-13T09:40:07Z",
+"title": "feat(signals): ship a default pre-check for the replay vision scout"
+},
+"posthog#116288": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-13T14:25:52Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): expose personalized report recommendations via MCP"
+},
+"posthog#116297": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-13T14:40:50Z",
+"closed_at": "2026-10-23T02:45:27Z",
+"merged_at": null,
+"title": "feat(inbox): align report actions and evidence with home"
+},
+"posthog#1169": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2020-07-08T18:03:30Z",
+"closed_at": "2023-10-16T12:58:00Z",
+"merged_at": null,
+"title": "Notification System"
+},
+"posthog#117134": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-14T15:58:50Z",
+"closed_at": "2026-10-26T19:45:18Z",
+"merged_at": null,
+"title": "feat(mcp): add captured-event subscriptions and previews"
+},
+"posthog#117391": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-14T23:43:34Z",
+"closed_at": "2026-10-20T21:55:38Z",
+"merged_at": "2026-10-20T21:55:37Z",
+"title": "fix(flags): harden team api writes to the replay gate columns"
+},
+"posthog#117395": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-14T23:51:29Z",
+"closed_at": "2026-10-20T17:27:53Z",
+"merged_at": "2026-10-20T17:27:53Z",
+"title": "fix(flags): match flag_evaluations rows with no events copy by predicate"
+},
+"posthog#117399": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-15T00:03:07Z",
+"closed_at": "2026-10-30T07:35:12Z",
+"merged_at": null,
+"title": "fix(cohorts): bound period values on regular event filters"
+},
+"posthog#117496": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-10-15T06:27:52Z",
+"closed_at": "2026-10-19T10:22:03Z",
+"merged_at": null,
+"title": "self-driving: add an inbox API scope (step 1 of moving the inbox off task scopes)"
+},
+"posthog#117549": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-15T08:58:33Z",
+"closed_at": "2026-11-02T07:36:30Z",
+"merged_at": null,
+"title": "feat(signals): cap the flex wait per call for flex agent runs"
+},
+"posthog#117599": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-15T09:59:28Z",
+"closed_at": "2026-11-04T07:36:38Z",
+"merged_at": null,
+"title": "chore(signals): retire the revenue analytics scout"
+},
+"posthog#117644": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-15T11:16:21Z",
+"closed_at": "2026-10-27T19:15:59Z",
+"merged_at": "2026-10-27T19:15:59Z",
+"title": "fix(cohorts): handle a null code_name when parsing calculation errors"
+},
+"posthog#118028": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-10-15T17:27:44Z",
+"closed_at": "2026-11-25T17:01:04Z",
+"merged_at": null,
+"title": "fix(flags): flags never match cohorts defined only by legacy `groups`"
+},
+"posthog#118232": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-15T22:37:34Z",
+"closed_at": "2026-10-27T23:53:41Z",
+"merged_at": "2026-10-27T23:53:41Z",
+"title": "fix(cohorts): stop claiming \"showing all\" when the list is short of the count"
+},
+"posthog#118238": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-15T22:50:32Z",
+"closed_at": "2026-10-30T15:05:11Z",
+"merged_at": null,
+"title": "fix(signals): notify scout report reviewers"
+},
+"posthog#118544": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-16T13:14:35Z",
+"closed_at": "2026-10-16T15:04:12Z",
+"merged_at": "2026-10-16T15:04:12Z",
+"title": "feat(mcp): trial goal-first intent prompts behind a flag"
+},
+"posthog#118708": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-16T17:29:10Z",
+"closed_at": "2026-10-20T17:21:19Z",
+"merged_at": "2026-10-20T17:21:19Z",
+"title": "fix(cohorts): accept explicit_datetime on performed_event_sequence filters"
+},
+"posthog#118921": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-17T01:54:21Z",
+"closed_at": "2026-11-03T07:35:31Z",
+"merged_at": null,
+"title": "fix(cohorts): reject behavioral filters that fail property validation"
+},
+"posthog#119082": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-17T19:57:14Z",
+"closed_at": "2026-10-21T12:36:42Z",
+"merged_at": "2026-10-21T12:36:42Z",
+"title": "chore(cohorts): instrument processor with hotpath"
+},
+"posthog#119309": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-18T21:20:45Z",
+"closed_at": "2026-10-21T16:32:47Z",
+"merged_at": "2026-10-21T16:32:47Z",
+"title": "fix(cohorts): don't fail cohort calculation when stats task can't be queued"
+},
+"posthog#119686": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-19T15:35:19Z",
+"closed_at": "2026-10-21T02:27:08Z",
+"merged_at": "2026-10-21T02:27:08Z",
+"title": "fix(cohorts): bound csv upload size for static cohorts"
+},
+"posthog#119792": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-19T17:29:59Z",
+"closed_at": "2026-10-22T01:23:32Z",
+"merged_at": "2026-10-22T01:23:32Z",
+"title": "feat(flags): mark release conditions on deleted cohorts"
+},
+"posthog#119933": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-19T22:55:31Z",
+"closed_at": "2026-11-04T07:34:34Z",
+"merged_at": null,
+"title": "feat(research-desk): add product with research contact check"
+},
+"posthog#120038": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-20T06:46:23Z",
+"closed_at": "2026-10-21T18:33:37Z",
+"merged_at": "2026-10-21T18:33:37Z",
+"title": "feat(signals): show the lift number on the inbox ranking pill"
+},
+"posthog#120374": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-20T14:25:56Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Realtime cohorts: ship to every team"
+},
+"posthog#120411": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-20T14:55:08Z",
+"closed_at": "2026-10-21T20:04:05Z",
+"merged_at": "2026-10-21T20:04:05Z",
+"title": "fix(flags): save the pasted distinct id when pressing enter"
+},
+"posthog#120482": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-10-20T16:00:55Z",
+"closed_at": "2026-11-29T15:36:41Z",
+"merged_at": null,
+"title": "feat(signals): let research tag reports from the team's tag vocabulary"
+},
+"posthog#120672": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-20T20:13:56Z",
+"closed_at": "2026-11-03T12:46:55Z",
+"merged_at": "2026-11-03T12:46:54Z",
+"title": "feat(signals): require inbox scopes on inbox endpoints, tools and tables"
+},
+"posthog#122511": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-23T07:13:04Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): optional deterministic filters for new GitHub issue ingestion"
+},
+"posthog#122512": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-23T07:13:08Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): optional deterministic filters for new Linear issue ingestion"
+},
+"posthog#122588": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-23T10:27:36Z",
+"closed_at": "2026-12-02T21:09:21Z",
+"merged_at": "2026-12-02T21:09:21Z",
+"title": "fix(agent): prompt for needs_approval mcp tools in cloud runs"
+},
+"posthog#123102": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-24T20:30:57Z",
+"closed_at": "2026-11-06T04:14:50Z",
+"merged_at": "2026-11-06T04:14:50Z",
+"title": "feat(integrations): route gitlab calls through egress and add merge request methods"
+},
+"posthog#123266": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-26T09:07:56Z",
+"closed_at": "2026-10-27T08:41:32Z",
+"merged_at": "2026-10-27T08:41:32Z",
+"title": "feat(mcp): post a weekly mcp tool health report per owning team"
+},
+"posthog#123595": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-26T18:19:41Z",
+"closed_at": "2026-11-06T14:38:38Z",
+"merged_at": null,
+"title": "feat(cdp): add managed_by owner key for product-managed destinations"
+},
+"posthog#124456": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-27T21:53:43Z",
+"closed_at": "2026-11-05T07:48:25Z",
+"merged_at": "2026-11-05T07:48:25Z",
+"title": "feat(signals): add notes to inbox reports, optionally sent to the scouts"
+},
+"posthog#124508": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-27T23:44:30Z",
+"closed_at": "2026-11-05T07:48:23Z",
+"merged_at": "2026-11-05T07:48:23Z",
+"title": "feat(signals): record scout notes left from a report on its activity log"
+},
+"posthog#125190": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-28T22:45:27Z",
+"closed_at": "2026-11-04T20:43:45Z",
+"merged_at": "2026-11-04T20:43:45Z",
+"title": "feat(signals): forward report claims to scouts as routing notes"
+},
+"posthog#125400": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-29T11:42:57Z",
+"closed_at": "2026-10-29T12:30:29Z",
+"merged_at": "2026-10-29T12:30:29Z",
+"title": "feat(signals): offer gpt-6.1 terra in the scout model picker"
+},
+"posthog#125852": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-29T20:21:34Z",
+"closed_at": "2026-11-04T20:43:36Z",
+"merged_at": "2026-11-04T20:43:36Z",
+"title": "feat(mcp): tell agents to check inbox reports before investigating"
+},
+"posthog#125863": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-29T20:34:33Z",
+"closed_at": "2026-11-06T00:47:29Z",
+"merged_at": "2026-11-06T00:47:29Z",
+"title": "feat(signals): ask before taking over a teammate's inbox claim"
+},
+"posthog#125864": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-29T20:38:25Z",
+"closed_at": "2026-10-30T15:47:22Z",
+"merged_at": "2026-10-30T15:47:21Z",
+"title": "feat(signals): route reviewerless reports to a default owner"
+},
+"posthog#126005": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-30T00:01:08Z",
+"closed_at": "2026-11-05T19:35:40Z",
+"merged_at": null,
+"title": "feat(signals): require a claim before dismissing or resolving a report"
+},
+"posthog#126306": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-10-30T12:46:20Z",
+"closed_at": "2026-11-29T15:36:45Z",
+"merged_at": null,
+"title": "feat(signals): let scouts record the source issue on a report"
+},
+"posthog#126314": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-30T12:50:42Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): register nn_with_prio_fixed_v2 as a serving challenger"
+},
+"posthog#126376": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-30T14:11:37Z",
+"closed_at": "2026-11-24T07:36:06Z",
+"merged_at": null,
+"title": "feat(signals): serve fixed project vectors and register nn_with_prio_fixed_v2"
+},
+"posthog#126685": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-30T23:31:20Z",
+"closed_at": null,
+"merged_at": null,
+"title": "chore(signals): find MCP writes that never reach the activity summary queue"
+},
+"posthog#126697": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-10-30T23:59:24Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): auto-close inactive inbox reports after N days"
+},
+"posthog#127049": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-01T19:25:15Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(signals): keep activity summary themes that rest on earlier tasks and mcp sessions"
+},
+"posthog#127285": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-02T11:10:21Z",
+"closed_at": "2026-11-19T07:34:45Z",
+"merged_at": null,
+"title": "feat(mcp): compare mcp, ask-how and hosted agent surfaces in evals"
+},
+"posthog#127287": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-02T11:10:28Z",
+"closed_at": "2026-11-20T08:37:17Z",
+"merged_at": "2026-11-20T08:37:17Z",
+"title": "feat(mcp): name more harnesses and drop structuredContent by default"
+},
+"posthog#127289": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-02T11:12:24Z",
+"closed_at": "2026-11-19T10:24:45Z",
+"merged_at": null,
+"title": "feat(mcp): add a flagged decision-request tool"
+},
+"posthog#127847": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-02T22:06:00Z",
+"closed_at": "2026-11-29T15:34:55Z",
+"merged_at": null,
+"title": "fix(signals): make personal inbox ranking reads return quickly"
+},
+"posthog#128103": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-03T10:58:47Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(signals): stop dropping a focus request when a personal ranking build is running"
+},
+"posthog#128182": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-03T12:26:12Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(signals): stop report actions starting a second pull request run"
+},
+"posthog#128183": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-03T12:26:15Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(signals): reject a report action run when its suggested prompt changed"
+},
+"posthog#128301": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-03T15:03:03Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(signals): say why a report did not auto-start when no runner qualifies"
+},
+"posthog#128677": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-03T21:12:01Z",
+"closed_at": "2026-11-25T07:35:26Z",
+"merged_at": null,
+"title": "feat(signals): cap signal volume per project and source"
+},
+"posthog#128971": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-04T09:57:00Z",
+"closed_at": "2026-11-20T08:32:39Z",
+"merged_at": "2026-11-20T08:32:39Z",
+"title": "feat(mcp): add organization-create tool"
+},
+"posthog#129174": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-04T13:13:59Z",
+"closed_at": "2026-11-25T14:34:30Z",
+"merged_at": "2026-11-25T14:34:30Z",
+"title": "perf(mcp): cut the context agents spend on tool output and schemas"
+},
+"posthog#129258": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-04T14:33:07Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): add optional allow and block regex filters to the product analytics source"
+},
+"posthog#129904": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-05T09:47:41Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): default the product analytics source to all firing alerts when turned on"
+},
+"posthog#130673": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-06T06:09:09Z",
+"closed_at": "2026-11-20T07:33:53Z",
+"merged_at": null,
+"title": "perf(signals): sort inbox search pages from the trigram matches"
+},
+"posthog#130781": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-06T10:16:53Z",
+"closed_at": "2026-11-18T17:29:43Z",
+"merged_at": null,
+"title": "feat(signals): send an inbox report read event after a scroll and 8s visible"
+},
+"posthog#130852": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-06T11:54:30Z",
+"closed_at": "2026-11-29T15:36:24Z",
+"merged_at": null,
+"title": "fix(alerts): AI judgment detector compares against the wrong baseline for seasonal series"
+},
+"posthog#131004": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-06T14:55:52Z",
+"closed_at": "2026-11-24T07:35:17Z",
+"merged_at": null,
+"title": "fix(signals): cap autostart at p1 for teams that never chose it"
+},
+"posthog#131213": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-06T19:41:56Z",
+"closed_at": "2026-11-25T14:34:33Z",
+"merged_at": null,
+"title": "MCP: tool definitions in tools mode total ~1.4M characters; the property-filter schema is inlined ~44 times"
+},
+"posthog#131447": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-08T06:17:46Z",
+"closed_at": "2026-11-20T08:32:53Z",
+"merged_at": null,
+"title": "Bug report: MCP - calls without conversation_id silently fall back to the default project"
+},
+"posthog#131455": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-08T07:37:56Z",
+"closed_at": "2026-11-23T12:59:35Z",
+"merged_at": null,
+"title": "fix(cli): show ai consent tools in posthog-cli api discovery"
+},
+"posthog#131520": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-08T19:58:04Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): tidy personalized inbox cards"
+},
+"posthog#131690": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-09T10:56:36Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(alerts): incremental prompt and cost improvements for the AI detector"
+},
+"posthog#132046": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-11-09T17:32:06Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(replay-vision): pause a scanner's scouts when it is disabled or deleted"
+},
+"posthog#132926": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-10T18:09:31Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(inbox): show Ask AI questions and notes as one discussion thread on the report"
+},
+"posthog#133107": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-10T21:53:51Z",
+"closed_at": "2026-12-01T07:44:01Z",
+"merged_at": null,
+"title": "fix(autoresearch): put the accuracy tab on one time frame"
+},
+"posthog#133120": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-10T22:12:40Z",
+"closed_at": "2026-12-01T07:43:59Z",
+"merged_at": null,
+"title": "fix(autoresearch): correct misleading copy and say why a run is not live"
+},
+"posthog#133136": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-10T22:41:26Z",
+"closed_at": "2026-12-02T16:59:20Z",
+"merged_at": null,
+"title": "feat(signals): read and change project inbox settings through the MCP"
+},
+"posthog#133202": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-10T23:56:10Z",
+"closed_at": "2026-11-25T07:33:38Z",
+"merged_at": null,
+"title": "feat(signals): default product analytics source to all firing alerts"
+},
+"posthog#133505": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-11T11:26:01Z",
+"closed_at": "2026-11-16T18:53:08Z",
+"merged_at": "2026-11-16T18:53:08Z",
+"title": "fix(signals): shorten large impact figures on inbox report rows"
+},
+"posthog#133621": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-11-11T13:47:18Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(subscriptions): offer a scout in a dashboard's subscriptions modal"
+},
+"posthog#134335": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-12T09:20:41Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): make the anomaly scout pre-check follow the run interval"
+},
+"posthog#134444": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-12T11:27:46Z",
+"closed_at": "2026-11-30T07:38:15Z",
+"merged_at": null,
+"title": "chore(signals): teach spend skill scout schedules and workflow triggers"
+},
+"posthog#134451": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-12T11:39:27Z",
+"closed_at": "2026-11-17T13:14:48Z",
+"merged_at": "2026-11-17T13:14:48Z",
+"title": "feat(signals): promote the inbox ranking model daily by default"
+},
+"posthog#134474": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-12T11:57:32Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(workflows): trigger a workflow when an alert fires"
+},
+"posthog#134502": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-12T12:11:52Z",
+"closed_at": "2026-11-18T07:49:16Z",
+"merged_at": null,
+"title": "feat(signals): add an ML features challenger for inbox ranking trained on scoring-time facts"
+},
+"posthog#134901": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-12T18:45:00Z",
+"closed_at": "2026-11-19T18:16:24Z",
+"merged_at": "2026-11-19T18:16:24Z",
+"title": "feat(signals): tell scouts who started a discussion on their report"
+},
+"posthog#135276": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-13T09:09:42Z",
+"closed_at": "2026-11-29T15:36:54Z",
+"merged_at": null,
+"title": "feat(inbox): show report tags on cards and filter the list by tag, behind a flag"
+},
+"posthog#135320": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-13T10:10:25Z",
+"closed_at": "2026-11-14T00:34:24Z",
+"merged_at": null,
+"title": "feat(signals): best-effort historical ML feature backfill with explicit provenance"
+},
+"posthog#135321": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-13T10:11:08Z",
+"closed_at": "2026-11-17T13:35:20Z",
+"merged_at": null,
+"title": "feat(signals): validate and train the ML-features experiment on a frozen historical backfill"
+},
+"posthog#135403": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-13T12:25:27Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Raise the default SQL row limit to 1000 and make agents see when a result is cut"
+},
+"posthog#135431": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-13T13:03:36Z",
+"closed_at": "2026-11-14T11:26:53Z",
+"merged_at": null,
+"title": "Train a new project's anomaly models first, so the anomaly scout has scores on day one"
+},
+"posthog#135559": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-13T15:38:57Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): one report view for home and the inbox, shaped by report type"
+},
+"posthog#135560": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-13T15:38:58Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): take an inbox report to another AI tool"
+},
+"posthog#135561": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-13T15:39:00Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): send inbox notifications as events that agents read through the mcp"
+},
+"posthog#135562": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-13T15:39:01Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(signals): let agents manage the inbox with the same rules as people"
+},
+"posthog#135563": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-13T15:39:02Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(tasks): roll out gitlab projects for tasks"
+},
+"posthog#136291": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-16T09:48:32Z",
+"closed_at": "2026-12-01T07:43:00Z",
+"merged_at": null,
+"title": "fix(alerts): finalize the investigation report after a max_tokens stop"
+},
+"posthog#136615": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-16T17:50:28Z",
+"closed_at": "2026-12-01T07:42:50Z",
+"merged_at": null,
+"title": "fix(signals): say when a personal ranking read drops its focus"
+},
+"posthog#136619": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-16T17:56:15Z",
+"closed_at": "2026-12-01T07:42:47Z",
+"merged_at": null,
+"title": "feat(autoresearch): name the states of a model with no live version"
+},
+"posthog#136676": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-16T19:55:00Z",
+"closed_at": "2026-11-18T13:49:06Z",
+"merged_at": "2026-11-18T13:49:06Z",
+"title": "feat(mcp): add guidance for empty tracing results"
+},
+"posthog#137183": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-17T14:22:08Z",
+"closed_at": "2026-12-02T23:13:00Z",
+"merged_at": "2026-12-02T23:13:00Z",
+"title": "chore(mcp): document where guidance, description and response facts go"
+},
+"posthog#137957": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-18T13:19:50Z",
+"closed_at": "2026-11-19T11:23:30Z",
+"merged_at": "2026-11-19T11:23:30Z",
+"title": "fix(mcp-store): bound upstream responses in the mcp proxy"
+},
+"posthog#138072": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-18T15:44:14Z",
+"closed_at": "2026-11-19T15:49:55Z",
+"merged_at": "2026-11-19T15:49:55Z",
+"title": "fix(mcp): unwrap stringified JSON objects in exec call input"
+},
+"posthog#138904": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-19T15:26:39Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Scout memory upkeep (dreaming): tracking issue"
+},
+"posthog#139019": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-19T17:45:15Z",
+"closed_at": "2026-12-04T07:32:23Z",
+"merged_at": null,
+"title": "feat(signals): tell a granted scout about its report actions"
+},
+"posthog#139644": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-20T16:15:42Z",
+"closed_at": "2026-12-03T02:49:42Z",
+"merged_at": "2026-12-03T02:49:42Z",
+"title": "fix(signals): add best-match reviewer fallback"
+},
+"posthog#140648": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-11-23T19:07:47Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(signals): speed up inbox section counts"
+},
+"posthog#140724": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-11-23T21:01:21Z",
+"closed_at": null,
+"merged_at": null,
+"title": "chore(mcp): load only served skills and remove the rollout flag"
+},
+"posthog#141376": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-11-24T17:23:35Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(signals): complete a plan when its steps end in closed"
+},
+"posthog#141472": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-24T18:49:14Z",
+"closed_at": "2026-12-03T18:02:19Z",
+"merged_at": "2026-12-03T18:02:19Z",
+"title": "feat(mcp): serve skills through the MCP skills extension"
+},
+"posthog#142318": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-11-25T18:15:42Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(product-analytics): anomalies tab formula labels, small values and link range"
+},
+"posthog#142385": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-11-25T20:10:32Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(alerts): check ingestion lag before an anomaly investigation verdict"
+},
+"posthog#142728": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-26T11:52:51Z",
+"closed_at": "2026-11-27T09:56:14Z",
+"merged_at": "2026-11-27T09:56:14Z",
+"title": "feat(signals): queue scout messages through owner-set routes"
+},
+"posthog#143021": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-26T18:17:14Z",
+"closed_at": "2026-11-26T20:29:38Z",
+"merged_at": "2026-11-26T20:29:38Z",
+"title": "feat(signals): test a narrow inbox ranking projection in shadow"
+},
+"posthog#143223": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-27T07:10:28Z",
+"closed_at": "2026-11-27T16:26:56Z",
+"merged_at": "2026-11-27T16:26:56Z",
+"title": "feat(signals): keep anomaly models scoring across detector changes"
+},
+"posthog#143227": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-27T07:14:56Z",
+"closed_at": "2026-11-28T13:17:28Z",
+"merged_at": null,
+"title": "feat(signals): point memory upkeep hygiene at sibling snapshots"
+},
+"posthog#143246": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-27T08:17:28Z",
+"closed_at": "2026-11-28T13:12:53Z",
+"merged_at": null,
+"title": "feat(signals): count a person's whole routing record in dreaming learnings"
+},
+"posthog#143309": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-27T10:18:00Z",
+"closed_at": "2026-11-28T17:06:39Z",
+"merged_at": null,
+"title": "feat(signals): let scout owners set the message cap per scout"
+},
+"posthog#143354": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-27T11:22:22Z",
+"closed_at": "2026-11-27T14:33:06Z",
+"merged_at": null,
+"title": "feat(signals): set a high bar for scout messages in the run prompt"
+},
+"posthog#143363": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-27T11:32:47Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Slim down the scout suggestions strip: one goal sentence and one button per row"
+},
+"posthog#144407": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-30T10:14:58Z",
+"closed_at": "2026-12-03T16:16:51Z",
+"merged_at": "2026-12-03T16:16:50Z",
+"title": "fix: tighten impersonation, shared mcp policy and wiki file checks"
+},
+"posthog#144708": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-30T15:16:24Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Proactive flags: PostHog's coding agents ship risky changes behind a feature flag"
+},
+"posthog#145361": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-12-01T11:33:22Z",
+"closed_at": null,
+"merged_at": null,
+"title": "feat(mcp): let one query tool run several query kinds"
+},
+"posthog#145916": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-12-01T20:52:20Z",
+"closed_at": "2026-12-03T18:05:47Z",
+"merged_at": "2026-12-03T18:05:47Z",
+"title": "feat(mcp): stop serving scout skills through learn"
+},
+"posthog#146397": {
+"found": true,
+"kind": "pr",
+"state": "open",
+"created_at": "2026-12-02T13:45:30Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(skills): enforce per-skill access in marketplace and ai tools"
+},
+"posthog#23123": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2024-06-20T15:30:04Z",
+"closed_at": "2026-11-07T22:12:47Z",
+"merged_at": null,
+"title": "Bug report: `completed an event for the first time` is missing"
+},
+"posthog#29916": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2025-03-13T18:39:50Z",
+"closed_at": "2026-11-06T22:06:50Z",
+"merged_at": null,
+"title": "Bug: In Cohorts, the 'set' operator filters in null values for person properties"
+},
+"posthog#43230": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2025-12-11T16:29:09Z",
+"closed_at": "2026-11-29T15:33:14Z",
+"merged_at": null,
+"title": "Behavioral cohorts on team 2 (internal testing)"
+},
+"posthog#50084": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-03-05T19:34:43Z",
+"closed_at": null,
+"merged_at": null,
+"title": "fix(flags): Add API validation for feature flag filters structure"
+},
+"posthog#53446": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-04-06T14:56:37Z",
+"closed_at": "2026-08-06T14:58:58Z",
+"merged_at": null,
+"title": "Session replay: remote config flag payload not captured"
+},
+"posthog#53990": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-04-09T21:47:26Z",
+"closed_at": "2026-07-30T18:19:32Z",
+"merged_at": null,
+"title": "Behavioral cohorts event backfilling mega-issue"
+},
+"posthog#54145": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-04-10T22:04:21Z",
+"closed_at": "2026-10-20T14:52:54Z",
+"merged_at": null,
+"title": "POC: Dedicated feature flags read store"
+},
+"posthog#56085": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-04-23T23:11:39Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Feature Request: Allow evaluation contexts to use \"AND\" in addition to \"OR\""
+},
+"posthog#57373": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-05-02T19:50:56Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Antigravity MCP Support during onboarding"
+},
+"posthog#60582": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-05-28T23:51:18Z",
+"closed_at": "2026-09-28T20:35:03Z",
+"merged_at": null,
+"title": "Behavioral cohorts: measure whether a streaming architecture unlocks greater scale"
+},
+"posthog#61793": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-06-05T06:56:17Z",
+"closed_at": null,
+"merged_at": null,
+"title": "The Feature Flags and Session Recording can only check from the Usage"
+},
+"posthog#63111": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-06-11T20:22:30Z",
+"closed_at": null,
+"merged_at": null,
+"title": "chore(flags): Migrate Feature Flag Secure API Keys to Project Secret API Keys"
+},
+"posthog#66176": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-06-25T18:47:39Z",
+"closed_at": "2026-09-30T13:47:22Z",
+"merged_at": null,
+"title": "chore(flags): Phase 2 — accept PSAK on the Django flag surfaces"
+},
+"posthog#66178": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-06-25T18:47:43Z",
+"closed_at": "2026-10-07T12:10:01Z",
+"merged_at": null,
+"title": "chore(flags): Phase 4 — customer migration with no breakage"
+},
+"posthog#66179": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-06-25T18:47:46Z",
+"closed_at": null,
+"merged_at": null,
+"title": "chore(flags): Phase 5 — deprecate and drop the plaintext columns"
+},
+"posthog#68160": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-03T09:45:35Z",
+"closed_at": "2026-09-30T07:55:45Z",
+"merged_at": null,
+"title": "feat(signals): add self-driving feature reports"
+},
+"posthog#68818": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-07T02:28:58Z",
+"closed_at": "2026-08-07T22:41:57Z",
+"merged_at": "2026-08-07T22:41:57Z",
+"title": "fix(flags): reframe local evaluation banner as informational"
+},
+"posthog#68988": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-07T15:43:31Z",
+"closed_at": "2026-07-27T02:04:39Z",
+"merged_at": "2026-07-27T02:04:39Z",
+"title": "fix(flags): accept sdk identity from request body"
+},
+"posthog#70574": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-07-13T21:21:45Z",
+"closed_at": "2026-09-28T20:35:06Z",
+"merged_at": null,
+"title": "Backfill for streaming behavioral cohorts"
+},
+"posthog#70624": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-14T05:47:41Z",
+"closed_at": "2026-07-29T02:21:47Z",
+"merged_at": "2026-07-29T02:21:47Z",
+"title": "fix(cohorts): stop reducer error on remove person from cohort"
+},
+"posthog#70655": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-14T09:25:12Z",
+"closed_at": "2026-08-05T17:23:15Z",
+"merged_at": "2026-08-05T17:23:15Z",
+"title": "fix(cohorts): retry static cohort list population on ClickHouse capacity errors"
+},
+"posthog#71030": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-15T11:06:14Z",
+"closed_at": "2026-08-07T22:30:44Z",
+"merged_at": "2026-08-07T22:30:44Z",
+"title": "fix(cohorts): don't report invalid cohort queries to error tracking"
+},
+"posthog#71634": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-16T16:36:48Z",
+"closed_at": "2026-08-05T13:02:03Z",
+"merged_at": null,
+"title": "fix(cohorts): return null from removePersonFromCohort loader"
+},
+"posthog#71650": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-16T16:56:04Z",
+"closed_at": "2026-08-27T10:57:29Z",
+"merged_at": null,
+"title": "fix(flags): don't let required evaluation contexts block experiment launch or flag auto-creation"
+},
+"posthog#71842": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-17T08:21:34Z",
+"closed_at": "2026-08-10T20:54:06Z",
+"merged_at": null,
+"title": "fix(flags): BigInt serialization error on feature flag copy failure"
+},
+"posthog#71858": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-17T09:07:37Z",
+"closed_at": "2026-08-05T17:22:53Z",
+"merged_at": "2026-08-05T17:22:52Z",
+"title": "fix(cohorts): guard cohort criteria row against unmapped behavioral value"
+},
+"posthog#71937": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-17T12:43:05Z",
+"closed_at": "2026-08-19T10:37:01Z",
+"merged_at": null,
+"title": "feat(aio): ingest OpenTelemetry evaluation results"
+},
+"posthog#72007": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-17T15:16:36Z",
+"closed_at": "2026-07-29T21:15:33Z",
+"merged_at": "2026-07-29T21:15:33Z",
+"title": "fix(cohorts): commit scene name before submit validation"
+},
+"posthog#72290": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-20T13:17:27Z",
+"closed_at": "2026-08-04T18:19:58Z",
+"merged_at": "2026-08-04T18:19:58Z",
+"title": "fix(cohorts): fetch basic payload for cohort name lookups"
+},
+"posthog#72313": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-20T14:41:57Z",
+"closed_at": "2026-07-31T13:07:32Z",
+"merged_at": null,
+"title": "fix(cohorts): stop permanently freezing repeatedly-failing cohorts"
+},
+"posthog#72371": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-20T16:24:17Z",
+"closed_at": "2026-08-05T02:36:17Z",
+"merged_at": "2026-08-05T02:36:17Z",
+"title": "fix(flags): map transient Postgres errors to retryable 503"
+},
+"posthog#72382": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-20T17:09:31Z",
+"closed_at": "2026-07-29T20:01:04Z",
+"merged_at": "2026-07-29T20:01:04Z",
+"title": "fix(cohorts): validate negation against sibling groups under outer AND"
+},
+"posthog#72460": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-20T23:32:22Z",
+"closed_at": "2026-08-13T08:10:29Z",
+"merged_at": null,
+"title": "fix(cohorts): cut reconciliation workflow's concurrent ClickHouse query footprint"
+},
+"posthog#72481": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-21T04:56:31Z",
+"closed_at": "2026-08-05T17:23:29Z",
+"merged_at": "2026-08-05T17:23:29Z",
+"title": "fix(flags): reconfirm cold-cache group types and degroup skip exception"
+},
+"posthog#72527": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-21T10:49:01Z",
+"closed_at": "2026-07-29T20:01:09Z",
+"merged_at": "2026-07-29T20:01:08Z",
+"title": "fix(cohorts): tolerate source queries without an id column when populating static cohorts"
+},
+"posthog#72591": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-07-21T14:09:45Z",
+"closed_at": "2026-07-27T16:42:09Z",
+"merged_at": null,
+"title": "Email tracking-pixel consent for workflow emails (CNIL compliance)"
+},
+"posthog#72708": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-21T18:29:40Z",
+"closed_at": "2026-07-30T03:49:44Z",
+"merged_at": null,
+"title": "feat(cohorts): backfill reconcile snapshot"
+},
+"posthog#72915": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-22T14:52:43Z",
+"closed_at": "2026-07-28T17:49:33Z",
+"merged_at": null,
+"title": "fix(cohorts): bypass warehouse access control in cohort recalculation"
+},
+"posthog#72990": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-22T19:46:38Z",
+"closed_at": "2026-08-04T00:21:39Z",
+"merged_at": "2026-08-04T00:21:39Z",
+"title": "feat(flags): add flag_evaluations ClickHouse table"
+},
+"posthog#72992": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-22T19:56:21Z",
+"closed_at": "2026-07-31T00:13:48Z",
+"merged_at": "2026-07-31T00:13:48Z",
+"title": "feat(flags): add starts_with and ends_with property filter operators"
+},
+"posthog#73041": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-22T23:45:58Z",
+"closed_at": "2026-08-05T21:53:26Z",
+"merged_at": "2026-08-05T21:53:26Z",
+"title": "fix(flags): accept key param aliases on feature-flag-get-definition-by-key"
+},
+"posthog#73277": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-23T15:31:46Z",
+"closed_at": "2026-08-05T13:14:46Z",
+"merged_at": null,
+"title": "feat(data-warehouse): BI insight builder in the SQL editor Visualization tab"
+},
+"posthog#73634": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-24T21:16:37Z",
+"closed_at": "2026-07-28T14:16:01Z",
+"merged_at": "2026-07-28T14:16:01Z",
+"title": "chore(cohorts): add oracle modes to parity harness"
+},
+"posthog#73653": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-07-24T23:47:30Z",
+"closed_at": "2026-11-20T08:32:33Z",
+"merged_at": null,
+"title": "mcp: let clients filter or disable the resources the server advertises"
+},
+"posthog#73814": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-07-27T05:22:42Z",
+"closed_at": null,
+"merged_at": null,
+"title": "MCP analytics: handle multiple MCP servers in one project"
+},
+"posthog#73867": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-27T09:43:19Z",
+"closed_at": "2026-08-04T18:22:50Z",
+"merged_at": "2026-08-04T18:22:50Z",
+"title": "fix(cohorts): inline positional GROUP BY/ORDER BY in static cohort queries"
+},
+"posthog#73890": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-27T11:19:22Z",
+"closed_at": "2026-08-06T17:45:45Z",
+"merged_at": null,
+"title": "fix(feature-flags): avoid integer cast on non-numeric replay linked flag id"
+},
+"posthog#73989": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-27T16:49:38Z",
+"closed_at": "2026-08-24T07:58:39Z",
+"merged_at": null,
+"title": "feat(flags): realtime flags poc"
+},
+"posthog#74096": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-28T04:22:50Z",
+"closed_at": "2026-08-17T19:52:17Z",
+"merged_at": "2026-08-17T19:52:17Z",
+"title": "fix(flags): keep release-condition edits dirty during background reconciles"
+},
+"posthog#74312": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-07-28T18:24:55Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Migrate SSE endpoints to a k8s streaming tier"
+},
+"posthog#74397": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-28T21:53:51Z",
+"closed_at": "2026-08-20T09:20:37Z",
+"merged_at": "2026-08-20T09:20:37Z",
+"title": "fix(flags): don't let geoip overwrite supplied person properties"
+},
+"posthog#74411": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-28T22:09:58Z",
+"closed_at": "2026-08-11T21:15:31Z",
+"merged_at": "2026-08-11T21:15:31Z",
+"title": "fix(flags): make the last-called sync recover from ClickHouse failures"
+},
+"posthog#74510": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-07-29T05:00:04Z",
+"closed_at": null,
+"merged_at": null,
+"title": "[Bug] Mobile remote config can return sessionRecording=false due to a cache that doesn't vary by User-Agent"
+},
+"posthog#75203": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-30T05:48:30Z",
+"closed_at": "2026-08-12T19:04:24Z",
+"merged_at": "2026-08-12T19:04:24Z",
+"title": "fix(cohorts): dedup static cohort membership in joins"
+},
+"posthog#75624": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-30T15:51:26Z",
+"closed_at": "2026-08-12T18:55:59Z",
+"merged_at": "2026-08-12T18:55:58Z",
+"title": "fix(cohorts): reject trends actor cohorts saved without a day"
+},
+"posthog#75780": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-30T21:44:58Z",
+"closed_at": "2026-08-20T20:43:51Z",
+"merged_at": "2026-08-20T20:43:51Z",
+"title": "feat(cohorts): report IDs that matched no person on static cohort import"
+},
+"posthog#75938": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-31T12:22:22Z",
+"closed_at": "2026-08-21T20:50:07Z",
+"merged_at": "2026-08-21T20:50:07Z",
+"title": "fix(feature-previews): stop the enrollment toggle from lying on self-hosted"
+},
+"posthog#75942": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-31T12:32:07Z",
+"closed_at": "2026-08-27T10:56:50Z",
+"merged_at": null,
+"title": "fix(flags): explain why event properties don't appear in release conditions"
+},
+"posthog#75972": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-07-31T13:30:28Z",
+"closed_at": "2026-08-28T14:12:21Z",
+"merged_at": "2026-08-28T14:12:21Z",
+"title": "fix(cohorts): stop server-side cursor scan in dependency cache warm"
+},
+"posthog#76072": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-07-31T19:11:17Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Sidebar customization v2"
+},
+"posthog#76293": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-03-30T19:53:19Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Feature request: GitLab support"
+},
+"posthog#76424": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-02T14:25:44Z",
+"closed_at": "2026-08-24T16:09:30Z",
+"merged_at": "2026-08-24T16:09:30Z",
+"title": "fix(cohorts): apply full HogQL global settings to recalculation query"
+},
+"posthog#76996": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-03T22:56:21Z",
+"closed_at": "2026-08-13T12:12:15Z",
+"merged_at": "2026-08-13T12:12:15Z",
+"title": "fix(flags): warn when scheduling variant updates that nobody will see"
+},
+"posthog#77217": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-04T09:47:49Z",
+"closed_at": "2026-09-09T07:49:10Z",
+"merged_at": null,
+"title": "fix(flags): stop reading team timezone inside schedule edit reducers"
+},
+"posthog#77337": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-04T12:15:24Z",
+"closed_at": "2026-08-27T19:19:08Z",
+"merged_at": "2026-08-27T19:19:08Z",
+"title": "fix(cohorts): retry calculate_cohort_ch on cancelled-query and Postgres transient errors"
+},
+"posthog#77435": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-04T13:34:03Z",
+"closed_at": "2026-08-10T22:49:34Z",
+"merged_at": "2026-08-10T22:49:34Z",
+"title": "fix(flags): stop re-raising ClickHouse errors from enriched analytics task"
+},
+"posthog#77475": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-04T14:07:19Z",
+"closed_at": "2026-08-25T07:50:35Z",
+"merged_at": null,
+"title": "fix(flags): word archive dependency error correctly, stop reporting it to error tracking"
+},
+"posthog#77598": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-04T15:38:10Z",
+"closed_at": "2026-08-13T17:32:58Z",
+"merged_at": "2026-08-13T17:32:58Z",
+"title": "fix(flags): keep the replay linked flag key in sync on rename"
+},
+"posthog#78459": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-05T16:47:49Z",
+"closed_at": "2026-08-10T19:26:29Z",
+"merged_at": null,
+"title": "Automate product enablement for self driving onboarding"
+},
+"posthog#78460": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-05T16:48:00Z",
+"closed_at": "2026-08-10T19:26:42Z",
+"merged_at": null,
+"title": "Improve use case journey for self driving"
+},
+"posthog#78461": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-05T16:48:18Z",
+"closed_at": "2026-08-11T20:32:38Z",
+"merged_at": null,
+"title": "Initial rollout for self driving onboarding"
+},
+"posthog#78475": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-05T17:10:59Z",
+"closed_at": "2026-08-07T12:43:24Z",
+"merged_at": null,
+"title": "Redesign authentication page"
+},
+"posthog#78678": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-06T04:49:30Z",
+"closed_at": "2026-09-10T22:18:50Z",
+"merged_at": "2026-09-10T22:18:50Z",
+"title": "fix(mcp): preserve group targeting on update-feature-flag"
+},
+"posthog#79187": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-06T20:00:45Z",
+"closed_at": "2026-08-13T17:45:16Z",
+"merged_at": null,
+"title": "Feature flags: cohort property filters can fail open when person properties were never fetched"
+},
+"posthog#79807": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-07T18:12:46Z",
+"closed_at": "2026-08-27T19:16:40Z",
+"merged_at": "2026-08-27T19:16:40Z",
+"title": "chore(clickhouse): drop precalculated warpstream kafka engine tables"
+},
+"posthog#79808": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-07T18:13:07Z",
+"closed_at": "2026-08-24T14:00:49Z",
+"merged_at": null,
+"title": "chore(cohorts): remove the cdp cohort membership consumer"
+},
+"posthog#80291": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-10T06:05:34Z",
+"closed_at": "2026-09-28T20:35:08Z",
+"merged_at": null,
+"title": "Prod-ready realtime behavioral cohorts"
+},
+"posthog#81552": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-11T21:15:42Z",
+"closed_at": "2026-08-12T17:19:47Z",
+"merged_at": null,
+"title": "Self-driving empty state screen"
+},
+"posthog#81622": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-08-12T01:07:36Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Allow launched experiments to turn into new scouts"
+},
+"posthog#82082": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-12T17:37:27Z",
+"closed_at": "2026-08-25T13:48:03Z",
+"merged_at": "2026-08-25T13:48:03Z",
+"title": "fix(cohorts): accept BOM-prefixed CSV when building a static cohort"
+},
+"posthog#82624": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-13T14:03:59Z",
+"closed_at": "2026-11-27T14:43:31Z",
+"merged_at": null,
+"title": "Decommission warpstream-calculated-events: precalculated tables and cohort membership"
+},
+"posthog#83394": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-14T20:57:50Z",
+"closed_at": "2026-09-02T18:16:55Z",
+"merged_at": null,
+"title": "Add evaluation_context selector to Experiments creation form"
+},
+"posthog#83403": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-14T21:43:43Z",
+"closed_at": "2026-08-28T22:07:43Z",
+"merged_at": "2026-08-28T22:07:43Z",
+"title": "feat(flags): add evaluation context selector to experiment creation"
+},
+"posthog#83866": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-17T16:43:32Z",
+"closed_at": "2026-08-25T20:34:43Z",
+"merged_at": "2026-08-25T20:34:43Z",
+"title": "fix(flags): explain silent cohort non-match in flag evaluation"
+},
+"posthog#83910": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-17T19:14:33Z",
+"closed_at": "2026-08-26T19:10:48Z",
+"merged_at": "2026-08-26T19:10:48Z",
+"title": "feat(cohorts): audit and cancel wedged cohort backfill runs before enabling the finalizer"
+},
+"posthog#84886": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-18T20:23:54Z",
+"closed_at": "2026-08-26T17:35:05Z",
+"merged_at": "2026-08-26T17:35:05Z",
+"title": "feat(flags): verify realtime cohort classification in resave_cohorts"
+},
+"posthog#85854": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-19T17:10:01Z",
+"closed_at": "2026-09-09T17:30:30Z",
+"merged_at": null,
+"title": "Implement new wizard run system"
+},
+"posthog#86291": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-20T10:42:53Z",
+"closed_at": "2026-08-25T18:30:57Z",
+"merged_at": "2026-08-25T18:30:57Z",
+"title": "feat(flags): shadow-route $feature_flag_called into flag_evaluations"
+},
+"posthog#86720": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-20T17:50:22Z",
+"closed_at": "2026-08-26T18:13:53Z",
+"merged_at": "2026-08-26T18:13:52Z",
+"title": "fix(flags): keep the replay relink alive under activity-signal muting"
+},
+"posthog#87049": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-21T11:34:57Z",
+"closed_at": "2026-08-25T09:26:18Z",
+"merged_at": "2026-08-25T09:26:18Z",
+"title": "feat(flags): attribute hypercache verifier fixes to the primary writer"
+},
+"posthog#87269": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-21T18:11:45Z",
+"closed_at": "2026-08-28T19:11:15Z",
+"merged_at": "2026-08-28T19:11:15Z",
+"title": "feat(wizard): mint scoped gateway tokens per run"
+},
+"posthog#87578": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-23T19:06:57Z",
+"closed_at": "2026-09-18T07:47:32Z",
+"merged_at": null,
+"title": "fix(cohorts): emit SLO gauges via pushgateway and lock the coordinator"
+},
+"posthog#87609": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-23T23:36:18Z",
+"closed_at": "2026-09-07T15:25:01Z",
+"merged_at": "2026-09-07T15:25:01Z",
+"title": "feat(flags): show billable request usage by SDK"
+},
+"posthog#87812": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-24T13:04:10Z",
+"closed_at": "2026-08-26T19:41:09Z",
+"merged_at": "2026-08-26T19:41:09Z",
+"title": "feat(flags): show approval state on scheduled flag changes"
+},
+"posthog#87891": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-24T14:35:41Z",
+"closed_at": "2026-08-25T10:42:17Z",
+"merged_at": "2026-08-25T10:42:17Z",
+"title": "feat(flags): add shadow compare mode to the flags cache builder"
+},
+"posthog#88017": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-24T16:55:18Z",
+"closed_at": "2026-10-20T14:51:50Z",
+"merged_at": null,
+"title": "Cut over realtime cohort membership output to cohort_membership_changed"
+},
+"posthog#88126": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-24T20:54:24Z",
+"closed_at": "2026-10-19T23:33:58Z",
+"merged_at": null,
+"title": "Stop advertising `$feature_flag_called` in taxonomy, autocomplete, and product surfaces"
+},
+"posthog#88127": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-08-24T20:56:38Z",
+"closed_at": "2026-11-19T23:42:08Z",
+"merged_at": null,
+"title": "Add the organization-scoped gate for `flag_evaluations` routing"
+},
+"posthog#90904": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-28T13:52:14Z",
+"closed_at": "2026-09-29T23:35:03Z",
+"merged_at": "2026-09-29T23:35:03Z",
+"title": "fix(cohorts): avoid enqueuing flags cache rebuilds per cohort"
+},
+"posthog#92668": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-01T15:27:07Z",
+"closed_at": "2026-09-24T14:20:36Z",
+"merged_at": null,
+"title": "fix(flags): size flags by recently active persons, not all-time count"
+},
+"posthog#92840": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-01T18:48:46Z",
+"closed_at": "2026-09-09T21:28:04Z",
+"merged_at": "2026-09-09T21:28:04Z",
+"title": "feat(flags): hide $feature_flag_called from query builders"
+},
+"posthog#92995": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-01T23:50:20Z",
+"closed_at": "2026-09-10T21:44:25Z",
+"merged_at": "2026-09-10T21:44:25Z",
+"title": "feat(flags): expose flag_evaluations in HogQL behind an org flag"
+},
+"posthog#93847": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-02T22:03:52Z",
+"closed_at": "2026-09-15T19:05:18Z",
+"merged_at": "2026-09-15T19:05:18Z",
+"title": "chore(stamphog): drop the legacy gateway credential path"
+},
+"posthog#93867": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-09-02T22:55:45Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Roll out Slack MCP in production"
+},
+"posthog#94494": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-03T19:17:48Z",
+"closed_at": "2026-09-08T18:31:51Z",
+"merged_at": "2026-09-08T18:31:51Z",
+"title": "feat(data-warehouse): route semantic enrichment through the ai-gateway"
+},
+"posthog#95189": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-04T13:03:55Z",
+"closed_at": "2026-09-10T11:55:18Z",
+"merged_at": "2026-09-10T11:55:18Z",
+"title": "feat(flags): detect stale flag health issues"
+},
+"posthog#96581": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-08T12:37:24Z",
+"closed_at": "2026-10-07T23:45:14Z",
+"merged_at": "2026-10-07T23:45:14Z",
+"title": "fix(flags): make the scheduled rollout timeline show real reach"
+},
+"posthog#96662": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-08T13:20:27Z",
+"closed_at": "2026-09-11T13:35:45Z",
+"merged_at": "2026-09-11T13:35:45Z",
+"title": "feat(flags): push coverage stats for the flag definitions cache"
+},
+"posthog#96827": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-08T17:21:40Z",
+"closed_at": "2026-09-21T12:45:56Z",
+"merged_at": null,
+"title": "feat(flags): ramp the Rust cache writer on the invalidation path to 100%"
+},
+"posthog#96828": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-09-08T17:22:26Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Make Rust the single writer for the HyperCache estate"
+},
+"posthog#97027": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-08T22:30:04Z",
+"closed_at": "2026-09-09T22:48:31Z",
+"merged_at": "2026-09-09T22:48:31Z",
+"title": "chore(flags): drop unused property columns from flag_evaluations"
+},
+"posthog#97321": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-09T11:06:51Z",
+"closed_at": "2026-11-29T15:25:38Z",
+"merged_at": null,
+"title": "feat(signals): show staff what each scout costs per day, per run, and per report"
+},
+"posthog#98879": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-11T00:02:14Z",
+"closed_at": "2026-11-06T11:11:33Z",
+"merged_at": null,
+"title": "fix(flags): one unparseable property filter takes down flag evaluation for the whole team"
+},
+"posthog#99712": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-12T18:33:59Z",
+"closed_at": "2026-10-29T07:39:07Z",
+"merged_at": null,
+"title": "feat(flags): notify on flag changes and stale flags from the flag page"
+},
+"posthog#99986": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-09-14T09:34:36Z",
+"closed_at": "2026-09-29T12:31:54Z",
+"merged_at": "2026-09-29T12:31:54Z",
+"title": "feat(tasks): persist gateway-backed task run costs"
+},
+"posthog-android#853": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-10-09T17:41:10Z",
+"closed_at": "2026-10-20T20:35:40Z",
+"merged_at": "2026-10-20T20:35:40Z",
+"title": "feat(server): add OpenFeature provider for posthog-server"
+},
+"posthog-cloud-infra#9865": {
+"found": false
+},
+"posthog-cloud-infra#9879": {
+"found": false
+},
+"posthog-cloud-infra#9939": {
+"found": false
+},
+"posthog-flutter#220": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2025-11-23T14:24:05Z",
+"closed_at": "2026-04-21T10:02:12Z",
+"merged_at": null,
+"title": "Add Dio interceptor for capturing network events with Posthog"
+},
+"posthog-flutter#496": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-06-26T11:13:23Z",
+"closed_at": "2026-07-30T15:16:56Z",
+"merged_at": null,
+"title": "Flutter web canvas recordings don't support masking of painted Text widgets"
+},
+"posthog-ios#200": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2024-09-22T18:58:36Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Session replay for macOS"
+},
+"posthog-ios#204": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2024-10-02T07:17:45Z",
+"closed_at": null,
+"merged_at": null,
+"title": "Refactor network logs instrumentation for session replay"
+},
+"posthog-ios#813": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-09-10T07:22:57Z",
+"closed_at": "2026-11-07T20:01:41Z",
+"merged_at": null,
+"title": "Investigate main-run-loop scheduling for session replay instead of the global layout swizzle"
+},
+"posthog-js#2167": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2024-02-01T13:51:22Z",
+"closed_at": "2026-08-26T05:54:07Z",
+"merged_at": null,
+"title": "`expo-router` touch events support"
+},
+"posthog-js#5652": {
+"found": true,
+"kind": "issue",
+"state": "open",
+"created_at": "2026-11-10T16:19:23Z",
+"closed_at": null,
+"merged_at": null,
+"title": "@posthog/browser: track remaining posthog-js migration work"
+},
+"posthog-js#5695": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2026-11-12T15:22:48Z",
+"closed_at": "2026-12-01T23:10:04Z",
+"merged_at": null,
+"title": "Exception autocapture drops errors thrown before exception-autocapture.js lazy-loads"
+},
+"posthog-python#103": {
+"found": true,
+"kind": "issue",
+"state": "closed",
+"created_at": "2023-10-18T11:03:28Z",
+"closed_at": "2026-08-31T06:34:06Z",
+"merged_at": null,
+"title": "Create an async version of posthog-python"
+},
+"posthog.com#22706": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-11-23T09:38:09Z",
+"closed_at": "2026-12-04T03:47:31Z",
+"merged_at": "2026-12-04T03:47:31Z",
+"title": "docs(teams): update context and mcp q4 objectives"
+},
+"requests-for-comments-internal#1169": {
+"found": false
+},
+"requests-for-comments-internal#1218": {
+"found": false
+},
+"requests-for-comments-internal#1298": {
+"found": false
+},
+"requests-for-comments-internal#1312": {
+"found": false
+},
+"wizard#1130": {
+"found": true,
+"kind": "pr",
+"state": "closed",
+"created_at": "2026-08-21T18:12:53Z",
+"closed_at": "2026-08-28T18:27:07Z",
+"merged_at": "2026-08-28T18:27:07Z",
+"title": "feat(gateway): use server-minted scoped tokens for model calls"
+}
+}

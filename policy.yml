@@ -1,0 +1,27 @@
+# Approval policy for the sprint commitment engine.
+# mode: shadow means the engine drafts and logs, and nothing leaves it.
+mode: shadow
+rules: v1        # the rule set in production; v2 lost precision on the held-out sprints and is not shipped
+goal:
+  metric: share of planned sprint items delivered by sprint end (kept / items with a known outcome)
+  unit: team, per sprint
+checkpoints:
+  - plan_posted      # score every item as soon as a team posts its plan
+  - day_7            # mid-sprint check, 7 days after the sprint starts
+actions:
+  flag_item:
+    allowed: true
+    needs_approval: false      # internal only: adds the item to the at-risk list
+  draft_nudge:
+    allowed: true
+    needs_approval: false      # a draft is written to the action log, never sent
+  send_nudge_dm:
+    allowed: true
+    needs_approval: true       # a person clicks approve; in shadow mode it is held
+  comment_on_issue:
+    allowed: false             # never posts in public threads
+  change_labels_or_plans:
+    allowed: false
+limits:
+  max_nudges_per_owner_per_sprint: 1
+  quiet_hours_utc: [22, 7]

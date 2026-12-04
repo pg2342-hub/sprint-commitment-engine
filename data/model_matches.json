@@ -1,0 +1,2141 @@
+{
+ "items": {
+  "s2-batch-exports-02": {
+   "status": "unknown",
+   "reason": "The retro does not mention SLA alerts or noisy alerting."
+  },
+  "s2-batch-exports-04": {
+   "status": "unknown",
+   "reason": "Retro mentions an agent skill for the HogQL export release and integration migrations, but not making integrations easier for agents."
+  },
+  "s2-batch-exports-05": {
+   "status": "unknown",
+   "reason": "The retro does not mention a resource-based allocator or auto-scaler for workers."
+  },
+  "s1-feature-flags-00": {
+   "status": "slipped",
+   "reason": "Several flag_evaluations PRs merged, but the table is only 'almost ready for a live shadow route'."
+  },
+  "s1-feature-flags-01": {
+   "status": "kept",
+   "reason": "Auto-created flag usage dashboards are gone, replaced by inline charts, plus a cleanup command for leftover insights."
+  },
+  "s1-feature-flags-02": {
+   "status": "kept",
+   "reason": "PR 'fix(flags): BigInt serialization error on feature flag copy failure' is listed as merged."
+  },
+  "s1-feature-flags-03": {
+   "status": "kept",
+   "reason": "PR with this exact title is listed as merged."
+  },
+  "s1-feature-flags-04": {
+   "status": "kept",
+   "reason": "PR with this exact title is listed as merged."
+  },
+  "s1-feature-flags-05": {
+   "status": "kept",
+   "reason": "PR with this exact title is listed as merged."
+  },
+  "s1-feature-flags-06": {
+   "status": "unknown",
+   "reason": "Only a different last-called sync PR about recovering from ClickHouse failures is listed; no clear match."
+  },
+  "s1-feature-flags-07": {
+   "status": "partial",
+   "reason": "Only #75938 (feature-previews toggle fix) appears among merged PRs; #77217 and #71650 are not mentioned."
+  },
+  "s1-feature-flags-08": {
+   "status": "slipped",
+   "reason": "Retro says the streaming cohort work paused."
+  },
+  "s1-feature-flags-09": {
+   "status": "kept",
+   "reason": "Fixed the cohort filter that failed open when person properties were pending."
+  },
+  "s1-feature-flags-10": {
+   "status": "unknown",
+   "reason": "No mention of removing the cdp cohort membership consumer."
+  },
+  "s1-feature-flags-11": {
+   "status": "slipped",
+   "reason": "Retro says removal of warpstream-calculated-events was only begun; topics marked deletable."
+  },
+  "s1-feature-flags-12": {
+   "status": "unknown",
+   "reason": "No mention of retrying calculate_cohort_ch on transient errors."
+  },
+  "s1-feature-flags-13": {
+   "status": "partial",
+   "reason": "#76424, #74096 and #75203 are listed as merged; #75972 is not mentioned."
+  },
+  "s1-feature-flags-14": {
+   "status": "slipped",
+   "reason": "Retro says the team is still investigating JWT for cross-app access."
+  },
+  "s1-feature-flags-15": {
+   "status": "kept",
+   "reason": "Shipped structural and cross-field validation for flag filters."
+  },
+  "s1-feature-flags-16": {
+   "status": "unknown",
+   "reason": "No mention of reducing reconciliation workflow ClickHouse query footprint."
+  },
+  "s1-feature-flags-17": {
+   "status": "slipped",
+   "reason": "PSAK stays on hold while JWT is investigated."
+  },
+  "s1-feature-flags-18": {
+   "status": "partial",
+   "reason": "#76996, #75624 and #75780 are merged; #77475, #74510 and #75942 are not mentioned."
+  },
+  "s1-feature-flags-19": {
+   "status": "slipped",
+   "reason": "Outcome taken from the retro."
+  },
+  "s1-feature-flags-20": {
+   "status": "slipped",
+   "reason": "Streaming cohort work paused."
+  },
+  "s1-feature-flags-21": {
+   "status": "slipped",
+   "reason": "Streaming cohort work paused."
+  },
+  "s1-feature-flags-22": {
+   "status": "unknown",
+   "reason": "No mention of a dedicated flags read store POC."
+  },
+  "s1-feature-flags-23": {
+   "status": "unknown",
+   "reason": "No mention of AND support for evaluation contexts."
+  },
+  "s1-feature-flags-24": {
+   "status": "unknown",
+   "reason": "No mention of a realtime flags POC."
+  },
+  "s1-feature-flags-25": {
+   "status": "unknown",
+   "reason": "No mention of porting HyperCache building to Rust."
+  },
+  "s1-feature-flags-26": {
+   "status": "unknown",
+   "reason": "No mention of an evaluation_context selector in the experiments form."
+  },
+  "s6-client-libraries-01": {
+   "status": "dropped",
+   "reason": "The diagnostic events work is marked red and dropped for now, waiting for the new events table at end of November."
+  },
+  "s6-client-libraries-02": {
+   "status": "dropped",
+   "reason": "The diagnostics capture effort is red and dropped for now, pending the new events table in late November."
+  },
+  "s3-growth-01": {
+   "status": "slipped",
+   "reason": "Retro marks monitoring the new sidebar campaigns with a construction emoji (🚧), indicating it is still in progress."
+  },
+  "s3-data-modeling-02": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker or comment on progress."
+  },
+  "s3-data-modeling-03": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker or comment on progress."
+  },
+  "s3-data-modeling-06": {
+   "status": "slipped",
+   "reason": "Marked parked (🅿️); still investigating the free tier, leaning towards not allowing ClickHouse at all, so blocking was not implemented."
+  },
+  "s3-data-tools-00": {
+   "status": "unknown",
+   "reason": "Retro only lists \"TODO\" under this item, giving no clear status."
+  },
+  "s3-data-tools-01": {
+   "status": "slipped",
+   "reason": "Notebook widgets still being wrapped up; BI tasklist not reached."
+  },
+  "s3-data-tools-02": {
+   "status": "unknown",
+   "reason": "Retro only lists \"TODO\" under this item, giving no clear status."
+  },
+  "s3-data-tools-03": {
+   "status": "unknown",
+   "reason": "Retro only lists \"TODO\" under this item, giving no clear status."
+  },
+  "s3-data-tools-04": {
+   "status": "unknown",
+   "reason": "Retro does not mention moving things off HogQL."
+  },
+  "s2-web-analytics-12": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or outcome."
+  },
+  "s2-web-analytics-13": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or outcome."
+  },
+  "s2-web-analytics-14": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or outcome."
+  },
+  "s2-web-analytics-15": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or outcome."
+  },
+  "s2-web-analytics-16": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or outcome."
+  },
+  "s2-web-analytics-17": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or outcome."
+  },
+  "s2-web-analytics-18": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or outcome."
+  },
+  "s2-workflows-22": {
+   "status": "unknown",
+   "reason": "Retro lists the item verbatim without any checkbox or status marker."
+  },
+  "s2-workflows-23": {
+   "status": "unknown",
+   "reason": "Retro repeats the item verbatim with no status indication."
+  },
+  "s2-workflows-24": {
+   "status": "unknown",
+   "reason": "Retro repeats the item verbatim with no checkbox or status word."
+  },
+  "s6-cloud-foundations-00": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s6-cloud-foundations-01": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s6-cloud-foundations-11": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s6-context-&-mcp-00": {
+   "status": "kept",
+   "reason": "Green: the PostHog plugin now installs natively in Antigravity, with its skills and the MCP."
+  },
+  "s6-context-&-mcp-01": {
+   "status": "kept",
+   "reason": "Green: built a weekly MCP tool health report for each owning team, running in shadow mode."
+  },
+  "s6-context-&-mcp-02": {
+   "status": "slipped",
+   "reason": "Yellow (in progress): stopped prompting ChatGPT/Codex users to reauthorize; root cause was an OpenAI scope list updated November 2."
+  },
+  "s6-context-&-mcp-04": {
+   "status": "slipped",
+   "reason": "White: the repeatable MCP eval baseline was not started during the sprint."
+  },
+  "s6-context-&-mcp-05": {
+   "status": "kept",
+   "reason": "Green: ran a big batch of MCP user interviews, now paused, with findings reported."
+  },
+  "s6-context-&-mcp-06": {
+   "status": "unknown",
+   "reason": "The retro mentions shipping context lookup with outcome tracking, but nothing clearly about monitoring the context layer."
+  },
+  "s6-context-&-mcp-07": {
+   "status": "kept",
+   "reason": "The retro confirms this person was off all sprint, as planned."
+  },
+  "s6-context-&-mcp-08": {
+   "status": "kept",
+   "reason": "Green: corrected the handbook's guidance on where to publish skills and how users install them."
+  },
+  "s6-context-&-mcp-10": {
+   "status": "slipped",
+   "reason": "White: letting an agent ask a person for a decision and resume only started on November 2."
+  },
+  "s6-context-&-mcp-12": {
+   "status": "slipped",
+   "reason": "Yellow: the research desk for coordinating customer interview recruiting is still in draft."
+  },
+  "s6-context-&-mcp-14": {
+   "status": "slipped",
+   "reason": "Yellow: MCP Events rebuilt as a smaller stack; the base PR is ready and the other two are in draft."
+  },
+  "s6-context-&-mcp-15": {
+   "status": "unknown",
+   "reason": "Context lookup shipped behind a flag, but there is no clear mention of the context-selection runtime or Tasks integration."
+  },
+  "s6-context-&-mcp-16": {
+   "status": "unknown",
+   "reason": "The retro does not say whether product teams took ownership of tool-health findings or skill guidance."
+  },
+  "s0-workflows-15": {
+   "status": "unknown",
+   "reason": "The retro does not mention rolling out new CDP pricing anywhere."
+  },
+  "s0-product-analytics-03": {
+   "status": "unknown",
+   "reason": "The retro lists 'RFC for updated events pricing' with no status marker or outcome."
+  },
+  "s0-product-analytics-04": {
+   "status": "unknown",
+   "reason": "The retro lists 'Follow through on BI editor' with no status marker or outcome."
+  },
+  "s1-cloud-platform-06": {
+   "status": "dropped",
+   "reason": "The item is struck through in the retro with the note \"UI can do this\", indicating it was deliberately not pursued."
+  },
+  "s6-query-performance-00": {
+   "status": "kept",
+   "reason": "Retro reports hardened queries under load: retry-after on concurrency 429s and bounded retries after ClickHouse capacity failures."
+  },
+  "s6-query-performance-01": {
+   "status": "unknown",
+   "reason": "The retro does not mention performance or experience dashboards."
+  },
+  "s6-query-performance-02": {
+   "status": "slipped",
+   "reason": "Only groundwork for a safe rollout was done, with a staff-gated switch to the native events table; not yet shipped or validated."
+  },
+  "s6-query-performance-03": {
+   "status": "partial",
+   "reason": "Rollout groundwork and native-events correctness fixes landed, but production smoke tests and the actual rollout are not reported."
+  },
+  "s2-feature-flags-00": {
+   "status": "kept",
+   "reason": "Merged PR listed: shadow-route $feature_flag_called into flag_evaluations."
+  },
+  "s2-feature-flags-01": {
+   "status": "slipped",
+   "reason": "Retro says work on removing $feature_flag_called from taxonomy and autocomplete surfaces is still ongoing."
+  },
+  "s2-feature-flags-02": {
+   "status": "unknown",
+   "reason": "No mention of an organization-scoped gate for flag_evaluations routing."
+  },
+  "s2-feature-flags-03": {
+   "status": "kept",
+   "reason": "Merged PR listed: keep the replay relink alive under activity-signal muting."
+  },
+  "s2-feature-flags-04": {
+   "status": "unknown",
+   "reason": "No mention of schedule edit reducers or team timezone fix."
+  },
+  "s2-feature-flags-05": {
+   "status": "unknown",
+   "reason": "No PR or note about preserving group targeting on update-feature-flag."
+  },
+  "s2-feature-flags-06": {
+   "status": "unknown",
+   "reason": "No mention of required evaluation contexts blocking experiment launch or auto-creation."
+  },
+  "s2-feature-flags-07": {
+   "status": "partial",
+   "reason": "Major progress decommissioning; producer drop and posthog#79807 merged, but other listed sub-items not confirmed."
+  },
+  "s2-feature-flags-08": {
+   "status": "slipped",
+   "reason": "Retro says the realtime cohorts effort was pushed forward, not completed."
+  },
+  "s2-feature-flags-09": {
+   "status": "kept",
+   "reason": "Merged PR listed: verify realtime cohort classification in resave_cohorts."
+  },
+  "s2-feature-flags-10": {
+   "status": "kept",
+   "reason": "Merged PR listed: audit and cancel wedged cohort backfill runs before enabling the finalizer."
+  },
+  "s2-feature-flags-11": {
+   "status": "kept",
+   "reason": "Merged PR listed: add evaluation context selector to experiment creation."
+  },
+  "s2-feature-flags-12": {
+   "status": "kept",
+   "reason": "Merged PR listed: retry calculate_cohort_ch on cancelled-query and Postgres transient errors."
+  },
+  "s2-feature-flags-13": {
+   "status": "kept",
+   "reason": "Merged PR listed: stop server-side cursor scan in dependency cache warm."
+  },
+  "s2-feature-flags-14": {
+   "status": "slipped",
+   "reason": "Retro says the cohort_membership_changed cutover was advanced, not finished."
+  },
+  "s2-feature-flags-15": {
+   "status": "slipped",
+   "reason": "Retro says the streaming cohort backfill was advanced with many PRs, still in progress."
+  },
+  "s2-feature-flags-16": {
+   "status": "unknown",
+   "reason": "No mention of measuring whether streaming architecture unlocks greater scale."
+  },
+  "s2-feature-flags-17": {
+   "status": "unknown",
+   "reason": "No PR about pushgateway SLO gauges or coordinator lock; only unrelated SLO alert tweaks."
+  },
+  "s2-feature-flags-18": {
+   "status": "unknown",
+   "reason": "No mention of a realtime flags RFC."
+  },
+  "s2-feature-flags-19": {
+   "status": "unknown",
+   "reason": "No mention of a dedicated feature flags read store POC."
+  },
+  "s2-feature-flags-20": {
+   "status": "unknown",
+   "reason": "No mention of AND support for evaluation contexts."
+  },
+  "s2-feature-flags-21": {
+   "status": "kept",
+   "reason": "Retro says flag filter validation shipped; PR enforcing filters validation merged."
+  },
+  "s2-feature-flags-22": {
+   "status": "kept",
+   "reason": "Merged PR listed: show billable request usage by SDK."
+  },
+  "s2-feature-flags-23": {
+   "status": "kept",
+   "reason": "Merged PR listed: accept BOM-prefixed CSV when building a static cohort."
+  },
+  "s2-feature-flags-24": {
+   "status": "kept",
+   "reason": "Merged PR listed: explain silent cohort non-match in flag evaluation."
+  },
+  "s2-feature-flags-25": {
+   "status": "unknown",
+   "reason": "No mention of archive dependency error wording."
+  },
+  "s2-feature-flags-26": {
+   "status": "unknown",
+   "reason": "No mention of explaining event properties in release conditions."
+  },
+  "s2-feature-flags-27": {
+   "status": "unknown",
+   "reason": "No mention of mobile remote config User-Agent cache bug."
+  },
+  "s2-feature-flags-28": {
+   "status": "slipped",
+   "reason": "Scoped-JWT work was built to unblock the PSAK cross-app access investigation; migration itself not completed."
+  },
+  "s2-feature-flags-29": {
+   "status": "slipped",
+   "reason": "Retro says the HyperCache Rust port continued, with shadow-mismatch tracking and dashboards added."
+  },
+  "s3-experiments-00": {
+   "status": "unknown",
+   "reason": "The retro does not mention the spec or the RFC-related work."
+  },
+  "s3-experiments-01": {
+   "status": "unknown",
+   "reason": "There is no mention of deprecating custom exposure criteria or of the activation event."
+  },
+  "s3-experiments-02": {
+   "status": "unknown",
+   "reason": "Query performance PRs are listed, but no blog post is mentioned."
+  },
+  "s3-experiments-03": {
+   "status": "kept",
+   "reason": "PR #83999 \"add filter for in-session exposure\" is listed under the Recordings tab."
+  },
+  "s3-experiments-04": {
+   "status": "unknown",
+   "reason": "PRs explaining empty lists are listed, but analysis of the 44% empty cases is not explicitly mentioned."
+  },
+  "s3-experiments-05": {
+   "status": "kept",
+   "reason": "What-to-watch is \"now rolled out to 15% of users as experimental feature\"."
+  },
+  "s3-experiments-07": {
+   "status": "unknown",
+   "reason": "Only \"Support\" is listed under Other; global on-call is not clearly mentioned."
+  },
+  "s3-experiments-08": {
+   "status": "unknown",
+   "reason": "Recalculation mentions only UX tweaks; the small fixes, monitoring and frontend cleanup are not reported."
+  },
+  "s3-experiments-09": {
+   "status": "unknown",
+   "reason": "Breakdown attribution is not mentioned in the retro."
+  },
+  "s3-experiments-10": {
+   "status": "unknown",
+   "reason": "The product folder migration is not mentioned in the retro."
+  },
+  "s3-error-tracking-03": {
+   "status": "unknown",
+   "reason": "Retro marks it with a '?' and notes time went to incident management on git creds; the outcome is not stated."
+  },
+  "s2-data-modeling-03": {
+   "status": "dropped",
+   "reason": "The retro marks \"duck work\" with a trash bin emoji, indicating it was discarded."
+  },
+  "s0-ai-gateway-02": {
+   "status": "slipped",
+   "reason": "Provider failover marked in progress; epic #232 still open with Bedrock fallback up for review."
+  },
+  "s0-ai-gateway-03": {
+   "status": "slipped",
+   "reason": "Marked in progress: derived deployments and admin-managed routing up for review, primary/fallback remnants still being refactored out."
+  },
+  "s0-ai-gateway-04": {
+   "status": "slipped",
+   "reason": "Routing telemetry PR is part of the in-progress failover work, not yet finished."
+  },
+  "s0-ai-gateway-06": {
+   "status": "kept",
+   "reason": "Retro states GLM is live on Modal in both cells, with PR and Responses bridge."
+  },
+  "s0-ai-gateway-07": {
+   "status": "dropped",
+   "reason": "Signals stages cutover marked red (won't finish), paused on 29 July pending on-behalf-of."
+  },
+  "s0-ai-gateway-09": {
+   "status": "unknown",
+   "reason": "Retro does not mention bring-your-own pricing for self-hosted models."
+  },
+  "s0-ai-gateway-10": {
+   "status": "kept",
+   "reason": "Marked finished: pricing now comes from models.dev instead of OpenRouter."
+  },
+  "s0-ai-gateway-11": {
+   "status": "unknown",
+   "reason": "Derived deployments PR mentioned, but nothing clearly about automatically deriving Bedrock model ids."
+  },
+  "s0-ai-gateway-12": {
+   "status": "dropped",
+   "reason": "Cutover of remaining signals stages marked red (won't finish) and paused."
+  },
+  "s0-ai-gateway-13": {
+   "status": "slipped",
+   "reason": "Billing listed with white circle, meaning not started."
+  },
+  "s6-self-driving-00": {
+   "status": "unknown",
+   "reason": "The retro does not mention the mobile app launch, dogfooding or app store release."
+  },
+  "s6-self-driving-01": {
+   "status": "unknown",
+   "reason": "The retro does not mention support in PostHog mobile."
+  },
+  "s6-self-driving-02": {
+   "status": "unknown",
+   "reason": "The retro's customer interviews concern the Inbox experience, not mobile use cases."
+  },
+  "s6-self-driving-03": {
+   "status": "unknown",
+   "reason": "The retro does not mention mobile alerts or configurable notifications for the mobile app."
+  },
+  "s6-self-driving-04": {
+   "status": "slipped",
+   "reason": "Yellow: building an agent-first report path through personalized MCP recommendations is still in progress."
+  },
+  "s6-self-driving-05": {
+   "status": "unknown",
+   "reason": "No retro line clearly covers iterating on core reports from a mobile or agent-mediated perspective."
+  },
+  "s6-self-driving-33": {
+   "status": "unknown",
+   "reason": "The retro does not mention Slack bot repo selection or memory."
+  },
+  "s6-self-driving-34": {
+   "status": "unknown",
+   "reason": "The retro does not mention running scout sessions with product teams or creating scheduled scouts."
+  },
+  "s6-self-driving-35": {
+   "status": "unknown",
+   "reason": "The retro does not mention cleaning up the scout orchestration or self-improvement toolkit."
+  },
+  "s6-self-driving-36": {
+   "status": "unknown",
+   "reason": "The retro does not mention improving scout suggestions."
+  },
+  "s5-experiments-00": {
+   "status": "unknown",
+   "reason": "Retro lists Flags V2 UI and API work behind a flag but does not mention an internal pilot test."
+  },
+  "s5-experiments-01": {
+   "status": "kept",
+   "reason": "The 'Refactors, fixes, etc.' section lists many merged refactors: fingerprints, result store, shared metrics, failed saves."
+  },
+  "s5-experiments-02": {
+   "status": "unknown",
+   "reason": "Retro does not mention sharing a way of working with AI."
+  },
+  "s5-experiments-03": {
+   "status": "kept",
+   "reason": "Warehouse-native experiments: added BigQuery direct querying, warehouse source node and exposure config, and wrote an RFC."
+  },
+  "s5-experiments-04": {
+   "status": "kept",
+   "reason": "Playground gained tool messages, Gemini mapping, trace imports, and message reordering, plus a provider name fix."
+  },
+  "s5-experiments-05": {
+   "status": "kept",
+   "reason": "Health layer scaffolding, backend health checks, API findings and UI panel PRs were merged."
+  },
+  "s5-experiments-06": {
+   "status": "kept",
+   "reason": "Migrated the scene components to the product folder and declared frontend dependencies of the product package."
+  },
+  "s5-experiments-07": {
+   "status": "kept",
+   "reason": "Hardened recalculation under load and made recalculation the single source of results, removing the non-recalculations path."
+  },
+  "s5-experiments-08": {
+   "status": "kept",
+   "reason": "Added a five-minute cooldown on manual reloads, gated behind a flag."
+  },
+  "s5-experiments-09": {
+   "status": "unknown",
+   "reason": "Retro mentions MCP error reduction and timeseries text for agents, but not MCP apps."
+  },
+  "s7-error-tracking-00": {
+   "status": "unknown",
+   "reason": "The retro does not mention adding next sprint priorities."
+  },
+  "s7-error-tracking-03": {
+   "status": "slipped",
+   "reason": "Yellow circle: pipeline ready but missing data, needs more work."
+  },
+  "s7-error-tracking-06": {
+   "status": "kept",
+   "reason": "Green circle: churn analysis deployed in dev, though presentation still needed."
+  },
+  "s2-ai-gateway-00": {
+   "status": "partial",
+   "reason": "The routing admin page rework landed, but the Mantle fallback and telemetry were reverted after an incident and are back in review."
+  },
+  "s2-ai-gateway-01": {
+   "status": "slipped",
+   "reason": "Making traffic splits configurable instead of a hardcoded 50/50 is marked in progress (#448)."
+  },
+  "s2-ai-gateway-02": {
+   "status": "unknown",
+   "reason": "The retro lists various bug fixes, but none is clearly tied to this vague cleanup item."
+  },
+  "s2-ai-gateway-04": {
+   "status": "unknown",
+   "reason": "The retro does not mention the Dev AI gateway cutover."
+  },
+  "s2-ai-gateway-05": {
+   "status": "unknown",
+   "reason": "The retro does not mention the Session Replay gateway cutover."
+  },
+  "s2-ai-gateway-06": {
+   "status": "unknown",
+   "reason": "The retro does not mention the Replay Vision gateway cutover."
+  },
+  "s2-ai-gateway-07": {
+   "status": "slipped",
+   "reason": "The RFC with a real-time billing handoff was drafted and marked in progress, with a decision targeted for October."
+  },
+  "s2-ai-gateway-08": {
+   "status": "unknown",
+   "reason": "The retro does not mention the durability gap, spend counter rebuilds or ledger work."
+  },
+  "s2-ai-gateway-09": {
+   "status": "unknown",
+   "reason": "The retro does not mention refilling rate-limit buckets from the admin."
+  },
+  "s2-ai-gateway-10": {
+   "status": "kept",
+   "reason": "Decided against Cloudflare Workers AI dispatch because GLM's Baseten/Modal serving already covers it."
+  },
+  "s2-ai-gateway-12": {
+   "status": "unknown",
+   "reason": "The retro mentions extending the Signals cutover but says nothing about sequencing draft #399."
+  },
+  "s2-ai-gateway-13": {
+   "status": "slipped",
+   "reason": "The billing RFC is only drafted and still in progress, with a decision targeted for later."
+  },
+  "s2-ai-gateway-14": {
+   "status": "slipped",
+   "reason": "The billing RFC and billing handoff work are still in progress."
+  },
+  "s2-ai-gateway-15": {
+   "status": "slipped",
+   "reason": "Billing attribution stamping billable requests is up for review in #414, marked in progress."
+  },
+  "s0-analytics-platform-06": {
+   "status": "unknown",
+   "reason": "The retro lists \"RFC for events pricing changes\" with no status marker, so the outcome is unclear."
+  },
+  "s0-analytics-platform-07": {
+   "status": "unknown",
+   "reason": "The retro lists \"Continue on data retention work\" with no status marker under this section."
+  },
+  "s0-analytics-platform-08": {
+   "status": "unknown",
+   "reason": "The retro lists the group analytics revamp item with no status marker, so the outcome is unclear."
+  },
+  "s2-session-replay-02": {
+   "status": "unknown",
+   "reason": "Retro lists the item without any status marker, unlike the check-marked items."
+  },
+  "s2-session-replay-03": {
+   "status": "unknown",
+   "reason": "Listed in the retro with no status indicator."
+  },
+  "s2-session-replay-04": {
+   "status": "unknown",
+   "reason": "Listed in the retro with no status indicator."
+  },
+  "s2-session-replay-05": {
+   "status": "unknown",
+   "reason": "Listed in the retro with no status indicator."
+  },
+  "s2-session-replay-06": {
+   "status": "unknown",
+   "reason": "Listed in the retro with no status indicator."
+  },
+  "s0-feature-flags-00": {
+   "status": "slipped",
+   "reason": "Phase 2 is not listed; the retro says the PSAK migration is now on hold while JWT is investigated."
+  },
+  "s0-feature-flags-01": {
+   "status": "kept",
+   "reason": "The flag_evaluations ClickHouse table and its ingestion topic landed, with PRs listed."
+  },
+  "s0-feature-flags-02": {
+   "status": "kept",
+   "reason": "starts_with and ends_with shipped in the product and across seven SDKs."
+  },
+  "s0-feature-flags-03": {
+   "status": "kept",
+   "reason": "The PR reframing the local evaluation banner as informational is listed among the delivered work."
+  },
+  "s0-feature-flags-04": {
+   "status": "unknown",
+   "reason": "The issue is linked in the retro without any status or outcome."
+  },
+  "s0-feature-flags-05": {
+   "status": "unknown",
+   "reason": "The mega-issue is linked in the retro without a clear status."
+  },
+  "s0-feature-flags-06": {
+   "status": "kept",
+   "reason": "The PR to stop permanently freezing repeatedly-failing cohorts is listed as merged work."
+  },
+  "s0-feature-flags-07": {
+   "status": "kept",
+   "reason": "The PR to bypass warehouse access control in cohort recalculation is listed."
+  },
+  "s0-feature-flags-08": {
+   "status": "kept",
+   "reason": "The PR validating negation against sibling groups is listed."
+  },
+  "s0-feature-flags-09": {
+   "status": "kept",
+   "reason": "The entire carried-in cohort bug backlog was cleared, and all listed PRs appear in the retro."
+  },
+  "s0-feature-flags-10": {
+   "status": "kept",
+   "reason": "The backfill reconcile snapshot PR is listed among the delivered work."
+  },
+  "s0-feature-flags-11": {
+   "status": "kept",
+   "reason": "The streaming backfill protocol went from nothing to a working end-to-end seeder."
+  },
+  "s0-feature-flags-12": {
+   "status": "unknown",
+   "reason": "The retro does not mention measuring streaming architecture scale."
+  },
+  "s0-feature-flags-13": {
+   "status": "unknown",
+   "reason": "A dedicated flags read store POC is not mentioned."
+  },
+  "s0-feature-flags-14": {
+   "status": "unknown",
+   "reason": "Evaluation contexts supporting AND are not mentioned."
+  },
+  "s0-feature-flags-15": {
+   "status": "kept",
+   "reason": "The PR adding oracle modes to the parity harness is listed."
+  },
+  "s0-feature-flags-16": {
+   "status": "slipped",
+   "reason": "Phase 2 is not listed; the retro says the PSAK migration is now on hold pending the JWT investigation."
+  },
+  "s0-feature-flags-17": {
+   "status": "unknown",
+   "reason": "API validation for flag filter structure is not mentioned."
+  },
+  "s0-feature-flags-18": {
+   "status": "slipped",
+   "reason": "The PSAK migration is on hold while JWT for cross-app access is investigated."
+  },
+  "s0-feature-flags-19": {
+   "status": "slipped",
+   "reason": "Phase 5 stayed blocked on reviewer availability and is now on hold."
+  },
+  "s0-feature-flags-20": {
+   "status": "slipped",
+   "reason": "The PSAK migration is now on hold while JWT for cross-app access is investigated."
+  },
+  "s0-feature-flags-21": {
+   "status": "unknown",
+   "reason": "The retro does not mention cutting the reconciliation workflow's ClickHouse query footprint."
+  },
+  "s0-feature-flags-22": {
+   "status": "partial",
+   "reason": "#72481, #73041, #73890 and #72371 are listed as delivered; #53446 and #61793 are not mentioned."
+  },
+  "s5-web-analytics-05": {
+   "status": "kept",
+   "reason": "Retro marks \"unalive vitally\" with a green circle, indicating Vitally was cut off."
+  },
+  "s8-context-&-mcp-00": {
+   "status": "slipped",
+   "reason": "Marked in progress: AI plugin ships with no bundled skills and less context used, but skill cleanup is still landing."
+  },
+  "s8-context-&-mcp-02": {
+   "status": "unknown",
+   "reason": "The retro does not mention this catch-up placeholder item."
+  },
+  "s8-context-&-mcp-11": {
+   "status": "kept",
+   "reason": "Marked finished: expected MCP errors stay out of error tracking."
+  },
+  "s8-context-&-mcp-19": {
+   "status": "slipped",
+   "reason": "In progress: every fitting in-app nudge has been listed, but none are brought into guidance yet."
+  },
+  "s8-context-&-mcp-21": {
+   "status": "slipped",
+   "reason": "In progress: context selection on for half of internal users with better ranking."
+  },
+  "s8-context-&-mcp-22": {
+   "status": "slipped",
+   "reason": "Marked in progress: interviews with owners underway and the memory RFC is in draft."
+  },
+  "s8-context-&-mcp-23": {
+   "status": "partial",
+   "reason": "Cursor and ChatGPT stores updated and RELEASING.md landed, but the Anthropic store update is still pending."
+  },
+  "s8-context-&-mcp-24": {
+   "status": "kept",
+   "reason": "Marked finished: install docs now say skills ship with the MCP server, not the AI plugin."
+  },
+  "s8-context-&-mcp-25": {
+   "status": "partial",
+   "reason": "Releases stopped copying skills into the plugin and skills state audience; the rest of the stack is still in review."
+  },
+  "s8-context-&-mcp-26": {
+   "status": "kept",
+   "reason": "Marked finished: exec accepts JSON objects sent as strings instead of failing."
+  },
+  "s8-context-&-mcp-28": {
+   "status": "kept",
+   "reason": "Marked finished: square plugin icon for the Claude, Codex and Antigravity listings."
+  },
+  "s8-context-&-mcp-31": {
+   "status": "slipped",
+   "reason": "Marked in progress: agent memory primitives folded into the memory RFC, which is still in draft."
+  },
+  "s8-context-&-mcp-33": {
+   "status": "kept",
+   "reason": "Marked finished: MCP tool health findings land in each owning team's inbox as reports."
+  },
+  "s4-cloud-foundations-00": {
+   "status": "unknown",
+   "reason": "Vendor negotiations is listed in the retro without any status marker or comment."
+  },
+  "s4-cloud-foundations-06": {
+   "status": "unknown",
+   "reason": "Vendors in PostHog data warehouse is listed with no status marker or comment."
+  },
+  "s4-cloud-foundations-07": {
+   "status": "unknown",
+   "reason": "Cost granularity improvements is listed with no status marker or comment."
+  },
+  "s4-self-driving-00": {
+   "status": "dropped",
+   "reason": "Interactive-task budget handoff was deprioritized in favor of the billing work."
+  },
+  "s4-self-driving-01": {
+   "status": "kept",
+   "reason": "Flex retry work is reported complete."
+  },
+  "s4-self-driving-02": {
+   "status": "unknown",
+   "reason": "Retro only says model comparisons continue; scout cost right-sizing is not clearly addressed."
+  },
+  "s4-self-driving-03": {
+   "status": "unknown",
+   "reason": "Task-cost mapping is listed as unconfirmed pending an update."
+  },
+  "s4-self-driving-05": {
+   "status": "slipped",
+   "reason": "Offline environments and pipeline evals PR #104379 remain open."
+  },
+  "s4-self-driving-06": {
+   "status": "kept",
+   "reason": "Online scout trials #105078 have merged, though rollout remains gated."
+  },
+  "s4-self-driving-07": {
+   "status": "kept",
+   "reason": "PR follow-up scouts progressed to completion."
+  },
+  "s4-self-driving-08": {
+   "status": "unknown",
+   "reason": "Scout suggestions work is not mentioned."
+  },
+  "s4-self-driving-09": {
+   "status": "kept",
+   "reason": "Canonical scout deprecation progressed to completion."
+  },
+  "s4-self-driving-10": {
+   "status": "unknown",
+   "reason": "Network allowlist has no explicit completion update."
+  },
+  "s4-self-driving-11": {
+   "status": "partial",
+   "reason": "Linear fixes complete, but source reliability work continues."
+  },
+  "s4-self-driving-12": {
+   "status": "unknown",
+   "reason": "Signal-text grouping is listed as unconfirmed."
+  },
+  "s4-self-driving-13": {
+   "status": "kept",
+   "reason": "CODEOWNERS reviewer work is complete per the updates."
+  },
+  "s4-self-driving-14": {
+   "status": "slipped",
+   "reason": "Follow-up checks consolidation merged but end-to-end verification is still in progress with PRs open."
+  },
+  "s4-self-driving-15": {
+   "status": "slipped",
+   "reason": "Follow-up verification end-to-end outcome is still in progress."
+  },
+  "s4-self-driving-16": {
+   "status": "unknown",
+   "reason": "Task-summary exposure is listed as unconfirmed."
+  },
+  "s4-self-driving-17": {
+   "status": "unknown",
+   "reason": "CI status, status box and reviewer panel updates are not mentioned."
+  },
+  "s4-self-driving-18": {
+   "status": "slipped",
+   "reason": "Grouping work became a personal action queue whose stack remains open; a carryover."
+  },
+  "s4-self-driving-19": {
+   "status": "kept",
+   "reason": "PR diff retention #104639 merged."
+  },
+  "s4-self-driving-20": {
+   "status": "unknown",
+   "reason": "Model changes in report chats are not mentioned."
+  },
+  "s4-self-driving-21": {
+   "status": "unknown",
+   "reason": "Desktop analytics events for feedback are not mentioned."
+  },
+  "s4-self-driving-22": {
+   "status": "slipped",
+   "reason": "Survey/interview work progressed but still needs follow-through."
+  },
+  "s4-self-driving-23": {
+   "status": "slipped",
+   "reason": "Outreach activation still needs follow-through."
+  },
+  "s4-self-driving-24": {
+   "status": "slipped",
+   "reason": "Measures for successful ongoing use still need follow-through."
+  },
+  "s4-self-driving-25": {
+   "status": "unknown",
+   "reason": "Feedback categories and image paste are not mentioned."
+  },
+  "s4-self-driving-26": {
+   "status": "slipped",
+   "reason": "Desktop feedback routing #104072 remains open."
+  },
+  "s4-self-driving-27": {
+   "status": "dropped",
+   "reason": "Per-source research skills were deprioritized."
+  },
+  "s4-self-driving-28": {
+   "status": "unknown",
+   "reason": "Scheduled-task MCP work is listed as unconfirmed."
+  },
+  "s4-self-driving-29": {
+   "status": "slipped",
+   "reason": "an internal model evaluation continues, not treated as a completed rollout."
+  },
+  "s4-self-driving-30": {
+   "status": "unknown",
+   "reason": "Question artefact work is listed as unconfirmed."
+  },
+  "s4-self-driving-31": {
+   "status": "slipped",
+   "reason": "Ranking moved past shadow eval but evaluating the resulting order remains for this sprint."
+  },
+  "s4-self-driving-32": {
+   "status": "unknown",
+   "reason": "Support scout has no explicit completion update."
+  },
+  "s4-self-driving-33": {
+   "status": "unknown",
+   "reason": "Anomaly-detector follow-ups have no explicit completion update."
+  },
+  "s4-self-driving-34": {
+   "status": "kept",
+   "reason": "Autoresearch implementation is complete and moves into dogfooding."
+  },
+  "s4-self-driving-35": {
+   "status": "unknown",
+   "reason": "Workflows as a scout tool is not mentioned."
+  },
+  "s4-self-driving-36": {
+   "status": "partial",
+   "reason": "Initial scout templates completed; churn-risk scout not mentioned."
+  },
+  "s4-self-driving-37": {
+   "status": "kept",
+   "reason": "The native app #102367 merged."
+  },
+  "s4-self-driving-38": {
+   "status": "slipped",
+   "reason": "Mobile report, read-state and usability follow-ups continue."
+  },
+  "s4-self-driving-39": {
+   "status": "unknown",
+   "reason": "Internal Slack MCP enablement is not mentioned."
+  },
+  "s4-self-driving-40": {
+   "status": "unknown",
+   "reason": "Customer Slack MCP rollout has no explicit completion update."
+  },
+  "s4-self-driving-41": {
+   "status": "unknown",
+   "reason": "Desktop usability items are not mentioned."
+  },
+  "s4-self-driving-43": {
+   "status": "kept",
+   "reason": "Flex retry work is reported complete."
+  },
+  "s4-self-driving-44": {
+   "status": "dropped",
+   "reason": "Interactive-task budget handoff was deprioritized in favor of billing work."
+  },
+  "s4-self-driving-45": {
+   "status": "unknown",
+   "reason": "Task-cost mapping is listed as unconfirmed pending an update."
+  },
+  "s8-apm-02": {
+   "status": "unknown",
+   "reason": "Listed in retro without any status marker."
+  },
+  "s8-apm-03": {
+   "status": "unknown",
+   "reason": "Listed in retro without any status marker."
+  },
+  "s8-apm-04": {
+   "status": "unknown",
+   "reason": "Listed in retro without any status marker."
+  },
+  "s8-apm-05": {
+   "status": "unknown",
+   "reason": "Listed in retro without any status marker."
+  },
+  "s8-apm-06": {
+   "status": "unknown",
+   "reason": "Listed in retro without any status marker."
+  },
+  "s8-agent-infrastructure-18": {
+   "status": "slipped",
+   "reason": "The 'change sandbox provider' side quest and the AWS Nitro Sandboxes idea are both marked ⚪ Not Started."
+  },
+  "s7-product-analytics-05": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s7-product-analytics-06": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s7-product-analytics-07": {
+   "status": "slipped",
+   "reason": "Made more progress but left it for now to take a break; not finished."
+  },
+  "s7-product-analytics-08": {
+   "status": "partial",
+   "reason": "Had a couple of interviews, though not strictly about the home tab."
+  },
+  "s7-product-analytics-09": {
+   "status": "partial",
+   "reason": "Effectively launched for rail nav, but not yet pushed out in the old UI."
+  },
+  "s7-product-analytics-10": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s7-product-analytics-11": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s7-product-analytics-13": {
+   "status": "unknown",
+   "reason": "Retro only says someone else has taken this over; no completion status given."
+  },
+  "s7-product-analytics-14": {
+   "status": "slipped",
+   "reason": "PR exists but content isn't settled; might be ditched for other ideas."
+  },
+  "s1-workflows-13": {
+   "status": "unknown",
+   "reason": "The item text is only \"(assumed)\", which appears in the retro as an owner header, not as a work item with a status."
+  },
+  "s1-workflows-16": {
+   "status": "unknown",
+   "reason": "The retro does not mention a growth review anywhere."
+  },
+  "s2-growth-01": {
+   "status": "kept",
+   "reason": "Retro marks sidebar items done: \"Finish the sidebar advertisement work ✅\" and \"Simplify the sidebar slightly more ✅\"."
+  },
+  "s2-growth-03": {
+   "status": "slipped",
+   "reason": "\"Revenue score 🚧\" is marked as still in progress."
+  },
+  "s2-growth-04": {
+   "status": "slipped",
+   "reason": "\"Evaluate whether startup/YC plans are worth it 🚧\" is marked as still in progress."
+  },
+  "s1-data-modeling-06": {
+   "status": "slipped",
+   "reason": "Yellow circle: materialization on duck was launched with many errors; some compat work done, more to come."
+  },
+  "s1-growth-01": {
+   "status": "kept",
+   "reason": "ICP calculations, including the new data sources sub-item (builtwith, clearbit), is marked green."
+  },
+  "s8-experiments-00": {
+   "status": "unknown",
+   "reason": "The retro does not mention this item."
+  },
+  "s8-experiments-01": {
+   "status": "slipped",
+   "reason": "Flags v2 work continued: posthog-js reads new response shape, local eval started, and e2e tests are running; not finalized."
+  },
+  "s8-experiments-02": {
+   "status": "unknown",
+   "reason": "Event table migration was only checked for implications on the health layer; no mention of experiment queries being prepared."
+  },
+  "s8-experiments-03": {
+   "status": "kept",
+   "reason": "Retro says a customer was lined up as first tester for warehouse-native BigQuery MVP."
+  },
+  "s8-experiments-04": {
+   "status": "unknown",
+   "reason": "Proactive summaries are not mentioned in the retro."
+  },
+  "s8-experiments-06": {
+   "status": "kept",
+   "reason": "Health via MCP shipped: agents now get health findings and fixes when reading results or launching (#132683, #140983)."
+  },
+  "s8-experiments-07": {
+   "status": "kept",
+   "reason": "Health layer rolled out to 5% of organizations."
+  },
+  "s8-experiments-08": {
+   "status": "kept",
+   "reason": "Many merged PRs listed under 'Fine tuning of checks' adding and fixing health checks."
+  },
+  "s8-experiments-09": {
+   "status": "kept",
+   "reason": "Offsite happened; retro says it was great to meet in person."
+  },
+  "s8-experiments-10": {
+   "status": "unknown",
+   "reason": "Scheduled recalculation pacing is mentioned, but not clearly a rework of daily schedule priority."
+  },
+  "s8-experiments-11": {
+   "status": "unknown",
+   "reason": "No clear mention of metric health checks on the workflow."
+  },
+  "s8-experiments-12": {
+   "status": "unknown",
+   "reason": "MCP apps for experiment results are not mentioned in the retro."
+  },
+  "s8-experiments-13": {
+   "status": "unknown",
+   "reason": "Health check user research preparation is not mentioned."
+  },
+  "s8-experiments-14": {
+   "status": "unknown",
+   "reason": "New nav GA prep is not mentioned in the retro."
+  },
+  "s4-client-libraries-15": {
+   "status": "unknown",
+   "reason": "The retro never mentions the capture AI v1 endpoint; the ingestion endpoint port is too vague a match."
+  },
+  "s5-mcp-analytics-04": {
+   "status": "unknown",
+   "reason": "The retro only mentions setting up the wizard for the Go SDK; it says nothing about including MCP analytics in general wizard onboarding."
+  },
+  "s1-cloud-foundations-02": {
+   "status": "unknown",
+   "reason": "Retro lists the security group rework with no status marker, only a sub-note to finish CNP enforcement in EU."
+  },
+  "s1-cloud-foundations-04": {
+   "status": "unknown",
+   "reason": "Retro lists moving prod US apps to Cilium with no status marker."
+  },
+  "s0-ingestion-07": {
+   "status": "slipped",
+   "reason": "Under Capture fallback, \"Write an RFC\" is marked with a yellow circle, indicating in progress."
+  },
+  "s2-product-analytics-01": {
+   "status": "unknown",
+   "reason": "The retro lists the comparison period calculation change with no status marker."
+  },
+  "s2-product-analytics-02": {
+   "status": "unknown",
+   "reason": "The retro lists building a change notice system with no status marker."
+  },
+  "s2-product-analytics-03": {
+   "status": "unknown",
+   "reason": "The retro lists the usability research item with no status marker."
+  },
+  "s2-product-analytics-11": {
+   "status": "slipped",
+   "reason": "The retro marks exploring gen-ui charts and canvases with an hourglass, indicating it is still in progress."
+  },
+  "s7-cloud-platform-06": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker or comment."
+  },
+  "s7-cloud-platform-07": {
+   "status": "unknown",
+   "reason": "Sharding design item appears in the retro with no status emoji or commentary."
+  },
+  "s7-cloud-platform-10": {
+   "status": "unknown",
+   "reason": "Deployment flow representation item is listed without a status marker or any comment."
+  },
+  "s7-data-modeling-07": {
+   "status": "unknown",
+   "reason": "Retro mentions context layer only in passing within evals work; no clear status on reviving the context layer conversation."
+  },
+  "s4-apm-00": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or progress note."
+  },
+  "s4-apm-07": {
+   "status": "unknown",
+   "reason": "Item appears in the retro with no status circle or commentary."
+  },
+  "s4-apm-09": {
+   "status": "unknown",
+   "reason": "Listed without any status indicator or update in the retro."
+  },
+  "s4-apm-10": {
+   "status": "unknown",
+   "reason": "Error tracking to APM linking is listed with no status marker."
+  },
+  "s4-apm-11": {
+   "status": "unknown",
+   "reason": "Cloudwatch integration appears without a status or progress note."
+  },
+  "s4-apm-14": {
+   "status": "unknown",
+   "reason": "Hiring question is repeated in the retro with no status or outcome."
+  },
+  "s1-product-analytics-04": {
+   "status": "unknown",
+   "reason": "The retro does not mention a product analytics growth review anywhere."
+  },
+  "s1-analytics-platform-00": {
+   "status": "unknown",
+   "reason": "The retro lists query rate limiting without any status marker, so its outcome is unclear."
+  },
+  "s1-analytics-platform-01": {
+   "status": "unknown",
+   "reason": "Moving the query cache to S3 is listed without any status marker, so its outcome is unclear."
+  },
+  "s1-analytics-platform-02": {
+   "status": "unknown",
+   "reason": "Listed without a status marker; a separate in-progress 'data retention rollout' line may be different work."
+  },
+  "s2-analytics-platform-00": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s2-analytics-platform-01": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s2-analytics-platform-09": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker; a related data retention item is marked ongoing but belongs to another person."
+  },
+  "s2-analytics-platform-10": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s2-analytics-platform-11": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker or comment."
+  },
+  "s2-experiments-00": {
+   "status": "partial",
+   "reason": "A daily job now finds teams with slow queries who would benefit from precompute, described only as a first step toward automatic enrollment."
+  },
+  "s2-experiments-01": {
+   "status": "unknown",
+   "reason": "The retro only mentions exposing flag cleanup in the MCP tools, not a rollout to all users."
+  },
+  "s2-experiments-02": {
+   "status": "kept",
+   "reason": "The retro lists several polish items: interaction polish, code tab styling, smaller UI fixes and dead code removal."
+  },
+  "s2-experiments-04": {
+   "status": "kept",
+   "reason": "The retro says the metric breakdown attribution UI and its schema changes shipped."
+  },
+  "s2-experiments-05": {
+   "status": "unknown",
+   "reason": "The recalculation work covers reusing results and reacting to edits, not latency for experiments with few metrics."
+  },
+  "s2-data-tools-00": {
+   "status": "unknown",
+   "reason": "Retro mentions performance optimizations, not type system improvements."
+  },
+  "s2-data-tools-01": {
+   "status": "unknown",
+   "reason": "New charting/viz options mentioned, but no clear reference to BI tinkering work."
+  },
+  "s2-data-tools-02": {
+   "status": "unknown",
+   "reason": "Only a vague mention of one PR about MCP and python; unclear if it relates to notebooks."
+  },
+  "s2-data-tools-03": {
+   "status": "unknown",
+   "reason": "Notebooks ready for release and widgets launched internally, but dogfooding not clearly mentioned."
+  },
+  "s7-query-performance-06": {
+   "status": "slipped",
+   "reason": "Marked ⏳: cross join optimization is still waiting on review."
+  },
+  "s7-query-performance-07": {
+   "status": "unknown",
+   "reason": "Marked ❓ meaning no update found for measuring CTE reuse."
+  },
+  "s7-query-performance-09": {
+   "status": "unknown",
+   "reason": "Marked ❓ meaning no update found for the retention query blocking test cases."
+  },
+  "s7-query-performance-11": {
+   "status": "kept",
+   "reason": "Marked ✅: API SQL is now cached by time window, rolled out at 50% with ~18% less CH time."
+  },
+  "s7-query-performance-13": {
+   "status": "unknown",
+   "reason": "Side quest marked ❓ meaning no update found on HogQL on Trino."
+  },
+  "s8-self-driving-07": {
+   "status": "slipped",
+   "reason": "Themes from earlier tasks and the MCP queue gap slipped; MCP-only users are still not queued."
+  },
+  "s8-self-driving-08": {
+   "status": "kept",
+   "reason": "Ticked: backfill, training, ML challenger in shadow, daily promotion on by default, and fixed project vectors closed."
+  },
+  "s8-self-driving-09": {
+   "status": "partial",
+   "reason": "Mostly slipped: cap and default closed as stale, allow/block and GitHub not started, but Linear deterministic filters shipped."
+  },
+  "s8-self-driving-10": {
+   "status": "partial",
+   "reason": "New projects train first and US tick root cause fixed; pre-check, seasonal baseline and prompt/cost work not started."
+  },
+  "s8-self-driving-12": {
+   "status": "partial",
+   "reason": "Rollout watched daily, but autostart cap closed as stale, #134444 still open, and no-autostart reasons not started."
+  },
+  "s8-self-driving-13": {
+   "status": "kept",
+   "reason": "Ticked: invite waves 2–5 sent plus launch gate and budget; usage evidence still limited."
+  },
+  "s8-self-driving-29": {
+   "status": "partial",
+   "reason": "Revenue scout and auto-pause slipped again and #132046 open; terra now handles ranking and summary runs, some controls added."
+  },
+  "s8-self-driving-30": {
+   "status": "slipped",
+   "reason": "Inbox settings through MCP and report action fixes were not started."
+  },
+  "s8-self-driving-31": {
+   "status": "partial",
+   "reason": "Inbox and MCP tag filters and chips added staff-only, but quality readout remains open."
+  },
+  "s8-self-driving-34": {
+   "status": "slipped",
+   "reason": "Custom scout evaluation set listed as not started; only the scouts-rl hub was seeded."
+  },
+  "s8-self-driving-35": {
+   "status": "partial",
+   "reason": "SQL row-limit warnings and impact figures done; auto-close for inactive reports and workflow-on-alert not started."
+  },
+  "s8-query-performance-00": {
+   "status": "kept",
+   "reason": "Marked done: rate limiting is live for all but the 41 orgs already over the limit."
+  },
+  "s8-query-performance-01": {
+   "status": "kept",
+   "reason": "Data retention rollout marked done; a customer's 2-month setting was confirmed and retention moved off the project API."
+  },
+  "s8-query-performance-02": {
+   "status": "kept",
+   "reason": "Customer escalation marked done: the customer's failing 90-day query was fixed."
+  },
+  "s8-query-performance-03": {
+   "status": "partial",
+   "reason": "Rollout plan agreed (done), but readiness testing and compatibility PRs are still in progress."
+  },
+  "s8-query-performance-04": {
+   "status": "kept",
+   "reason": "Plan-based refresh floor and in-app notice merged and marked done; rollout and customer email handed off."
+  },
+  "s8-query-performance-05": {
+   "status": "partial",
+   "reason": "Faster repeated queries in progress: caching and prewhere rollouts done, precomputation work only started."
+  },
+  "s8-query-performance-06": {
+   "status": "slipped",
+   "reason": "Dashboards-to-PRs skill marked in progress; little was done on it this sprint."
+  },
+  "s1-ingestion-09": {
+   "status": "slipped",
+   "reason": "Under Capture fallback, 'Write an RFC' is marked with a yellow circle, meaning in progress."
+  },
+  "s4-query-performance-00": {
+   "status": "partial",
+   "reason": "Sessions v3 ingestion pipeline PR merged, but backfill and rollout completion are still to be confirmed."
+  },
+  "s4-query-performance-02": {
+   "status": "slipped",
+   "reason": "The retention RFC is still open, and a price decrease still needs to be confirmed."
+  },
+  "s4-query-performance-03": {
+   "status": "kept",
+   "reason": "US/EU query-usage customer digests are updated and running."
+  },
+  "s4-query-performance-04": {
+   "status": "unknown",
+   "reason": "The retro does not clearly mention defining monthly metrics for query performance."
+  },
+  "s4-query-performance-05": {
+   "status": "unknown",
+   "reason": "Bounce rate based on query time is not mentioned in the retro."
+  },
+  "s4-query-performance-06": {
+   "status": "kept",
+   "reason": "Query-scanner improvements are marked green, with the PR merged."
+  },
+  "s4-query-performance-07": {
+   "status": "dropped",
+   "reason": "API/MCP inline scanning was explicitly parked when the PR closed and should not be restarted."
+  },
+  "s4-query-performance-09": {
+   "status": "partial",
+   "reason": "Customer dashboard and RCA developed and retry hints merged; caller handling, shared admission and production recovery remain open."
+  },
+  "s4-query-performance-10": {
+   "status": "slipped",
+   "reason": "Handover finishing-work PRs remain open, and Pulse is kept within the ongoing product handover."
+  },
+  "s2-error-tracking-00": {
+   "status": "kept",
+   "reason": "Retro marks \"finish with releases\" with a green circle, plus a banner follow-up for CLI/SDK mismatch."
+  },
+  "s2-error-tracking-08": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro with no status marker or comment."
+  },
+  "s2-error-tracking-09": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro with no status marker or comment."
+  },
+  "s2-error-tracking-10": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro with no status marker or comment."
+  },
+  "s8-error-tracking-00": {
+   "status": "kept",
+   "reason": "Marked green: Error Tracking alerts merged in #137235."
+  },
+  "s8-error-tracking-04": {
+   "status": "kept",
+   "reason": "Marked green: team-written tag rules merged in #137058."
+  },
+  "s5-cloud-platform-05": {
+   "status": "unknown",
+   "reason": "The retro lists \"Migrate PostHog Django stack to platformctl\" without any status marker, so the outcome cannot be determined."
+  },
+  "s7-context-&-mcp-08": {
+   "status": "slipped",
+   "reason": "Bundled skills removed from the AI plugin but marked in progress, with release to plugin stores next."
+  },
+  "s7-context-&-mcp-10": {
+   "status": "kept",
+   "reason": "Marked finished: made the first call on the context layer, no separate product yet."
+  },
+  "s7-context-&-mcp-11": {
+   "status": "unknown",
+   "reason": "The retro does not clearly mention monitoring of context layer work."
+  },
+  "s7-context-&-mcp-14": {
+   "status": "kept",
+   "reason": "Marked finished: caught up."
+  },
+  "s7-context-&-mcp-17": {
+   "status": "dropped",
+   "reason": "MCP Events marked red and deprioritized."
+  },
+  "s7-context-&-mcp-19": {
+   "status": "slipped",
+   "reason": "Marked not started; reports still post to the team's own channel only."
+  },
+  "s0-cloud-foundations-06": {
+   "status": "unknown",
+   "reason": "The retro lists this item under networking without any status marker, so its outcome cannot be determined."
+  },
+  "s0-cloud-foundations-07": {
+   "status": "unknown",
+   "reason": "The retro lists this item under networking without any status marker or comment on progress."
+  },
+  "s1-ai-gateway-00": {
+   "status": "partial",
+   "reason": "Auth and attribution stack of 13 PRs merged, but RFC #1169 was rewritten and is still open to close."
+  },
+  "s1-ai-gateway-01": {
+   "status": "kept",
+   "reason": "Openweight serving is general: models live under posthog/ ids in US and EU, with interchangeable serving hosts."
+  },
+  "s1-ai-gateway-02": {
+   "status": "dropped",
+   "reason": "Per-caller concurrency and tokens-per-minute limits marked red (won't finish), not started."
+  },
+  "s1-ai-gateway-03": {
+   "status": "kept",
+   "reason": "Scouts and signals now run on the new gateway with per-run minted tokens; old routing PR dropped as superseded."
+  },
+  "s1-ai-gateway-05": {
+   "status": "slipped",
+   "reason": "Wizard cutover is in progress as five draft PRs; the shared dev gateway has not started."
+  },
+  "s1-ai-gateway-07": {
+   "status": "slipped",
+   "reason": "Bedrock gpt-5.x Responses fallback and routing telemetry are both marked in progress, up for review."
+  },
+  "s1-ai-gateway-08": {
+   "status": "kept",
+   "reason": "Decided against relaying traces through the gateway and closed the four related PRs."
+  },
+  "s1-ai-gateway-09": {
+   "status": "kept",
+   "reason": "Retuned old gateway alerts to stop non-actionable pages and added an alert on the billing consumer output."
+  },
+  "s1-ai-gateway-10": {
+   "status": "partial",
+   "reason": "Scouts and signals cutover finished, while wizard cutover is still in progress and dev gateway not started."
+  },
+  "s1-ai-gateway-11": {
+   "status": "partial",
+   "reason": "Scouts/signals cutover and openweight serving finished, but Bedrock failover is still up for review."
+  },
+  "s1-ai-gateway-12": {
+   "status": "slipped",
+   "reason": "The integration with the billing team did not start."
+  },
+  "s1-ai-gateway-13": {
+   "status": "unknown",
+   "reason": "The retro does not mention AWS Bedrock negotiations."
+  },
+  "s1-ai-gateway-15": {
+   "status": "unknown",
+   "reason": "The retro does not mention the Python gateway migration or Go SDK support."
+  },
+  "s1-ai-observability-03": {
+   "status": "slipped",
+   "reason": "Marked with an hourglass (⌛), indicating the outreach to interested multimodal users is still in progress."
+  },
+  "s5-query-performance-00": {
+   "status": "unknown",
+   "reason": "The retro does not mention data retention follow-throughs."
+  },
+  "s5-query-performance-01": {
+   "status": "unknown",
+   "reason": "The retro mentions a customer performance dashboard but not a monthly review of query performance metrics."
+  },
+  "s5-query-performance-02": {
+   "status": "unknown",
+   "reason": "The retro covers CH resiliency and headroom optimisations, but says nothing about jitter, spiky behaviour or dynamic concurrent query capping."
+  },
+  "s5-query-performance-03": {
+   "status": "unknown",
+   "reason": "Cache warming and HogQL alert improvements are not clearly mentioned; only query-log alert routing appears."
+  },
+  "s5-query-performance-04": {
+   "status": "kept",
+   "reason": "MCP query failures and recovery is marked green, with several error-handling PRs merged and agent feedback improved."
+  },
+  "s5-query-performance-05": {
+   "status": "unknown",
+   "reason": "The retro does not mention asking the PA team for a review of the subscriptions context backend."
+  },
+  "s3-workflows-15": {
+   "status": "unknown",
+   "reason": "Retro covers email tiers rollout and tier calculation but never mentions managed IP pools."
+  },
+  "s3-workflows-16": {
+   "status": "kept",
+   "reason": "Growth with sales and growth with onboarding are both ticked as done."
+  },
+  "s3-product-analytics-00": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker."
+  },
+  "s3-product-analytics-01": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker."
+  },
+  "s3-product-analytics-02": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker."
+  },
+  "s3-product-analytics-03": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker."
+  },
+  "s3-product-analytics-05": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker."
+  },
+  "s3-product-analytics-06": {
+   "status": "unknown",
+   "reason": "Listed in the retro without any status marker."
+  },
+  "s3-product-analytics-07": {
+   "status": "unknown",
+   "reason": "Listed in a separate section of the retro without any status marker."
+  },
+  "s3-product-analytics-08": {
+   "status": "unknown",
+   "reason": "Listed in a separate section of the retro without any status marker."
+  },
+  "s3-product-analytics-09": {
+   "status": "unknown",
+   "reason": "Listed in a separate section of the retro without any status marker."
+  },
+  "s4-product-analytics-00": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-01": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-02": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-03": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-04": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-05": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-06": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-07": {
+   "status": "kept",
+   "reason": "Marked with a green circle in the retro."
+  },
+  "s4-product-analytics-08": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-09": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-10": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-11": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-12": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s4-product-analytics-13": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker."
+  },
+  "s5-session-replay-03": {
+   "status": "unknown",
+   "reason": "The retro does not mention the compression-algorithm proposal anywhere."
+  },
+  "s5-feature-flags-00": {
+   "status": "unknown",
+   "reason": "No mention of an organization-scoped gate for flag_evaluations routing."
+  },
+  "s5-feature-flags-01": {
+   "status": "kept",
+   "reason": "Merged PRs hide $feature_flag_called in pickers, block new action steps and cohort criteria, and warn in SQL."
+  },
+  "s5-feature-flags-02": {
+   "status": "unknown",
+   "reason": "No mention of an RFC on hash key override reads and writes via personhog RPCs."
+  },
+  "s5-feature-flags-03": {
+   "status": "kept",
+   "reason": "Many flag_evaluations PRs merged: forking on every lane, mode 1 reads, insights, person columns, destinations."
+  },
+  "s5-feature-flags-04": {
+   "status": "slipped",
+   "reason": "Decommission issue listed with only cloud-infra PRs approved, not completed."
+  },
+  "s5-feature-flags-05": {
+   "status": "slipped",
+   "reason": "The rollback suggestions RFC is still in review."
+  },
+  "s5-feature-flags-06": {
+   "status": "kept",
+   "reason": "PR stopping a failed load reading as flag not found is listed as merged."
+  },
+  "s5-feature-flags-07": {
+   "status": "kept",
+   "reason": "PR adding reload all to usage tab charts is listed as merged."
+  },
+  "s5-feature-flags-08": {
+   "status": "kept",
+   "reason": "Retro says a warning about a taken flag key while typing was fixed; PR listed."
+  },
+  "s5-feature-flags-09": {
+   "status": "unknown",
+   "reason": "No mention of removing the old-pipeline oracle from compare_cohort_membership."
+  },
+  "s5-feature-flags-10": {
+   "status": "unknown",
+   "reason": "No mention of aliasing hogql cohort_membership to cohort_people."
+  },
+  "s5-feature-flags-11": {
+   "status": "unknown",
+   "reason": "Too vague to match against specific retro evidence."
+  },
+  "s5-feature-flags-12": {
+   "status": "unknown",
+   "reason": "No mention of flag state columns on system.feature_flags."
+  },
+  "s5-feature-flags-13": {
+   "status": "unknown",
+   "reason": "No mention of pointing the audit skill at the stale flag filter."
+  },
+  "s5-feature-flags-14": {
+   "status": "kept",
+   "reason": "Retro says the stale flag health check gate was merged."
+  },
+  "s5-feature-flags-15": {
+   "status": "unknown",
+   "reason": "No mention of making the live flag the only gate on the stale check."
+  },
+  "s5-feature-flags-16": {
+   "status": "kept",
+   "reason": "Variant naming fix merged per retro."
+  },
+  "s5-feature-flags-17": {
+   "status": "kept",
+   "reason": "Rollout timeline fix merged per retro."
+  },
+  "s5-feature-flags-18": {
+   "status": "kept",
+   "reason": "PR dropping cpu trigger from flags long-running is listed as merged."
+  },
+  "s5-feature-flags-19": {
+   "status": "unknown",
+   "reason": "Issue is listed without status; only one team added to prod-eu pipeline."
+  },
+  "s5-feature-flags-20": {
+   "status": "unknown",
+   "reason": "No mention of a realtime flags platform RFC."
+  },
+  "s5-feature-flags-21": {
+   "status": "unknown",
+   "reason": "Cut-over issue is listed without any status."
+  },
+  "s5-feature-flags-22": {
+   "status": "unknown",
+   "reason": "No mention of a dedicated feature flags read store POC."
+  },
+  "s5-feature-flags-23": {
+   "status": "unknown",
+   "reason": "No mention of AND support for evaluation contexts."
+  },
+  "s5-feature-flags-24": {
+   "status": "unknown",
+   "reason": "No mention of duplicate flag key save exception reporting."
+  },
+  "s5-feature-flags-25": {
+   "status": "kept",
+   "reason": "Legacy secret tokens backfilled into project secret API keys, kill switch added, legacy auth turned off."
+  },
+  "s5-feature-flags-26": {
+   "status": "unknown",
+   "reason": "No mention of dropping plaintext columns."
+  },
+  "s5-feature-flags-27": {
+   "status": "unknown",
+   "reason": "No mention of API validation for flag filters structure."
+  },
+  "s5-feature-flags-28": {
+   "status": "unknown",
+   "reason": "No mention of semver operators on text properties."
+  },
+  "s5-feature-flags-29": {
+   "status": "unknown",
+   "reason": "No mention of the mobile remote config User-Agent cache bug."
+  },
+  "s4-experiments-00": {
+   "status": "kept",
+   "reason": "Extensive Flags V2 work merged: write path, evaluator, typed values, v3 response, validation and reference handling."
+  },
+  "s4-experiments-01": {
+   "status": "kept",
+   "reason": "The retro lists \"Q4 planning\" among the sprint's activities."
+  },
+  "s4-experiments-02": {
+   "status": "kept",
+   "reason": "A Cleanup section lists removed superseded settings, columns, legacy tests and commands."
+  },
+  "s4-experiments-03": {
+   "status": "unknown",
+   "reason": "Only minor precompute refactors are mentioned; there is no clear statement that the remaining precomputation paths were covered."
+  },
+  "s4-experiments-04": {
+   "status": "kept",
+   "reason": "Prompt references were hardened, with fetch tracking and a rate limit for prompt fetches merged."
+  },
+  "s4-experiments-05": {
+   "status": "kept",
+   "reason": "\"Two daily recalculation times, end to end\" shipped, from config field to scheduler and picker."
+  },
+  "s4-experiments-06": {
+   "status": "unknown",
+   "reason": "The retro does not mention making timeseries or nightly recalculation opt-in."
+  },
+  "s4-experiments-07": {
+   "status": "kept",
+   "reason": "The retro lists \"Q4 planning\" among the sprint's activities."
+  },
+  "s4-experiments-08": {
+   "status": "unknown",
+   "reason": "There is no mention of analysing the what-to-watch rollout."
+  },
+  "s4-experiments-09": {
+   "status": "kept",
+   "reason": "PRs merged offering buttons in the empty too-early state and improving UX when there is no recordings list."
+  },
+  "s4-experiments-10": {
+   "status": "unknown",
+   "reason": "No clear Q3 cleanup work is mentioned for this item."
+  },
+  "s4-experiments-11": {
+   "status": "kept",
+   "reason": "Q4 planning is listed, along with UX fixes to recordings and experiments."
+  },
+  "s4-experiments-12": {
+   "status": "unknown",
+   "reason": "Breakdown attribution backend work is not mentioned."
+  },
+  "s4-experiments-13": {
+   "status": "kept",
+   "reason": "The retro lists \"Q4 Planning\" under Other."
+  },
+  "s4-experiments-14": {
+   "status": "partial",
+   "reason": "Staff scene, notebook components and activity descriptions were migrated; the scene components are still being migrated."
+  },
+  "s4-experiments-15": {
+   "status": "unknown",
+   "reason": "No prompts RFC is mentioned."
+  },
+  "s4-experiments-16": {
+   "status": "unknown",
+   "reason": "Only one MCP field-dropping fix appears; it is unclear whether this matches the MCP errors item."
+  },
+  "s4-experiments-17": {
+   "status": "unknown",
+   "reason": "Client outreach is not mentioned; only customer support is listed."
+  },
+  "s4-experiments-18": {
+   "status": "kept",
+   "reason": "The retro lists \"Q4 planning\" among the sprint's activities."
+  },
+  "s1-clickhouse-05": {
+   "status": "unknown",
+   "reason": "The retro does not mention the backup validator or testing shards."
+  },
+  "s3-cloud-foundations-03": {
+   "status": "unknown",
+   "reason": "The retro lists the EC2 spend review with no status marker, so the outcome is unclear."
+  },
+  "s3-cloud-foundations-08": {
+   "status": "unknown",
+   "reason": "The retro lists the EKS 1.36 upgrade with no status marker or comment, so the outcome is unclear."
+  },
+  "s0-mcp-analytics-00": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro with no status marker, so its outcome cannot be determined."
+  },
+  "s0-mcp-analytics-01": {
+   "status": "unknown",
+   "reason": "Item appears in the retro without any status emoji or comment indicating progress."
+  },
+  "s0-mcp-analytics-02": {
+   "status": "unknown",
+   "reason": "Surveys answer count fix is listed with no status indicator in the retro."
+  },
+  "s0-data-tools-00": {
+   "status": "kept",
+   "reason": "Retro says \"Yeah\" — type-system work surfaced issues that are now fixed; next step is type-aware autocomplete."
+  },
+  "s0-data-tools-01": {
+   "status": "kept",
+   "reason": "Retro marks notebook-specific growth-review metrics as \"Done\"."
+  },
+  "s0-data-tools-02": {
+   "status": "partial",
+   "reason": "Released to the data tools team only, with wider release imminent; MW compute found tricky; MCP design not mentioned."
+  },
+  "s6-session-replay-04": {
+   "status": "unknown",
+   "reason": "Retro lists the item with no status marker or comment."
+  },
+  "s6-session-replay-05": {
+   "status": "unknown",
+   "reason": "Retro lists the item with no status marker or comment."
+  },
+  "s6-session-replay-06": {
+   "status": "unknown",
+   "reason": "Retro lists the item with no status marker or comment."
+  },
+  "s6-session-replay-11": {
+   "status": "unknown",
+   "reason": "Retro lists the item with no status marker or comment."
+  },
+  "s6-session-replay-12": {
+   "status": "unknown",
+   "reason": "Retro lists the item with no status marker or comment."
+  },
+  "s8-growth-00": {
+   "status": "slipped",
+   "reason": "Marked with 🚧 (under construction), indicating still in progress."
+  },
+  "s8-growth-01": {
+   "status": "slipped",
+   "reason": "Marked 🚧 in progress; retro notes a lot of planning for usability tests but program not yet complete."
+  },
+  "s0-apm-06": {
+   "status": "unknown",
+   "reason": "Retro lists \"mcp analytics drill down work\" without any status marker, so the outcome is unclear."
+  },
+  "s0-apm-07": {
+   "status": "unknown",
+   "reason": "Retro lists \"surface intent for APM mcp tool usage\" with no status indicator."
+  },
+  "s7-apm-06": {
+   "status": "unknown",
+   "reason": "The retro lists the wizard instrumentation item without any status marker or comment."
+  },
+  "s7-apm-09": {
+   "status": "unknown",
+   "reason": "The onboarding process item appears in the retro with no status circle or description of progress."
+  },
+  "s7-apm-11": {
+   "status": "unknown",
+   "reason": "The pricing comparison item is listed without any status indicator."
+  },
+  "s7-apm-13": {
+   "status": "unknown",
+   "reason": "The internal rollout and feedback item appears with no status marker."
+  },
+  "s7-apm-14": {
+   "status": "unknown",
+   "reason": "The retro just says \"monitors product\" with no status or detail."
+  },
+  "s7-cloud-foundations-03": {
+   "status": "partial",
+   "reason": "Marked ✅/🟡: almost all repos off the old account, most roles moved to shared-services, described as 80-90% done."
+  },
+  "s7-cloud-foundations-11": {
+   "status": "unknown",
+   "reason": "The retro does not mention moving temporal to private link."
+  },
+  "s7-cloud-foundations-12": {
+   "status": "unknown",
+   "reason": "Item is listed in the retro without any status marker or comment."
+  },
+  "s7-cloud-foundations-13": {
+   "status": "unknown",
+   "reason": "The retro does not mention Hubble flows or flow logs enrichment to PostHog."
+  },
+  "s7-cloud-foundations-14": {
+   "status": "unknown",
+   "reason": "The retro does not clearly mention EKS for coder; the dev environment cluster line is not clearly the same item."
+  },
+  "s6-ingestion-18": {
+   "status": "unknown",
+   "reason": "The retro does not mention fixing managed migration issues in the admin page; only unrelated Kafka cluster migrations appear."
+  },
+  "s5-self-driving-11": {
+   "status": "unknown",
+   "reason": "The retro mentions continuing inference-cost work and evals, but nothing about AI Gateway dependencies specifically."
+  },
+  "s5-self-driving-12": {
+   "status": "dropped",
+   "reason": "The 'Offline evals and source reliability' line, including continued pipeline/source fixes, is marked with a red circle."
+  },
+  "s5-self-driving-13": {
+   "status": "unknown",
+   "reason": "The retro marks Desktop/mobile feedback PRs green but does not mention Conversations feedback routing or email reply readiness."
+  },
+  "s5-self-driving-14": {
+   "status": "unknown",
+   "reason": "The retro does not mention a ReviewHog handover."
+  },
+  "s5-self-driving-15": {
+   "status": "unknown",
+   "reason": "This is a status legend rather than a work item, and the retro does not address it."
+  },
+  "s8-session-replay-04": {
+   "status": "unknown",
+   "reason": "The retro does not mention a model tier renaming experiment; only scanner, billing limits, export and enterprise gaps are listed."
+  },
+  "s8-session-replay-05": {
+   "status": "unknown",
+   "reason": "The retro makes no mention of preparing a talk at UCSD."
+  },
+  "s5-cloud-foundations-00": {
+   "status": "slipped",
+   "reason": "Marked not started (⚪); negotiations on hold while focusing on cost reduction first."
+  },
+  "s5-cloud-foundations-09": {
+   "status": "unknown",
+   "reason": "Listed in the retro with no status marker or comment."
+  },
+  "s6-workflows-05": {
+   "status": "unknown",
+   "reason": "The retro does not mention a handover document."
+  },
+  "s6-workflows-06": {
+   "status": "unknown",
+   "reason": "The retro ticks a marketing migration goal, but it is unclear that this is the same work as marketing pushes."
+  },
+  "s7-self-driving-00": {
+   "status": "kept",
+   "reason": "Recommended sort experiment ran with control, pills and action_pills arms; lift denominator fix turned out not to be needed."
+  },
+  "s7-self-driving-01": {
+   "status": "slipped",
+   "reason": "Red: fixed project vectors only ran as an experiment, gain didn't hold, challenger still parked pending a decision."
+  },
+  "s7-self-driving-02": {
+   "status": "kept",
+   "reason": "Activity summary now used in new personal inbox ranking, shipped and experimented; homepage, an optional follow-on, not started."
+  },
+  "s7-self-driving-03": {
+   "status": "kept",
+   "reason": "Anomaly scoring rolled to 100%, canonical anomaly scout uses scored anomalies, anomaly-search tools opened to everyone."
+  },
+  "s7-self-driving-04": {
+   "status": "slipped",
+   "reason": "Revenue scout retirement slipped again, PR auto-closed; auto-pause for silent configs still not picked."
+  },
+  "s7-self-driving-06": {
+   "status": "partial",
+   "reason": "Didn't get to the UI pass, but tool access was opened to all projects."
+  },
+  "s7-self-driving-07": {
+   "status": "slipped",
+   "reason": "Report checks health read: didn't get to it again."
+  },
+  "s7-self-driving-08": {
+   "status": "kept",
+   "reason": "Dogfooding green: prioritizing-my-inbox now uses server personal ranking, personal scouts feed live canvases."
+  },
+  "s5-product-analytics-04": {
+   "status": "unknown",
+   "reason": "Retro lists the churned-user interviews item with no status marker or commentary."
+  },
+  "s5-product-analytics-05": {
+   "status": "unknown",
+   "reason": "Dashboard experiment is listed in the retro without any status indicator."
+  },
+  "s5-product-analytics-06": {
+   "status": "unknown",
+   "reason": "Evals and skill updates item appears without a status marker or progress notes."
+  },
+  "s5-product-analytics-09": {
+   "status": "unknown",
+   "reason": "Skills pipeline item is restated in the retro with no status given."
+  },
+  "s5-product-analytics-10": {
+   "status": "unknown",
+   "reason": "Finish Q3 work is listed in the retro without any status marker."
+  },
+  "s4-error-tracking-00": {
+   "status": "unknown",
+   "reason": "Retro lists the item without any status marker or outcome."
+  },
+  "s4-error-tracking-01": {
+   "status": "unknown",
+   "reason": "Retro lists subs analysis with no status indicated."
+  },
+  "s4-error-tracking-02": {
+   "status": "kept",
+   "reason": "Marked green Done; issue severity inference is done on self-hosted model."
+  },
+  "s4-cloud-platform-13": {
+   "status": "unknown",
+   "reason": "The retro lists the Kargo upstream UX traction item but gives it no status marker, so its outcome cannot be determined."
+  },
+  "s0-batch-exports-04": {
+   "status": "unknown",
+   "reason": "The retro does not mention making integrations easier for agents; it only lists Redshift integration and migrations as in progress."
+  },
+  "s0-batch-exports-05": {
+   "status": "unknown",
+   "reason": "The retro does not mention a resource-based allocator or auto-scaler for batch export workers."
+  },
+  "s3-mcp-analytics-04": {
+   "status": "unknown",
+   "reason": "Listed only as an original goal; goals changed mid sprint, and the new attribution reliability goal overlaps only loosely."
+  },
+  "s3-mcp-analytics-05": {
+   "status": "unknown",
+   "reason": "Listed as an original goal with no status; the replacement goals do not clearly cover conversation-level quality insight."
+  },
+  "s3-mcp-analytics-06": {
+   "status": "unknown",
+   "reason": "Listed as an original goal with no status; the changed goals do not mention handling multiple MCP servers."
+  }
+ },
+ "failed_groups": []
+}

@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "note": "Hand-set before any replay: weights from how sprint work usually slips.",
+ "threshold": 1.0,
+ "owner_load_high": 6,
+ "weights": {
+  "carried_over": 0.6,
+  "carried_after_miss": 1.0,
+  "miss_streak_2": 0.5,
+  "owner_load_high": 0.4,
+  "no_owner": 0.2,
+  "low_priority": 0.4,
+  "vague": 0.4,
+  "big": 0.3,
+  "small": -0.4,
+  "team_rate": 1.0,
+  "link_done": -1.5,
+  "link_open_pr": -0.2
+ }
+}

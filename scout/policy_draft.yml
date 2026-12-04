@@ -1,0 +1,46 @@
+mode: shadow
+scope:
+  teams: all_teams_with_sprint_comments  # confirm list and renamed teams with customer
+  sources_read: [sprint_planning_issues, retros, pull_requests, linked_issues, team_pages]
+  sources_never_read_in_shadow: [slack]
+checkpoints:
+  - name: sprint_start
+    when: team plan comment posted on new sprint issue
+    engine: parse commitments, score carry-overs, draft at-risk list
+  - name: mid_sprint
+    when: day 7 of 14
+    engine: refresh risk from linked PRs and issues, draft nudges
+  - name: sprint_end_retro
+    when: retro posted on next sprint issue
+    engine: record outcomes, compute metric, queue unknowns for human review
+actions:
+  draft_at_risk_list:
+    allowed: true
+    requires_human_click: false
+    visibility: private_draft_store
+  draft_nudge:
+    allowed: true
+    requires_human_click: false
+    visibility: private_draft_store
+  label_outcome_unknown_for_review:
+    allowed: true
+    requires_human_click: false
+    visibility: private_draft_store
+  post_comment_on_sprint_issue:
+    allowed: false  # shadow mode
+    requires_human_click: true  # when enabled later
+  post_slack_message:
+    allowed: false
+    requires_human_click: true
+  edit_plan_or_retro_or_status:
+    allowed: false
+  assign_or_reassign_work:
+    allowed: false
+rules:
+  - nothing public is posted without explicit human approval
+  - address teams and items, never individuals
+  - treat mid-sprint reprioritisation as legitimate, not as failure
+  - never suggest planning fewer items to raise the metric
+approvers:
+  shadow_review: deployment_lead
+  go_live_public_actions: customer_named_approver  # open question

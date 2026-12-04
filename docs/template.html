@@ -1,0 +1,337 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sprint commitment engine</title>
+<meta name="description" content="__DESC__">
+<style>
+.head{padding:8px 0 0}
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:40em}
+/* result board */
+.board{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.bar-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:16px 24px;border-bottom:1px solid var(--rule)}
+.bar-top .seg{margin:0}
+.fair{margin:10px 24px 0;padding:10px 14px;border-left:2px solid var(--ink);color:var(--ink-2);font-size:14.5px;max-width:46em}
+.cap{margin:0;color:var(--ink-2);font-size:14px;max-width:34em}
+.vline{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;padding:22px 24px 6px}
+.vline h2{all:unset;font:300 34px/1.15 var(--serif);max-width:22em}
+.vline p{margin:0;width:100%;color:var(--ink-2);font-size:17px;max-width:46em}
+.vline p b{color:var(--ink);font-weight:500}
+.mode{display:inline-flex;align-items:center;min-height:28px;padding:0 12px;border-radius:999px;border:1px dashed var(--ink);font:500 12px/1 var(--mono);letter-spacing:.06em}
+.counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:16px 24px 6px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);overflow:hidden}
+.counts div{padding:14px 16px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+.counts div+div{border-left:1px solid var(--rule)}
+.counts b{display:block;font:300 32px/1.1 var(--serif);color:var(--ink);margin-bottom:4px;font-variant-numeric:tabular-nums}
+.counts b small{font-size:18px;color:var(--ink-2)}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:16px 24px 18px}
+button.tile{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:4px;padding:10px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);transition:border-color .2s,transform .2s var(--ease)}
+button.tile:hover{border-color:var(--ink)}
+button.tile:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+button.tile[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.tile .sn{font:400 12px/1.2 var(--mono);color:var(--ink-2)}
+.tile .big{font:300 26px/1 var(--serif);font-variant-numeric:tabular-nums}
+.tile .big small{font:400 13px var(--sans);color:var(--ink-2);margin-left:4px}
+.tile .meter{height:6px;border-radius:3px;background:var(--rule-soft);overflow:hidden}
+.tile .meter i{display:block;height:100%;background:var(--green)}
+.tile .sub{font-size:12.5px;color:var(--ink-2);line-height:1.35}
+.tile.live .sn::after{content:" (in progress)"}
+.tile.held .sn::before{content:"held out \00B7  "}
+.tile.train .sn::before{content:"tuning \00B7  "}
+/* sprint timeline: one row per team, one square per item */
+.timeline{border-top:1px solid var(--rule);background:var(--paper);padding:16px 24px 18px}
+.timeline h3{margin:0 0 4px;font:300 22px/1.2 var(--serif)}
+.timeline .hint{margin:0 0 12px;color:var(--ink-2);font-size:14px}
+.trow{display:grid;grid-template-columns:11em minmax(0,1fr);gap:12px;align-items:center;padding:6px 0;border-top:1px solid var(--rule-soft)}
+.trow:first-of-type{border-top:0}
+.tname{font-size:14px;line-height:1.25}
+.tpct{font:400 13px/1 var(--mono);color:var(--ink-2);text-align:right}
+.sq{display:flex;flex-wrap:wrap;gap:9px 4px;padding-top:6px}
+.sq button{all:unset;cursor:pointer;position:relative;width:14px;height:14px;border-radius:3px;box-sizing:border-box;border:1.5px solid transparent}
+.sq button:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.k-kept,.sq button.k-kept{background:var(--green)}
+.k-miss,.sq button.k-miss{background:var(--paper);border-color:var(--ink)!important}
+.k-wont,.sq button.k-wont{background:var(--ink)}
+.k-unk,.sq button.k-unk{background:repeating-linear-gradient(45deg,var(--rule) 0 2px,transparent 2px 4px);border-color:var(--rule)!important}
+.sq button.f::after{content:"";position:absolute;left:50%;top:-6px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--ink)}
+.sq button.sel{outline:2px solid var(--ink);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 24px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent;display:inline-block;position:relative}
+.legend i.dot{width:6px;height:6px;border-radius:50%;background:var(--ink)}
+.icard{margin:14px 0 0;padding:14px 16px;border:1px solid var(--rule);border-radius:12px;background:#f7f7f5}
+.icard h4{margin:0 0 6px;font:400 19px/1.3 var(--serif)}
+.icard p{margin:4px 0;font-size:14.5px}
+.icard .k{font:400 12px/1 var(--mono);color:var(--ink-2);margin-right:6px}
+.out{display:inline-flex;align-items:center;min-height:24px;padding:0 9px;border-radius:999px;font:500 12px/1 var(--mono);letter-spacing:.04em}
+.out.kept{background:var(--green-wash);color:var(--green)}
+.out.miss{border:1px solid var(--ink)}
+.out.wont{background:var(--ink);color:var(--paper)}
+.out.unk{border:1px dashed var(--rule);color:var(--ink-2)}
+/* layout */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.content h2{scroll-margin-top:24px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
+.seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.point{font-size:17px;max-width:42em;margin:0 0 12px}
+.point b{font-weight:500}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:12px}
+/* before and after */
+.ab{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.ab table{margin:0}
+.ab th,.ab td{padding-left:16px}
+.ab td b{font:300 22px/1 var(--serif)}
+.delta{font:400 12.5px var(--mono);color:var(--ink-2);margin-left:6px}
+/* bars: misses caught early vs false alarms */
+.bars{display:grid;gap:10px;margin:16px 0 0}
+.brow{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
+.btrack{position:relative;height:22px}
+.btrack i{position:absolute;top:0;height:100%;border-radius:4px}
+.btrack .c{background:var(--green)}
+.btrack .fa{background:var(--paper);border:1.5px solid var(--ink);box-sizing:border-box}
+.brow em{grid-column:2;font:400 12.5px/1.3 var(--mono);font-style:normal;color:var(--ink-2);margin-top:-6px}
+/* nudges */
+.nudges{display:grid;gap:10px}
+.nudge{border:1px solid var(--rule);border-radius:14px;padding:14px 16px;background:#f7f7f5}
+.nudge .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font:400 12.5px/1.4 var(--mono);color:var(--ink-2);margin-bottom:8px}
+.nudge .msg{font-size:15.5px;line-height:1.5;background:var(--paper);border:1px solid var(--rule-soft);border-radius:10px;padding:10px 12px;margin:0}
+.nudge .why{font-size:13.5px;color:var(--ink-2);margin:8px 0 0}
+.more{margin-top:12px}
+/* chains */
+.chains{list-style:none;margin:0;padding:0}
+.chains li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:10px 0;border-top:1px solid var(--rule-soft);font-size:15px}
+.chains li:first-child{border-top:0}
+.chains .tm{display:block;font:400 12.5px var(--mono);color:var(--ink-2)}
+.chains .run{display:flex;gap:3px;align-items:center}
+.chains .run i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent;box-sizing:border-box}
+/* pipeline */
+.pipe{list-style:none;margin:0;padding:0;counter-reset:p}
+.pipe li{counter-increment:p;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--rule-soft);font-size:15px}
+.pipe li::before{content:counter(p);font:300 22px/1 var(--serif);color:var(--ink-2)}
+.pipe li:first-child{border-top:0}
+.pipe b{font-weight:500}
+.scout h3{font:400 19px/1.3 var(--serif);margin:22px 0 8px}
+.scout p{font-size:15px;max-width:46em}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px}
+ .counts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .counts div:nth-child(3){border-left:0}
+ .counts div:nth-child(n+3){border-top:1px solid var(--rule)}
+}
+@media (max-width:700px){
+ .bar-top,.vline,.timeline,.legend{padding-left:16px;padding-right:16px}
+ .counts{margin-left:16px;margin-right:16px}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr));padding-left:16px;padding-right:16px}
+ .vline h2{font-size:26px}
+ .trow{grid-template-columns:minmax(0,1fr)}
+ .trow .sq{grid-column:1/-1;grid-row:2}
+ .brow{grid-template-columns:minmax(0,1fr)}
+ .brow em{grid-column:1;margin-top:-4px}
+}
+@media (prefers-reduced-motion:reduce){button.tile{transition:none}}
+</style></head><body><main>
+
+<div class="head">
+<h1>Sprint commitment engine</h1>
+<p class="lead">An engine that owns one outcome for an engineering org: more of each team's sprint plan delivered by sprint end. It is tested on PostHog's public sprint plans on GitHub: nine finished sprints plus the one now running. When a team posts its plan, the engine scores every item for risk, drafts a kind nudge to the owner of the riskiest one, and logs every action. It is a plan-time risk check, replayed on a simulated clock so it only sees what had been posted by then. It runs in shadow mode, so nothing is sent.</p>
+</div>
+
+<section class="board" id="board" aria-labelledby="verdict-h">
+  <div class="bar-top">
+    <div class="seg" role="radiogroup" aria-label="Which rules to replay">
+      <button type="button" role="radio" aria-checked="true" data-v="v1">Hand-set rules (v1)</button>
+      <button type="button" role="radio" aria-checked="false" data-v="v2" tabindex="-1">Tuned rules (v2), not shipped</button>
+    </div>
+    <p class="cap" id="cap"></p>
+  </div>
+  <div class="vline" aria-live="polite">
+    <h2 id="verdict-h"></h2><span class="mode">SHADOW MODE</span>
+    <p id="takeaway"></p>
+  </div>
+  <div class="counts" id="counts"></div>
+  <p class="fair">PostHog plans ambitiously and in public; slips here are normal re-planning, not failures. This tests the engine, not the teams.</p>
+  <div class="tiles" id="tiles" role="group" aria-label="Sprints"></div>
+  <div class="timeline" id="timeline" aria-live="polite"></div>
+  <div class="legend"><span><i class="k-kept"></i>Delivered</span><span><i class="k-miss"></i>Slipped or partly done</span><span><i class="k-wont"></i>Marked won't complete</span><span><i class="k-unk"></i>No clear outcome yet</span><span><i class="dot"></i>Flagged by the engine</span><span>One square per planned item. Select one to read it.</span></div>
+</section>
+
+<div class="layout">
+<div class="content">
+
+<h2 id="tuning">Did the tuning help?</h2>
+<p class="point" id="tuneline"></p>
+<div class="ab"><div class="scroll"><table><thead><tr><th>Sprints 6 to 9</th><th class="num">Flags</th><th class="num">Real misses</th><th class="num">Precision</th><th class="num">Recall</th><th class="num">False alarms</th></tr></thead><tbody id="abrows"></tbody></table></div></div>
+<div class="bars" id="bars" aria-label="Misses caught early and false alarms, sprints 6 to 9"></div>
+<p class="note" id="tunenote"></p>
+
+<h2 id="nudges-h">Drafted nudges, sprint now running</h2>
+<p class="point" id="nudgeline"></p>
+<div class="nudges" id="nudges"></div>
+<button type="button" class="pill more" id="morebtn">Show more nudges</button>
+
+<h2 id="chains-h">Items that came back several sprints</h2>
+<p class="point" id="chainline"></p>
+<ul class="chains" id="chains"></ul>
+
+<h2 id="scout-h">Onboarding pack from the scout</h2>
+<div class="scout" id="scout"></div>
+
+<h2 id="how">How it works</h2>
+<ol class="pipe" id="pipe"></ol>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#board">Replay board</a><a href="#tuning">Did the tuning help?</a><a href="#nudges-h">Drafted nudges</a><a href="#chains-h">Items that came back</a><a href="#scout-h">Onboarding pack</a><a href="#how">How it works</a></nav>
+  <div><h3>Data</h3><p id="datanote"></p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12. The replay, scoring and tests need no API key; they run on the recorded data in the repo.</p><pre>pip install -r requirements.txt
+python scripts/run_replay.py
+python scripts/draft_nudges.py --log-only
+pytest -q</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/sprint-commitment-engine">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById("data").textContent);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kind = st => st==="kept"?"kept":(st==="slipped"||st==="partial")?"miss":st==="dropped"?"wont":"unk";
+const LABEL = {kept:"DELIVERED",slipped:"SLIPPED",partial:"PARTLY DONE",dropped:"WON'T COMPLETE",unknown:"NO CLEAR OUTCOME","no retro":"SPRINT NOT OVER"};
+const fmtDate = s => new Date(s+"T00:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"});
+let view="v1", sprint=9, sel=null, nshow=8;
+
+function radio(group, attr, cb){
+  const bs=[...group.querySelectorAll("button")];
+  bs.forEach((b,i)=>{
+    b.addEventListener("click",()=>{bs.forEach(x=>{const on=x===b;x.setAttribute("aria-checked",String(on));x.tabIndex=on?0:-1;});cb(b.dataset[attr]);});
+    b.addEventListener("keydown",e=>{if(!["ArrowLeft","ArrowRight"].includes(e.key))return;e.preventDefault();const n=bs[(i+(e.key==="ArrowRight"?1:bs.length-1))%bs.length];n.click();n.focus();});
+  });
+}
+radio(document.querySelector(".bar-top .seg"),"v",v=>{view=v;render();});
+
+function render(){
+  const R=D.rules[view].test, base=D.rules.v1.test;
+  const prec=Math.round(100*R.misses_flagged/R.flagged), rate=Math.round(100*R.misses/R.items_with_outcome);
+  document.getElementById("cap").textContent = view==="v2"
+    ? "Weights and threshold tuned on sprints 1 to 5, then replayed on sprints 6 to 9. The replay kept these rules out of production."
+    : "Weights set by hand before any replay. These are the rules the engine runs, in shadow mode.";
+  const rec=Math.round(100*R.misses_flagged/R.misses);
+  document.getElementById("verdict-h").textContent = view==="v1"
+    ? `At plan time, simple rules flagged ${R.flagged} items in four held-out sprints and ${R.misses_flagged} really missed (${prec}% against a ${rate}% base rate)`
+    : `Tuned rules flagged ${R.flagged} items in the same sprints and ${R.misses_flagged} really missed (${prec}% against a ${rate}% base rate)`;
+  document.getElementById("takeaway").innerHTML = view==="v1"
+    ? `Recall is about one in five: <b>${R.misses_flagged} of the ${R.misses} items that missed were flagged</b> (${rec}%). ${R.false_alarms} flags were false alarms: the item was delivered.`
+    : `More catches, lower precision: <b>${R.misses_flagged} of ${R.misses} misses flagged</b> (${rec}%), with ${R.false_alarms} false alarms. See <a href="#tuning">did the tuning help</a>.`;
+  document.getElementById("counts").innerHTML = [
+    [R.misses_flagged_7d_early, `of ${R.misses}`, "misses flagged a week or more before sprint end"],
+    [R.false_alarms, `of ${R.flagged}`, "flags that were false alarms"],
+    [R.median_lead_days, "days", "median warning before sprint end. Most flags fire when the plan is posted, often before the sprint starts, so the warning can be longer than the sprint."],
+    [D.rules[view].current_sprint_flags, `of ${D.current_items}`, "items flagged in the sprint now running"],
+  ].map(([b,s,l])=>`<div><b>${b} <small>${s}</small></b>${l}</div>`).join("");
+  tiles(); timeline();
+}
+
+function tiles(){
+  const el=document.getElementById("tiles");
+  el.innerHTML = D.sprints.map((s,i)=>{
+    const n=i+1, its=D.items.filter(x=>x.s===n), known=its.filter(x=>x.st==="kept"||kind(x.st)!=="unk");
+    const kept=its.filter(x=>x.st==="kept").length, flagged=its.filter(x=>x[view]).length;
+    const live=n===10, pct=known.length?Math.round(100*kept/known.length):0;
+    return `<button type="button" class="tile${live?" live":""}${n>=6&&n<=9?" held":""}${n<=5?" train":""}" data-s="${n}" aria-pressed="${n===sprint}">
+      <span class="sn">${esc(fmtDate(s.start))} to ${esc(fmtDate(s.end))}</span>
+      ${live?`<span class="big">${flagged}<small>flagged</small></span><span class="meter" aria-hidden="true"><i style="width:0"></i></span><span class="sub">${its.length} items; outcomes come with the next retro</span>`
+      :`<span class="big">${pct}%<small>delivered</small></span><span class="meter" aria-hidden="true"><i style="width:${pct}%"></i></span><span class="sub">${flagged} flagged, ${its.filter(x=>x[view]&&kind(x.st)!=="kept"&&kind(x.st)!=="unk").length} of them missed</span>`}
+    </button>`;}).join("");
+  el.querySelectorAll("button.tile").forEach(b=>b.addEventListener("click",()=>{sprint=+b.dataset.s;sel=null;tiles();timeline();}));
+}
+
+function timeline(){
+  const s=D.sprints[sprint-1], its=D.items.filter(x=>x.s===sprint);
+  const teams=[...new Set(its.map(x=>x.t))].sort();
+  const rows=teams.map(t=>{
+    const ti=its.filter(x=>x.t===t), known=ti.filter(x=>kind(x.st)!=="unk"), kept=ti.filter(x=>x.st==="kept").length;
+    return `<div class="trow"><span class="tname">${esc(t)}</span><span class="sq">${ti.map(x=>
+      `<button type="button" class="k-${kind(x.st)}${x[view]?" f":""}${sel===x.id?" sel":""}" data-i="${esc(x.id)}" aria-label="${esc(x.x)}: ${LABEL[x.st]||x.st}${x[view]?", flagged":""}"></button>`).join("")}</span>
+</div>`;}).join("");
+  const it=sel&&D.items.find(x=>x.id===sel);
+  document.getElementById("timeline").innerHTML = `<h3>Sprint ${sprint}: ${esc(fmtDate(s.start))} to ${esc(fmtDate(s.end))}</h3>
+    <p class="hint">${its.length} planned items across ${teams.length} teams. Select a square to read the item and its team's share delivered that sprint.</p>${rows}${it?card(it):""}`;
+  document.querySelectorAll(".sq button").forEach(b=>b.addEventListener("click",()=>{sel=sel===b.dataset.i?null:b.dataset.i;timeline();}));
+}
+
+function teamPct(x){
+  const ti=D.items.filter(y=>y.s===x.s&&y.t===x.t), known=ti.filter(y=>kind(y.st)!=="unk"), kept=ti.filter(y=>y.st==="kept").length;
+  return known.length?` (${kept} of ${known.length} delivered this sprint)`:"";
+}
+function card(x){
+  const f=x[view];
+  return `<div class="icard"><h4>${esc(x.x)}</h4>
+    <p><span class="k">TEAM</span>${esc(x.t)}${teamPct(x)} <span class="k" style="margin-left:10px">PRIORITY</span>${esc(x.p)}${x.c?' <span class="k" style="margin-left:10px">CARRIED OVER</span>yes':""}</p>
+    <p><span class="out ${kind(x.st)}">${LABEL[x.st]||esc(x.st)}</span> ${x.r?esc(x.r):""} <span class="k">${x.src==="model"?"judged by Claude from the retro":x.src==="code"?"read by code from the retro":""}</span></p>
+    ${f?`<p><span class="k">FLAGGED</span>${f.checkpoint==="plan_posted"?"when the plan was posted":"at the day 7 check"}, ${f.lead_days} days before sprint end. Why: ${esc(f.reasons.join("; "))}.</p>`
+      :`<p><span class="k">NOT FLAGGED</span>risk stayed under the threshold.</p>`}</div>`;
+}
+
+function renderStatic(){
+  const a=D.rules.v1.test, b=D.rules.v2.test, ta=D.rules.v1.train, tb=D.rules.v2.train;
+  const d=(x,y)=>{const v=y-x;return `<span class="delta">${v>0?"+":""}${v}</span>`;};
+  const B=D.baselines, pct=(x,y)=>y?Math.round(100*x/y)+"%":"n/a";
+  const row=(n,fl,mf,fa,rec)=>`<tr><td>${n}</td><td class="num"><b>${fl}</b></td><td class="num"><b>${mf}</b></td><td class="num">${pct(mf,fl)}</td><td class="num">${rec}</td><td class="num"><b>${fa}</b></td></tr>`;
+  const rec=r=>pct(r.misses_flagged,r.misses);
+  document.getElementById("abrows").innerHTML =
+    `<tr><td>Random, at the base rate</td><td class="num"></td><td class="num"></td><td class="num">${Math.round(100*B.random_precision)}%</td><td class="num"></td><td class="num"></td></tr>`
+    + row("One line: carried over after a miss",B.carried_after_miss.flagged,B.carried_after_miss.misses_flagged,B.carried_after_miss.false_alarms,pct(B.carried_after_miss.misses_flagged,a.misses))
+    + row("Rules v1, hand-set",a.flagged,a.misses_flagged,a.false_alarms,rec(a))
+    + row("Rules v2, tuned on sprints 1 to 5",b.flagged,b.misses_flagged,b.false_alarms,rec(b));
+  const pa=Math.round(100*a.misses_flagged/a.flagged), pb=Math.round(100*b.misses_flagged/b.flagged);
+  const X=D.rules.v2.extra_vs_v1;
+  document.getElementById("tuneline").innerHTML = `<b>No, and the replay caught that before it shipped.</b> Tuning on sprints 1 to 5 found weights that held a 75% precision floor there (${Math.round(100*tb.misses_flagged/tb.flagged)}%). On the held-out sprints they caught ${b.misses_flagged-a.misses_flagged} more misses than v1 but were right only ${pb}% of the time. The ${X.flagged} extra flags were right ${pct(X.misses,X.flagged)} of the time, barely better than the ${Math.round(100*B.random_precision)}% base rate. So v2 stays out of production and the engine runs v1 in shadow mode. A miss is an item the next retro marks slipped, partly done or won't complete; items with no clear outcome are left out. Without won't complete items, recall is ${pct(a.misses_flagged-a.dropped_flagged,a.misses-a.dropped_misses)} for v1 and ${pct(b.misses_flagged-b.dropped_flagged,b.misses-b.dropped_misses)} for v2. Every flag fires when the plan is posted; the day 7 check flagged nothing.`;
+  const max=Math.max(b.misses,a.misses);
+  document.getElementById("bars").innerHTML = [["v1, hand-set",a],["v2, tuned",b]].map(([n,r])=>{
+    const c=100*r.misses_flagged_7d_early/max, f=100*r.false_alarms/max;
+    return `<div class="brow"><span>${n}</span><div class="btrack" role="img" aria-label="${r.misses_flagged_7d_early} early catches, ${r.false_alarms} false alarms"><i class="c" style="left:0;width:${c}%"></i><i class="fa" style="left:calc(${c}% + 4px);width:${f}%"></i></div><em>${r.misses_flagged_7d_early} caught a week early, ${r.false_alarms} false alarms</em></div>`;}).join("")
+    + `<div class="legend" style="padding:0;border:0"><span><i class="k-kept"></i>Misses flagged a week or more early</span><span><i class="k-miss"></i>False alarms</span><span>Bar length is to scale; the full width is all ${max} misses.</span></div>`;
+  document.getElementById("tunenote").textContent = `Tuning searched one weight at a time over a small grid (three passes) on sprints 1 to 5 only, maximising misses flagged a week early while keeping at least 75% of flags real. Sprints 6 to 9 were never used to pick a weight. v1 had ${ta.misses_flagged_7d_early} early catches and ${ta.false_alarms} false alarms on sprints 1 to 5; v2 had ${tb.misses_flagged_7d_early} and ${tb.false_alarms}. Tuning also flipped the open pull request weight to +0.2: on sprints 1 to 5 that pushed a few borderline items over the line without breaking the floor, although items with an open pull request at plan time missed less often than others, so the flip looks like overfitting.`;
+  const ch=D.chains;
+  document.getElementById("chainline").innerHTML = `<b>${ch.length} items</b> were planned again after missing, two or more sprints in a row, followed through carry-overs from one plan to the next (same team, near-identical wording). The longest:`;
+  document.getElementById("chains").innerHTML = ch.slice(0,10).map(c=>`<li><span>${esc(c.text)}<span class="tm">${esc(c.team)} · sprints ${c.sprints.join(", ")}</span></span><span class="run" aria-label="${c.statuses.join(", ")}">${c.statuses.map(s=>`<i class="k-${kind(s)}"></i>`).join("")}</span></li>`).join("");
+  renderScout(); renderPipe();
+  document.getElementById("datanote").textContent = D.datanote;
+}
+
+function renderNudges(){
+  const list=D.nudges;
+  document.getElementById("nudgeline").textContent = `${list.length} drafts for the sprint now running: one per owner, for that owner's highest-risk flagged item. A person on the team reviews each draft before anything is sent; in shadow mode every draft is held in the action log. Owners show as @owner here.`;
+  document.getElementById("nudges").innerHTML = list.slice(0,nshow).map(n=>`<div class="nudge">
+    <div class="meta"><span>${esc(n.team)}</span><span>sprint ${n.sprint}</span><span>flagged ${n.checkpoint==="plan_posted"?"when the plan was posted":"at the day 7 check"}, ${n.lead_days} days before end</span><span>held, not sent</span></div>
+    <p class="msg">${esc(n.nudge)}</p><p class="why">Item: ${esc(n.text)}. Flag reasons: ${esc(n.reasons.filter(r=>!/^team missed/.test(r)).join("; "))}.</p></div>`).join("");
+  const mb=document.getElementById("morebtn"); mb.hidden = list.length<=nshow;
+}
+document.getElementById("morebtn").addEventListener("click",()=>{nshow+=12;renderNudges();});
+
+function renderScout(){
+  const p=D.scout; if(!p){document.getElementById("scout").innerHTML="<p>Not generated.</p>";return;}
+  document.getElementById("scout").innerHTML = `<p class="point">${esc(p.summary)}</p>
+    <h3>Systems map</h3><div class="scroll"><table><thead><tr><th>System</th><th>What it holds</th><th>How the engine uses it</th></tr></thead><tbody>${p.systems_map.map(s=>`<tr><td>${esc(s.system)}</td><td>${esc(s.holds)}</td><td>${esc(s.engine_use)}</td></tr>`).join("")}</tbody></table></div>
+    <h3>What counts as a commitment</h3><p>${esc(p.commitment_definition)}</p>
+    <h3>Goal metric</h3><p>${esc(p.goal_metric)}</p>
+    <details><summary>Draft approval policy</summary><pre>${esc(p.policy_yaml)}</pre></details>
+    <details><summary>How to use the past cases</summary><p>${esc(p.replay_plan)}</p></details>
+    <details><summary>Open questions for the first meeting</summary><ul>${p.open_questions.map(q=>`<li>${esc(q)}</li>`).join("")}</ul></details>
+    <details><summary>Evidence from the public handbook (${p.quotes.length} quotes, each checked against the page)</summary><ul>${p.quotes.map(q=>`<li>"${esc(q.quote)}" <span class="k">${esc(q.page)}</span> ${esc(q.supports)}</li>`).join("")}</ul></details>
+    <p class="note">Written by one Claude call after the replay, for a first customer meeting. Its draft policy is a proposal for the customer and differs from the engine's own policy.yml. <a href="https://github.com/pg2342-hub/sprint-commitment-engine/blob/main/scout/onboarding_pack.md">Full pack as markdown</a></p>`;
+}
+
+function renderPipe(){
+  const P=D.pipeline;
+  document.getElementById("pipe").innerHTML = P.map(x=>`<li><span><b>${esc(x[0])}</b> ${esc(x[1])}</span></li>`).join("");
+}
+
+D.current_items = D.items.filter(x=>x.s===10).length;
+renderStatic(); render(); renderNudges();
+</script></body></html>

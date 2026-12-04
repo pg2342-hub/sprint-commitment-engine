@@ -1,0 +1,409 @@
+{
+ "summary": "Teams plan in public. Each two-week sprint has one GitHub issue, and each team posts one comment holding its retro for the last sprint and its plan for this one. Code parsed 10 sprints (late July to mid December) across 31 team labels and found 2,376 plan items. Of these, 732 were kept, 580 slipped, 166 dropped, 77 partial, 285 unknown and 536 had no retro. That gives a baseline of about 47% of resolved commitments kept. Only 349 items (about 15%) link to an issue or PR. Status is written in at least six styles, and 534 statuses came from a model rather than code, so outcome parsing is the main risk. The engine starts in shadow mode. It reads planning issues, retros, PRs, linked issues and team pages. It drafts an at-risk list and nudges, and posts nothing. A human approves any public action. The handbook lets people reprioritise mid-sprint, so nudges must treat a slip as a planning signal, not a failure.",
+ "systems_map": [
+  {
+   "system": "GitHub sprint planning issues (one per two-week sprint)",
+   "holds": "One comment per team with that team's plan items for the sprint. Extracted facts cover 10 issues, 72561 to 140326.",
+   "engine_use": "Read. Source of commitments. No comments or edits in shadow mode."
+  },
+  {
+   "system": "Retros (inside the same team comment on the next sprint's issue)",
+   "holds": "Status of last sprint's items, written as coloured circles, check marks and crosses, checkboxes, repeat icons, narrative paragraphs or lists of merged PRs.",
+   "engine_use": "Read. Decides the outcome of each commitment. Never edited."
+  },
+  {
+   "system": "Pull requests (GitHub)",
+   "holds": "Code changes, ideally linked to the issue they solve, plus merge state and deploy bot comments.",
+   "engine_use": "Read. Evidence of progress on linked items during a sprint, and a cross-check on retro status."
+  },
+  {
+   "system": "Linked issues (GitHub)",
+   "holds": "Detail, state and activity for the 349 plan items that carry links.",
+   "engine_use": "Read. Open, closed or stale state feeds the at-risk score."
+  },
+  {
+   "system": "Team pages / WIP page (handbook)",
+   "holds": "Quarterly objectives with owners, team charter and members.",
+   "engine_use": "Read for context only. Quarterly goals are not sprint commitments and are not scored."
+  },
+  {
+   "system": "Chat (Slack, e.g. team, support and project channels)",
+   "holds": "Support channels, project status updates and team discussion.",
+   "engine_use": "Not used in shadow mode. No read and no write until the customer agrees on scope."
+  },
+  {
+   "system": "Engine draft store (private to the deployment)",
+   "holds": "Drafted at-risk lists, drafted nudges and parsed outcomes.",
+   "engine_use": "Write. The only place the engine writes in shadow mode. Reviewed by the deployment lead and the customer."
+  }
+ ],
+ "commitment_definition": "A commitment is one plan item that a team lists in its comment on a sprint issue for that sprint. It should be concrete work meant to finish in the two weeks. Not commitments: quarterly objectives on team pages; status legends and emoji keys; support hero or support rotation lines; section headers and narrative text; lists of merged PRs in the retro, which are evidence rather than commitments; and items explicitly marked as stretch or side quest (to be confirmed with the customer). Outcome is read from the team's retro in the next sprint's comment. Kept: green circle, check mark or ticked box. Partial: marked partly done. Partial counts as not kept, like 'scraped it'. Slipped: yellow or white circle, unticked box, cross, red 'won't complete' or repeat icon, where the item reappears in the next plan. Dropped: blue 'abandoned', or not done and not carried forward. Unknown: a retro exists but the status cannot be read; these go to human review. No retro: the team posted no retro for that sprint; these are excluded from the metric and counted separately. Items are matched across sprints by normalised title plus link, so a carried-over item stays one item.",
+ "policy_yaml": "mode: shadow\nscope:\n  teams: all_teams_with_sprint_comments  # confirm list and renamed teams with customer\n  sources_read: [sprint_planning_issues, retros, pull_requests, linked_issues, team_pages]\n  sources_never_read_in_shadow: [slack]\ncheckpoints:\n  - name: sprint_start\n    when: team plan comment posted on new sprint issue\n    engine: parse commitments, score carry-overs, draft at-risk list\n  - name: mid_sprint\n    when: day 7 of 14\n    engine: refresh risk from linked PRs and issues, draft nudges\n  - name: sprint_end_retro\n    when: retro posted on next sprint issue\n    engine: record outcomes, compute metric, queue unknowns for human review\nactions:\n  draft_at_risk_list:\n    allowed: true\n    requires_human_click: false\n    visibility: private_draft_store\n  draft_nudge:\n    allowed: true\n    requires_human_click: false\n    visibility: private_draft_store\n  label_outcome_unknown_for_review:\n    allowed: true\n    requires_human_click: false\n    visibility: private_draft_store\n  post_comment_on_sprint_issue:\n    allowed: false  # shadow mode\n    requires_human_click: true  # when enabled later\n  post_slack_message:\n    allowed: false\n    requires_human_click: true\n  edit_plan_or_retro_or_status:\n    allowed: false\n  assign_or_reassign_work:\n    allowed: false\nrules:\n  - nothing public is posted without explicit human approval\n  - address teams and items, never individuals\n  - treat mid-sprint reprioritisation as legitimate, not as failure\n  - never suggest planning fewer items to raise the metric\napprovers:\n  shadow_review: deployment_lead\n  go_live_public_actions: customer_named_approver  # open question",
+ "goal_metric": "Metric: commitment delivery rate. Formula: kept ÷ (kept + partial + slipped + dropped), per team per sprint and rolled up across teams. Unit: percent of resolved commitments. Baseline from parsed data: 732 ÷ 1,555 ≈ 47%. Excluded: items with no retro (536), items whose outcome is unknown until a human resolves them (285), quarterly goals, legends, support rotation lines and retro PR lists. Dropped stays in the denominator by default so the engine cannot win by encouraging drops. This needs the customer's confirmation. Guardrails, reported next to the metric and blocking any 'improvement' that breaks them: (1) planned commitments per team per sprint must not fall more than 20% below the team's trailing 4-sprint median (a proposed threshold); (2) the share of team-sprints with a retro must not fall, because skipping retros would hide misses; (3) the share of items with links should not fall.",
+ "replay_plan": "Use the 12 past cases from four teams: ClickHouse (5), Ingestion (4), Cloud Platform (2) and Cloud Foundations (1). Each is an item that missed 4 to 5 sprints in a row within sprints 1 to 7. Replay sprint by sprint, giving the engine only what existed at that point. Pass criteria: (1) each item appears on the drafted at-risk list by its second consecutive miss, before the 4th or 5th; record the lead time. (2) The item is tracked as one item across sprints, including the 'Capture V1' and 'Capture fallback' families that share prefixes. (3) Parser check: several items read as 'dropped' and then reappear, e.g. 'Clean up secrets' and 'Capture V1: Update docs, specs and runbooks'. Hand-check those retros and fix the dropped-versus-slipped rules. (4) 'Vendor negotations' shows that partial is scored as not kept. (5) The deployment lead and the relevant team review the drafted nudges for tone. Nudges must name the team and item, never a person, and must propose a smaller next step or an explicit drop rather than blame. These cases were chosen by code and contain only misses. Add a control set of kept items from the same teams to measure false alarms before go-live. Also hand-check a sample of the 534 model-derived statuses against the retros.",
+ "open_questions": [
+  "The handbook says both 'every week' and two-week iterations. The issues are two-weekly. Do any teams run weekly sprints inside one issue?",
+  "Should a deliberate mid-sprint drop or reprioritisation count against delivery, or be excluded if the team says so in the retro?",
+  "Is a commitment delivered when the PR is merged, when it is deployed, or when a feature flag is lifted?",
+  "Are some team labels the same team? Examples: 'Self-Driving' vs 'Self-driving', 'Workflows' vs 'Workflows (WIP)', and 'Data Fools' / 'Data Tools' / 'Data Modeling'. Which teams are in scope?",
+  "Would teams adopt one status legend (e.g. the coloured circles) to cut the 285 unknown outcomes?",
+  "How should the 536 items with no retro be handled? Should the engine draft a reminder asking the team for a retro?",
+  "Who approves nudges and at-risk lists at go-live? Is it the team lead, someone else, or the deployment lead?",
+  "After shadow mode, may the engine comment on the public sprint issue, or only send private messages? Is Slack in scope at all?",
+  "How are stretch items, side quests and support hero work marked in plans, so they can be excluded?",
+  "Is there any planning data outside the public GitHub issues, such as private boards, that we would miss?"
+ ],
+ "quotes": [
+  {
+   "page": "engineering_development-process.md",
+   "quote": "PostHog works in two week iterations.",
+   "supports": "Sprint cadence and the unit of measurement."
+  },
+  {
+   "page": "engineering_development-process.md",
+   "quote": "be concrete and probably achievable in 2 weeks",
+   "supports": "A commitment is concrete work sized to one sprint."
+  },
+  {
+   "page": "engineering_development-process.md",
+   "quote": "It's up to you to then decide to work on that as opposed to what was agreed in the planning session.",
+   "supports": "Mid-sprint reprioritisation is sanctioned, so nudges must not treat it as failure."
+  },
+  {
+   "page": "engineering_development-process.md",
+   "quote": "Link the PR to the issue it solves, and add a clear description of what the PR does and how to test it.",
+   "supports": "PRs and linked issues can be read as progress evidence."
+  },
+  {
+   "page": "company_goal-setting.md",
+   "quote": "Use counter metrics where needed (X happens, but Y shouldn't happen)",
+   "supports": "Pairing the delivery rate with a planning-volume guardrail."
+  },
+  {
+   "page": "company_goal-setting.md",
+   "quote": "If your team is consistently missing objectives, they are too hard or possibly the wrong objectives for PostHog/your team.",
+   "supports": "Repeated misses are framed as a planning signal, not individual blame."
+  }
+ ],
+ "quotes_dropped_unverified": 0,
+ "facts": {
+  "sprint_issues": [
+   {
+    "n": 1,
+    "title": "Sprint July 27 to August 7",
+    "issue": 72561
+   },
+   {
+    "n": 2,
+    "title": "Sprint August 10 to August 21",
+    "issue": 78117
+   },
+   {
+    "n": 3,
+    "title": "Sprint August 24 to September 4",
+    "issue": 84504
+   },
+   {
+    "n": 4,
+    "title": "Sprint September 7 to September 18",
+    "issue": 92782
+   },
+   {
+    "n": 5,
+    "title": "Sprint September 21 to October 2",
+    "issue": 101363
+   },
+   {
+    "n": 6,
+    "title": "Sprint October 5 to October 16",
+    "issue": 108337
+   },
+   {
+    "n": 7,
+    "title": "Sprint October 19 to October 30",
+    "issue": 116781
+   },
+   {
+    "n": 8,
+    "title": "Sprint November 2 to November 13",
+    "issue": 124574
+   },
+   {
+    "n": 9,
+    "title": "Sprint November 16 to November 27",
+    "issue": 133091
+   },
+   {
+    "n": 10,
+    "title": "Sprint November 30 to December 11",
+    "issue": 140326
+   }
+  ],
+  "cadence": "one public GitHub issue per two-week sprint; each team posts one comment holding its retro for the last sprint and its plan for this one",
+  "teams_and_sprints_seen": {
+   "ClickHouse": 10,
+   "Client Libraries": 10,
+   "Cloud Platform": 10,
+   "Error Tracking": 10,
+   "Session Replay": 10,
+   "AI Observability": 9,
+   "Cloud Foundations": 9,
+   "Ingestion": 9,
+   "MCP Analytics": 9,
+   "Product Analytics": 9,
+   "APM (formerly Logs)": 8,
+   "Growth": 8,
+   "Workflows": 8,
+   "Experiments 🧪": 7,
+   "Feature Flags": 7,
+   "Web Analytics": 7,
+   "Batch Exports": 6,
+   "Query Performance": 6,
+   "Context & MCP": 5,
+   "Agent Infrastructure": 4,
+   "AI Gateway": 4,
+   "Analytics Platform": 4,
+   "Modeling Sausages": 4,
+   "Self-Driving": 4,
+   "Data Fools": 3,
+   "Data Modeling": 2,
+   "Data Tools": 2,
+   "Self-driving": 2,
+   "Workflows (WIP)": 2,
+   "Billing": 1,
+   "Too Sexy For This Model": 1
+  },
+  "plan_items": 2376,
+  "plan_items_with_links": 349,
+  "status_vocabulary_seen": [
+   "coloured circles (green done, yellow in progress, white not started, red won't complete, blue abandoned)",
+   "check marks and crosses",
+   "ticked and unticked checkboxes",
+   "repeat icon for carry-over",
+   "narrative paragraphs",
+   "lists of merged pull requests"
+  ],
+  "outcomes_after_parsing": {
+   "no retro": 536,
+   "kept": 732,
+   "slipped": 580,
+   "dropped": 166,
+   "unknown": 285,
+   "partial": 77
+  },
+  "status_from_code": 1306,
+  "status_from_model": 534
+ },
+ "past_cases": [
+  {
+   "team": "ClickHouse",
+   "sprints": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "item": "Clean up secrets",
+   "statuses": [
+    "dropped",
+    "slipped",
+    "slipped",
+    "slipped",
+    "slipped"
+   ]
+  },
+  {
+   "team": "ClickHouse",
+   "sprints": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "item": "Event deletion in the app",
+   "statuses": [
+    "slipped",
+    "slipped",
+    "slipped",
+    "slipped",
+    "slipped"
+   ]
+  },
+  {
+   "team": "Ingestion",
+   "sprints": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "item": "Capture V1: Refactor the backend SDKs with v1-only capture",
+   "statuses": [
+    "slipped",
+    "slipped",
+    "slipped",
+    "slipped",
+    "slipped"
+   ]
+  },
+  {
+   "team": "Ingestion",
+   "sprints": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "item": "Capture V1: Update docs, specs and runbooks",
+   "statuses": [
+    "dropped",
+    "dropped",
+    "slipped",
+    "slipped",
+    "slipped"
+   ]
+  },
+  {
+   "team": "Ingestion",
+   "sprints": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "item": "Capture fallback: Implement selective Kafka config in capture",
+   "statuses": [
+    "dropped",
+    "slipped",
+    "slipped",
+    "dropped",
+    "dropped"
+   ]
+  },
+  {
+   "team": "Ingestion",
+   "sprints": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "item": "Capture fallback: Verify Kafka topic existence on startup",
+   "statuses": [
+    "dropped",
+    "dropped",
+    "dropped",
+    "dropped",
+    "dropped"
+   ]
+  },
+  {
+   "team": "ClickHouse",
+   "sprints": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "item": "CH Short Lived Auth",
+   "statuses": [
+    "slipped",
+    "slipped",
+    "slipped",
+    "slipped"
+   ]
+  },
+  {
+   "team": "ClickHouse",
+   "sprints": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "item": "Backfill all data, setup ingestion on test cluster for new schema",
+   "statuses": [
+    "dropped",
+    "slipped",
+    "slipped",
+    "slipped"
+   ]
+  },
+  {
+   "team": "ClickHouse",
+   "sprints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "item": "Migrations integration",
+   "statuses": [
+    "slipped",
+    "slipped",
+    "slipped",
+    "dropped"
+   ]
+  },
+  {
+   "team": "Cloud Foundations",
+   "sprints": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "item": "Vendor negotations",
+   "statuses": [
+    "slipped",
+    "slipped",
+    "partial",
+    "partial"
+   ]
+  },
+  {
+   "team": "Cloud Platform",
+   "sprints": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "item": "Deployments - explore analysis templates more and test with our synthetic service",
+   "statuses": [
+    "slipped",
+    "slipped",
+    "slipped",
+    "slipped"
+   ]
+  },
+  {
+   "team": "Cloud Platform",
+   "sprints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "item": "Rollout docker terraform provider for docker hub admin",
+   "statuses": [
+    "slipped",
+    "slipped",
+    "slipped",
+    "slipped"
+   ]
+  }
+ ],
+ "sources": {
+  "company_sprints.md": "https://posthog.com/handbook/company/sprints",
+  "company_goal-setting.md": "https://posthog.com/handbook/company/goal-setting",
+  "company_small-teams.md": "https://posthog.com/handbook/company/small-teams",
+  "engineering_development-process.md": "https://posthog.com/handbook/engineering/development-process"
+ }
+}

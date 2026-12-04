@@ -1,0 +1,344 @@
+[
+ {
+  "item": "s9-agent-infrastructure-10",
+  "sprint": 10,
+  "team": "Agent Infrastructure",
+  "text": "add token costs on top of token prices from catalog",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-12-02T16:49+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "team missed 69% of earlier items"
+  ],
+  "lead_days": 9.3,
+  "status": "no retro",
+  "nudge": "@owner Hi, a quick note on adding token costs on top of catalog token prices. It carried over from last sprint, which happens, so it may be at risk again. One option is splitting it into a smaller first step; another is moving it to next sprint now so the plan stays honest. Either is fine."
+ },
+ {
+  "item": "s9-agent-infrastructure-11",
+  "sprint": 10,
+  "team": "Agent Infrastructure",
+  "text": "posthog for gamers initiative, landing page, user interviews and marketing",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-12-02T16:49+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "owner has 6 items this sprint",
+   "low priority or stretch",
+   "team missed 69% of earlier items"
+  ],
+  "lead_days": 9.3,
+  "status": "no retro",
+  "nudge": "@owner Checking in on the PostHog for gamers initiative, covering the landing page, user interviews and marketing. It came back from last sprint, you have six items, and it is a stretch item, so it may be tight. One option is a smaller first step, like the landing page, or moving it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-apm-00",
+  "sprint": 10,
+  "team": "APM (formerly Logs)",
+  "text": "logs rust ingestion - RFC, and roll out in prod",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-25T16:41+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "open-ended wording (explore, investigate, RFC)",
+   "large scope wording (such as migrate, rewrite, GA, platform)"
+  ],
+  "lead_days": 16.3,
+  "status": "no retro",
+  "nudge": "@owner, I noticed the Rust logs ingestion item, covering both the RFC and the prod rollout, in this sprint's plan. It came back from last sprint, and pairing an open-ended RFC with a large rollout could make it hard to land in two weeks. One option is to scope this sprint to the RFC alone; another is moving the rollout to next sprint now."
+ },
+ {
+  "item": "s9-apm-12",
+  "sprint": 10,
+  "team": "APM (formerly Logs)",
+  "text": "scope for Logs MCP without data redaction for security",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-25T16:41+00:00",
+  "reasons": [
+   "owner has 8 items this sprint",
+   "low priority or stretch",
+   "open-ended wording (explore, investigate, RFC)"
+  ],
+  "lead_days": 16.3,
+  "status": "no retro",
+  "nudge": "@owner Hi, a note on scoping the Logs MCP without data redaction for security. It might be at risk since it's one of eight items on your plan, is marked as a stretch, and has open-ended wording. One option is narrowing it to a small first step; another is moving it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-clickhouse-00",
+  "sprint": 10,
+  "team": "ClickHouse",
+  "text": "events_json final stuff",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-25T16:24+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "team missed 63% of earlier items"
+  ],
+  "lead_days": 16.3,
+  "status": "no retro",
+  "nudge": "@owner, quick note about the events_json final stuff item in this sprint's ClickHouse plan. It came back over from last sprint, so it may be worth a fresh look at whether it can land by December 11. If it helps, you could split out a smaller first step to finish now, or move it to next sprint early so the plan stays honest. Either choice is completely fine."
+ },
+ {
+  "item": "s9-client-libraries-02",
+  "sprint": 10,
+  "team": "Client Libraries",
+  "text": "Evaluate capture options and start Q4 research goal",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-23T11:50+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "open-ended wording (explore, investigate, RFC)",
+   "team missed 56% of earlier items"
+  ],
+  "lead_days": 18.5,
+  "status": "no retro",
+  "nudge": "@owner Hi, a quick note about the item to evaluate capture options and start the Q4 research goal. It carried over from last sprint, and its open-ended wording might make it hard to call done by the end of this one. One option is to split off a small first step with a clear finish line. Another is to move it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-client-libraries-03",
+  "sprint": 10,
+  "team": "Client Libraries",
+  "text": "Replay screen triggers: dedicated screen name field in replay settings",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-23T11:50+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "slipped 2 sprints in a row",
+   "team missed 56% of earlier items"
+  ],
+  "lead_days": 18.5,
+  "status": "no retro",
+  "nudge": "@owner Hope the sprint is going well; quick check-in on the dedicated screen name field for replay screen triggers. It has carried over from the last two sprints, so it may be worth a fresh look at scope early. You could split out a smaller first step for this sprint, or move it to next sprint now so the plan stays honest. Either choice works."
+ },
+ {
+  "item": "s9-cloud-platform-08",
+  "sprint": 10,
+  "team": "Cloud Platform",
+  "text": "Cognito Google groups prototype on infra-dev Argo CD (touches on security POSTHOG-8)",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-25T11:24+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "low priority or stretch",
+   "team missed 72% of earlier items"
+  ],
+  "lead_days": 16.5,
+  "status": "no retro",
+  "nudge": "@owner Quick note about the Cognito Google groups prototype on infra-dev Argo CD. It carried over from last sprint and is marked as a stretch item, so it might be tight this time around. If it helps, you could split out a small first step to land this sprint, or move it to next sprint now so the plan stays honest. Either choice is completely fine."
+ },
+ {
+  "item": "s9-cloud-platform-10",
+  "sprint": 10,
+  "team": "Cloud Platform",
+  "text": "Look into Kargo push instead of pull for warehouse discovery items",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-25T11:24+00:00",
+  "reasons": [
+   "low priority or stretch",
+   "open-ended wording (explore, investigate, RFC)",
+   "team missed 72% of earlier items"
+  ],
+  "lead_days": 16.5,
+  "status": "no retro",
+  "nudge": "@owner, quick note on your plan item about looking into Kargo push instead of pull for warehouse discovery. It's marked as a stretch item, and the open-ended wording can make it hard to tell when it's done this sprint. A couple of options if useful: narrow it to a small first step, like a short write-up of findings, or move it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-context-&-mcp-13",
+  "sprint": 10,
+  "team": "Context & MCP",
+  "text": "Empty-state guidance for the remaining products",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-12-02T16:34+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "owner has 8 items this sprint",
+   "team missed 59% of earlier items"
+  ],
+  "lead_days": 9.3,
+  "status": "no retro",
+  "nudge": "@owner Hi, a quick note about the empty-state guidance for the remaining products. It carried over from last sprint and you have eight items this sprint, so it may be tight to land by December 11. If it helps, you could split out a smaller first step to ship now, or move it to next sprint up front so the plan stays honest. Either choice is completely fine."
+ },
+ {
+  "item": "s9-context-&-mcp-24",
+  "sprint": 10,
+  "team": "Context & MCP",
+  "text": "Get ChatGPT to request scopes we add after launch",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-12-02T16:34+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "owner has 10 items this sprint",
+   "low priority or stretch",
+   "team missed 59% of earlier items"
+  ],
+  "lead_days": 9.3,
+  "status": "no retro",
+  "nudge": "@owner Quick note on getting ChatGPT to request the scopes we add after launch. It came back from last sprint, it's marked as a stretch item, and you have a lot on your plate this sprint, so it may be tight. A couple of options if helpful: split out a small first step to land now, or move it to next sprint so the plan stays honest. Either works."
+ },
+ {
+  "item": "s9-context-&-mcp-26",
+  "sprint": 10,
+  "team": "Context & MCP",
+  "text": "— approval prompts in cloud runs.",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-12-02T16:34+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "slipped 2 sprints in a row",
+   "owner has 8 items this sprint",
+   "low priority or stretch",
+   "team missed 59% of earlier items"
+  ],
+  "lead_days": 9.3,
+  "status": "no retro",
+  "nudge": "@owner Hope the sprint is off to a good start; I wanted to check in on approval prompts in cloud runs. Since it has carried over from the last two sprints, is marked as a stretch item, and you have eight items this sprint, it may be tight. One option is splitting out a smaller first step; another is moving it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-growth-07",
+  "sprint": 10,
+  "team": "Growth",
+  "text": "Talk to the Marketing team about toolbar extension",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-27T18:22+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "low priority or stretch"
+  ],
+  "lead_days": 14.2,
+  "status": "no retro",
+  "nudge": "@owner Hi, a quick note about the item to talk with the Marketing team about the toolbar extension. It carried over from last sprint and is marked as a stretch, so it may not land this time either. You could book a short first chat to get it started, or move it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-growth-08",
+  "sprint": 10,
+  "team": "Growth",
+  "text": "Onboarding team call pop-up (TAM and CSM too maybe)",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-27T18:22+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "slipped 2 sprints in a row",
+   "low priority or stretch",
+   "open-ended wording (explore, investigate, RFC)"
+  ],
+  "lead_days": 14.2,
+  "status": "no retro",
+  "nudge": "@owner, a quick note on the onboarding team call pop-up for this sprint. It's come back from the last two sprints, is marked as a stretch item, and the scope still feels a bit open, so it may be hard to land. One option is to split off a small first step, or move it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-self-driving-00",
+  "sprint": 10,
+  "team": "Self-Driving",
+  "text": "Monitoring flag rollout (add to early access? + user reachout)",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-30T16:28+00:00",
+  "reasons": [
+   "owner has 8 items this sprint",
+   "low priority or stretch",
+   "open-ended wording (explore, investigate, RFC)",
+   "large scope wording (such as migrate, rewrite, GA, platform)",
+   "team missed 59% of earlier items"
+  ],
+  "lead_days": 11.3,
+  "status": "no retro",
+  "nudge": "@owner Quick note on the monitoring flag rollout, including the early access question and user reachout. It might be tight this sprint since it sits alongside seven other items, is marked as lower priority, and the wording leaves the scope fairly open. One option is to split out a small first step, like deciding on early access; another is moving it to next sprint now so the plan stays accurate."
+ },
+ {
+  "item": "s9-self-driving-09",
+  "sprint": 10,
+  "team": "Self-Driving",
+  "text": "RFC for Self-driving platform",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-30T16:28+00:00",
+  "reasons": [
+   "low priority or stretch",
+   "open-ended wording (explore, investigate, RFC)",
+   "large scope wording (such as migrate, rewrite, GA, platform)",
+   "team missed 59% of earlier items"
+  ],
+  "lead_days": 11.3,
+  "status": "no retro",
+  "nudge": "@owner a note on the RFC for the Self-driving platform in this sprint. It might be hard to land by December 11 since it's marked as a stretch item and the scope is broad and open-ended. One option is narrowing it to a short first draft; another is moving it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-self-driving-10",
+  "sprint": 10,
+  "team": "Self-Driving",
+  "text": "Report management for humans: one report, shaped by its type. Home and the inbox get one report that opens with one click. It shows a summary first and keeps all of today's data one click away. I will agree on one structure with the staged view before either ships. I will also research default views",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-30T16:28+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "low priority or stretch",
+   "open-ended wording (explore, investigate, RFC)",
+   "large scope wording (such as migrate, rewrite, GA, platform)",
+   "team missed 59% of earlier items"
+  ],
+  "lead_days": 11.3,
+  "status": "no retro",
+  "nudge": "@owner Hi, a quick note on the report management item, the single type-shaped report for Home and the inbox. It's a stretch item carried over from last sprint and reads as broad and partly open-ended, so it may be tight. Would splitting out a smaller first step help, or moving the default-views research to next sprint now?"
+ },
+ {
+  "item": "s9-self-driving-18",
+  "sprint": 10,
+  "team": "Self-Driving",
+  "text": "Figure out the platform APIs and schedule more interviews with product teams (there is a thread in #dev).",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-30T16:28+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "slipped 3 sprints in a row",
+   "low priority or stretch",
+   "open-ended wording (explore, investigate, RFC)",
+   "large scope wording (such as migrate, rewrite, GA, platform)",
+   "team missed 59% of earlier items"
+  ],
+  "lead_days": 11.3,
+  "status": "no retro",
+  "nudge": "@owner a quick note on figuring out the platform APIs and scheduling more product team interviews. It has carried over from a few sprints and the wording is broad, so it may be hard to close this sprint. Would it help to split out one small first step, or move it to next sprint now?"
+ },
+ {
+  "item": "s9-session-replay-02",
+  "sprint": 10,
+  "team": "Session Replay",
+  "text": "Launch new experiment scanner (finish work on scope refactor + clean up old experiment targetting)",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-30T18:51+00:00",
+  "reasons": [
+   "carried over after it missed last sprint",
+   "open-ended wording (explore, investigate, RFC)",
+   "large scope wording (such as migrate, rewrite, GA, platform)"
+  ],
+  "lead_days": 11.2,
+  "status": "no retro",
+  "nudge": "@owner, a quick note on launching the new experiment scanner, including the scope refactor and old targeting cleanup. It came back from last sprint, and the wording reads as fairly broad and open-ended, so it may be hard to land by the end of this one. One option is splitting out a smaller first step, or moving part of it to next sprint now so the plan stays honest."
+ },
+ {
+  "item": "s9-workflows-00",
+  "sprint": 10,
+  "team": "Workflows",
+  "text": "push through code (sdks)",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-25T12:00+00:00",
+  "reasons": [
+   "carried over after it missed last sprint"
+  ],
+  "lead_days": 16.5,
+  "status": "no retro",
+  "nudge": "@owner Hi, just checking in on pushing the code through for the SDKs in this sprint's plan. It came back over from last sprint, which happens, so it seemed worth a quick look early. If it helps, you could split out a smaller first step to land this sprint, or move it to next sprint now so the plan stays accurate. Either way works."
+ },
+ {
+  "item": "s9-workflows-09",
+  "sprint": 10,
+  "team": "Workflows",
+  "text": "Load Testing for our systems",
+  "checkpoint": "plan_posted",
+  "sim_time": "2026-11-25T12:00+00:00",
+  "reasons": [
+   "carried over after it missed last sprint"
+  ],
+  "lead_days": 16.5,
+  "status": "no retro",
+  "nudge": "@owner, I wanted to check in on the load testing work for our systems in this sprint. It came over from last sprint, which happens for plenty of good reasons, so it may be worth a quick look now. One option is splitting off a smaller first step to land by the 11th; another is moving it to next sprint so the plan stays honest."
+ }
+]
