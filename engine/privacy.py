@@ -63,7 +63,7 @@ def _load_names():
 
 
 NAMES = _load_names()
-_N = r"(?:" + "|".join(sorted(map(re.escape, NAMES), key=len, reverse=True)) + r")"
+_N = _alt(NAMES)  # never matches when no name list is available
 NAME_RE = re.compile(r"(?<![\w/.@-])" + _N + r"(?![\w/-])")
 LOWER_RE = re.compile(r"(?<![\w/.@-])" + _L + r"(?![\w/-])")
 # for tests and greps: hand-found names in any case, plus the tool-like token
